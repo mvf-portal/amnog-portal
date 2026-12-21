@@ -66,9 +66,10 @@ box-shadow:0 2px 10px rgba(0,0,0,.14);pointer-events:none;z-index:9}
 <div class="knopfleiste" id="knoepfe"></div>
 <div class="knopfleiste"><strong>Einschränken auf</strong><span id="engzahl" class="stand"></span><button class="knopf" id="engweg">Auswahl aufheben</button></div>
 <div id="eng" class="eng"></div>
-<div class="knopfleiste"><button class="knopf" id="ladbild">Bild herunterladen</button><button class="knopf" id="ladword">Word herunterladen</button><button class="knopf" id="ladexcel">Excel herunterladen</button><span class="stand">Alle drei liefern die Auswahl, nicht den ganzen Bestand.</span></div>
+<div class="knopfleiste"><button class="knopf" id="ladbild" data-lad="bild">Bild herunterladen</button><button class="knopf" id="ladword" data-lad="word">Word herunterladen</button><button class="knopf" id="ladexcel" data-lad="excel">Excel herunterladen</button><span class="stand">Alle drei liefern die Auswahl, nicht den ganzen Bestand.</span></div>
 <canvas id="buehne"></canvas>
 <div class="legende" id="legende"></div>
+<div class="knopfleiste"><button class="knopf" data-lad="bild">Bild herunterladen</button><button class="knopf" data-lad="word">Word herunterladen</button><button class="knopf" data-lad="excel">Excel herunterladen</button><span class="stand">Dieselben drei Knöpfe wie über der Wolke. Sie liefern immer den Stand, den Sie gerade sehen, also auch jeden Zwischenschritt. Die Kopfzeile der Datei nennt ihn.</span></div>
 <p class="stand">Kugel angeklickt und die Wolke soll wieder ganz sein: noch einmal auf dieselbe Kugel klicken, oder einmal in den leeren Raum daneben. Der Knopf <em>Auswahl aufheben</em> über der Wolke räumt Kugeln und Häkchen zugleich aus.</p>
 <p class="stand">Stand 21.12.2026. Alle Merkmale im Wortlaut der Quelle.</p>
 <h2>Welche Merkmale einfärben, und welche nicht</h2>
@@ -478,7 +479,16 @@ function kopfzeile(n){
     'Stand '+stempel()+'. Quelle: Gemeinsamer Bundesausschuss und '+
     'GKV-Spitzenverband, im Wortlaut. Monitor Versorgungsforschung.</p>';
 }
-document.getElementById('ladbild').onclick=function(){
+// ⚠ DIE DREI KNOEPFE GIBT ES ZWEIMAL, UEBER UND UNTER DER WOLKE.
+// Darum haengen die Handler an `data-lad` und nicht an einer id.
+// Peter am 21.12.2026: „jeder schritt sollte download bar sein“.
+// Herunterladbar war jeder Schritt schon, weil die drei `auswahl()`
+// lesen. Erreichbar war er nur oben.
+function anLad(was,fn){
+  var b=document.querySelectorAll('[data-lad="'+was+'"]');
+  for(var i=0;i<b.length;i++) b[i].onclick=fn;
+}
+anLad('bild',function(){
   // Weiss hinterlegen, sonst ist das PNG durchsichtig und im Word schwarz.
   var H=document.createElement('canvas');H.width=C.width;H.height=C.height;
   var Y=H.getContext('2d');Y.fillStyle='#ffffff';
@@ -489,8 +499,8 @@ document.getElementById('ladbild').onclick=function(){
     document.body.appendChild(a);a.click();document.body.removeChild(a);
     setTimeout(function(){URL.revokeObjectURL(u)},4000);
   },'image/png');
-};
-document.getElementById('ladword').onclick=function(){
+});
+anLad('word',function(){
   var t=tabelle();
   var d='<html xmlns:w="urn:schemas-microsoft-com:office:word">'+
     '<head><meta charset="utf-8"><title>AMNOG-Radar</title>'+
@@ -500,15 +510,15 @@ document.getElementById('ladword').onclick=function(){
     kopfzeile(t.n)+t.html+'</body></html>';
   ablegen('\ufeff'+d,'application/msword',
     'amnog-verfahrenswolke-'+stempel()+'.doc');
-};
-document.getElementById('ladexcel').onclick=function(){
+});
+anLad('excel',function(){
   var t=tabelle();
   var d='<html xmlns:x="urn:schemas-microsoft-com:office:excel">'+
     '<head><meta charset="utf-8"></head><body>'+
     kopfzeile(t.n)+t.html+'</body></html>';
   ablegen('\ufeff'+d,'application/vnd.ms-excel',
     'amnog-verfahrenswolke-'+stempel()+'.xls');
-};
+});
 window.addEventListener('resize',groesse);
 knoepfe();engBauen();legendeBauen();groesse();
 (function lauf(){if(dreht&&!zieht){ay+=0.0022;malen();}
