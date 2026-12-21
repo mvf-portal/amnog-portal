@@ -1,0 +1,482 @@
+{
+ "quelle": "AMNOG-Radar, Monitor Versorgungsforschung",
+ "stand": "19.12.2026",
+ "hinweis_titel": "Der Wortlaut der sechs Titel ist am 17.12.2026 entschieden. Jeder Titel sagt, was gezählt wird.",
+ "hinweis_a6": "A6 ist die einzige Zuordnung, die nicht aus einer Quelle kommt, sondern aus einer Mengenrechnung. Der Hinweis im Schritt gehört mit angezeigt.",
+ "schritte": {
+  "A2": {
+   "art": "amnog",
+   "titel": "Laufende Nutzenbewertungsverfahren",
+   "zahl": 38,
+   "aufteilung": {
+    "onkologische Erkrankungen": 13,
+    "Stoffwechselkrankheiten": 10,
+    "Krankheiten des Muskel-Skelett-Systems": 3,
+    "Krankheiten des Urogenitalsystems": 2,
+    "Krankheiten des Blutes und der blutbildenden Organe": 2,
+    "Hauterkrankungen": 2,
+    "Sonstiges": 1,
+    "Psychische Erkrankungen": 1,
+    "Krankheiten des Nervensystems": 1,
+    "Infektionskrankheiten": 1
+   },
+   "eintraege": [
+    {
+     "t": "Tucatinib (Neues Anwendungsgebiet: Mammakarzinom, HER+, Erhaltungstherapie, Kombination mit Trastuzumab und Pertuzumab)",
+     "d": "15.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1432.html"
+    },
+    {
+     "t": "Somapacitan (Aufhebung des regulatorischen Orphanstatus: Wachstumsstörung durch Wachstumshormonmangel, ≥ 3 bis < 18 Jahre; Wachstumshormonmangel bei Erwachsenen)",
+     "d": "15.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1433.html"
+    },
+    {
+     "t": "Somapacitan (Neues Anwendungsgebiet: Wachstumsstörung als Folge einer intrauterinen Wachstumsverzögerung, Kinder ≥ 4 Jahre und Jugendliche)",
+     "d": "15.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1434.html"
+    },
+    {
+     "t": "Olezarsen (Neues Anwendungsgebiet: Hypertriglyceridämie)",
+     "d": "15.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1435.html"
+    },
+    {
+     "t": "Olezarsen (Aufhebung des regulatorischen Orphanstatus: Chylomikronämiesyndrom)",
+     "d": "15.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1436.html"
+    },
+    {
+     "t": "Somapacitan (Neues Anwendungsgebiet: Noonan-Syndrom, Kinder und Jugendliche)",
+     "d": "15.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1437.html"
+    },
+    {
+     "t": "Somapacitan (Neues Anwendungsgebiet: idiopathischer Kleinwuchs; Kinder und Jugendliche)",
+     "d": "15.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1438.html"
+    },
+    {
+     "t": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Solide Tumore, HER2+ (IHC3+), vorbehandelt)",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1391.html"
+    },
+    {
+     "t": "Teclistamab (Neues Anwendungsgebiet: Multiples Myelom, rezidiviert oder refraktär, nach mind. einer Vortherapie, Kombination mit Daratumumab)",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1411.html"
+    },
+    {
+     "t": "Trastuzumab deruxtecan (Neues Anwendungsgebiet: Mammakarzinom, HER2+, Erstlinie, Kombination mit Pertuzumab)",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1412.html"
+    },
+    {
+     "t": "Filgotinib (Neues Anwendungsgebiet: axiale Spondyloarthritis, nicht-röntgenologisch)",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1426.html"
+    },
+    {
+     "t": "Filgotinib (Neues Anwendungsgebiet: Ankylosierende Spondylitis)",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1427.html"
+    }
+   ]
+  },
+  "A3": {
+   "art": "amnog",
+   "titel": "Veröffentlichte Nutzenbewertungen",
+   "zahl": 1330,
+   "aufteilung": {
+    "2026": 135,
+    "2025": 136,
+    "2024": 111,
+    "2023": 117,
+    "2022": 132,
+    "2021": 143,
+    "2020": 99,
+    "2019": 103,
+    "2018": 69,
+    "2017": 52,
+    "2016": 70,
+    "2015": 49
+   },
+   "eintraege": [
+    {
+     "t": "Nogapendekin alfa inbakicept (BCG-unresponsives nicht-muskelinvasives Blasenkarzinom (NMIBC), in Kombination mit Bacillus Calmette-Guérin (BCG))",
+     "d": "15.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1402.html"
+    },
+    {
+     "t": "Datopotamab deruxtecan (Neues Anwendungsgebiet: Mammakarzinom, triple-negativ, Erstlinie)",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1396.html"
+    },
+    {
+     "t": "Pirtobrutinib (Neues Anwendungsgebiet: Chronische lymphatische Leukämie (CLL), Monotherapie)",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1397.html"
+    },
+    {
+     "t": "Extrakt aus Cannabisblüten (Chronische Schmerzen im unteren Rückenbereich mit radikulärer (neuropathischer) Komponente)",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1398.html"
+    },
+    {
+     "t": "Inclisiran (Neues Anwendungsgebiet: primäre Hypercholesterinämie, ≥ 12 Jahren bis < 18 Jahren)",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1399.html"
+    },
+    {
+     "t": "Mavorixafor (WHIM-Syndrom (Warzen-Hypogammaglobulinämie-Immundefizienz-Myelokathexis-Syndrom))",
+     "d": "01.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1400.html"
+    },
+    {
+     "t": "Doxecitin/Doxribtimin (Thymidinkinase-2-Defizienz)",
+     "d": "16.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1392.html"
+    },
+    {
+     "t": "Plozasiran (familiäres Chylomikronämie-Syndrom (FCS))",
+     "d": "16.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1393.html"
+    },
+    {
+     "t": "Nerandomilast (Progrediente pulmonale Fibrose)",
+     "d": "16.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1394.html"
+    },
+    {
+     "t": "Nerandomilast (Idiopathische Lungenfibrose)",
+     "d": "16.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1395.html"
+    },
+    {
+     "t": "Durvalumab (Neues Anwendungsgebiet: Adenokarzinom des Magens oder des gastroösophagealen Übergangs, neoadjuvante und adjuvante Kombination mit FLOT-Chemotherapie gefolgt von adjuvanter Monotherapie)",
+     "d": "02.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1336.html"
+    },
+    {
+     "t": "Serplulimab (Neues Anwendungsgebiet: Nicht-kleinzelliges Lungenkarzinom, nicht-plattenepithelial, EGFR-, ALK- und ROS-negativ, Erstlinie, Kombination mit Carboplatin und Pemetrexed)",
+     "d": "02.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1346.html"
+    }
+   ]
+  },
+  "A4": {
+   "art": "amnog",
+   "titel": "Laufende Stellungnahmeverfahren",
+   "zahl": 44,
+   "aufteilung": {
+    "onkologische Erkrankungen": 16,
+    "Stoffwechselkrankheiten": 11,
+    "Krankheiten des Muskel-Skelett-Systems": 4,
+    "Sonstiges": 2,
+    "Krankheiten des Urogenitalsystems": 2,
+    "Krankheiten des Blutes und der blutbildenden Organe": 2,
+    "Hauterkrankungen": 2,
+    "Psychische Erkrankungen": 1,
+    "Krankheiten des Nervensystems": 1,
+    "Infektionskrankheiten": 1
+   },
+   "eintraege": [
+    {
+     "t": "Datopotamab deruxtecan (Neues Anwendungsgebiet: Mammakarzinom, triple-negativ, Erstlinie)",
+     "d": "22.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1396.html"
+    },
+    {
+     "t": "Pirtobrutinib (Neues Anwendungsgebiet: Chronische lymphatische Leukämie (CLL), Monotherapie)",
+     "d": "22.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1397.html"
+    },
+    {
+     "t": "Extrakt aus Cannabisblüten (Chronische Schmerzen im unteren Rückenbereich mit radikulärer (neuropathischer) Komponente)",
+     "d": "22.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1398.html"
+    },
+    {
+     "t": "Inclisiran (Neues Anwendungsgebiet: primäre Hypercholesterinämie, ≥ 12 Jahren bis < 18 Jahren)",
+     "d": "22.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1399.html"
+    },
+    {
+     "t": "Mavorixafor (WHIM-Syndrom (Warzen-Hypogammaglobulinämie-Immundefizienz-Myelokathexis-Syndrom))",
+     "d": "22.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1400.html"
+    },
+    {
+     "t": "Nogapendekin alfa inbakicept (BCG-unresponsives nicht-muskelinvasives Blasenkarzinom (NMIBC), in Kombination mit Bacillus Calmette-Guérin (BCG))",
+     "d": "05.01.2027",
+     "u": "https://amnog.m-vf.de/verfahren/1402.html"
+    },
+    {
+     "t": "Trofinetid (Rett-Syndrom, ≥ 5 Jahre)",
+     "d": "25.01.2027",
+     "u": "https://amnog.m-vf.de/verfahren/1403.html"
+    },
+    {
+     "t": "Berotralstat (Neues Anwendungsgebiet: Hereditäres Angioödem, Prophylaxe, 2 bis < 12 Jahre)",
+     "d": "25.01.2027",
+     "u": "https://amnog.m-vf.de/verfahren/1404.html"
+    },
+    {
+     "t": "Darunavir/Cobicistat/Emtricitabin/Tenofoviralafenamid (Neues Anwendungsgebiet: HIV-Infektion, ≥ 6 Jahre bis < 12 Jahre)",
+     "d": "25.01.2027",
+     "u": "https://amnog.m-vf.de/verfahren/1405.html"
+    },
+    {
+     "t": "Tolebrutinib (Sekundäre progrediente Multiple Sklerose)",
+     "d": "25.01.2027",
+     "u": "https://amnog.m-vf.de/verfahren/1406.html"
+    },
+    {
+     "t": "Rilzabrutinib (Immunthrombozytopenie (ITP), refraktär)",
+     "d": "25.01.2027",
+     "u": "https://amnog.m-vf.de/verfahren/1407.html"
+    },
+    {
+     "t": "Sacituzumab govitecan (Neues Anwendungsgebiet: Mammakarzinom, triple-negativ, Erstlinie, PD-L1-Expression ≥ 10 (CPS), Kombination mit Pembrolizumab)",
+     "d": "25.01.2027",
+     "u": "https://amnog.m-vf.de/verfahren/1408.html"
+    }
+   ]
+  },
+  "A5": {
+   "art": "amnog",
+   "titel": "Beschlüsse des G-BA",
+   "zahl": 1687,
+   "aufteilung": {
+    "nicht belegt": 1069,
+    "nicht quantifizierbar": 264,
+    "gering": 205,
+    "beträchtlich": 181,
+    "gilt als belegt": 41,
+    "erheblich": 20
+   },
+   "eintraege": [
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Selpercatinib (Neues Anwendungsgebiet: RET-mutiertes medulläres Schilddrüsenkarzinom (MTC), ≥ 2 bis < 12 Jahre)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1362.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Selpercatinib (Neues Anwendungsgebiet: solide Tumore, RET-Fusion+, ≥ 2 bis < 18 Jahre)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1363.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Selpercatinib (Neues Anwendungsgebiet: Schilddrüsenkarzinom, RET-Fusions+, refraktär für radioaktives Iod, ≥ 2 Jahre bis < 12 Jahre)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1364.html"
+    },
+    {
+     "t": "Arzneimittel-​​​​Richtlinie/Anlage XII: Mexiletin (Neues Anwendungsgebiet: Myotonie, 6 bis ≤ 17 Jahre)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1365.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Vamorolon (Neues Anwendungsgebiet: Duchenne-Muskeldystrophie, ≥ 2 bis < 4 Jahre)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1366.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der Nabelschnur (Hämatologische Malignitäten, allogene hämatopoetische Stammzelltransplantation angezeigt, keine Spende verfügbar)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1377.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Toripalimab (Rezidiviertes oder metastasiertes Nasopharynxkarzinom (NPC), Erstlinie, Kombination mit Cisplatin und Gemcitabin) – Aufhebung der Befristung der Geltungsdauer",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1304.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Nivolumab/Relatlimab (Melanom, PD-L1-Expression < 1 %, fortgeschritten, Erstlinie, ≥ 12 Jahre)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1335.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Asciminib (Neues Anwendungsgebiet: Chronische myeloische Leukämie, Ph+, CML-CP mit T315I-Mutation, vorbehandelt)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1344.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Blinatumomab (Neubewertung eines Orphan Drugs nach Überschreitung der 30-Millionen-Euro-Grenze: Akute lymphatische B-Zell-Leukämie, CD19+, rezidiviert oder refraktär, Erwachsene)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1345.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Blinatumomab (Neubewertung eines Orphan Drugs nach Überschreitung der 30 Millionen Euro-Grenze: Akute lymphatische B-Zell-Leukämie, Ph-, CD19+, rezidiviert / refraktär, nach ≥ 2 Vortherapien oder nach allogener Stammzelltransplantation, Kinder ≥ 1 Monat)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1348.html"
+    },
+    {
+     "t": "Arzneimittel-Richtlinie/Anlage XII: Blinatumomab (Neubewertung eines Orphan Drugs nach Überschreitung der 30 Millionen Euro-Grenze: Akute lymphatische B-Zell-Leukämie, Erwachsene, MRD-positiv, Ph-, CD19+)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1349.html"
+    }
+   ]
+  },
+  "A6": {
+   "art": "amnog",
+   "titel": "Verfahren mit Beschluss ohne Erstattungsbetrag",
+   "zahl": 844,
+   "aufteilung": {
+    "2026": 112,
+    "2025": 81,
+    "2024": 57,
+    "2023": 75,
+    "2022": 89,
+    "2021": 107,
+    "2020": 82,
+    "2019": 79,
+    "2018": 59,
+    "2017": 43,
+    "2016": 54,
+    "2015": 42
+   },
+   "eintraege": [
+    {
+     "t": "Selpercatinib (Neues Anwendungsgebiet: RET-mutiertes medulläres Schilddrüsenkarzinom (MTC), ≥ 2 Jahre bis < 12 Jahre)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1362.html"
+    },
+    {
+     "t": "Selpercatinib (Neues Anwendungsgebiet: Solide Tumore, RET-Fusion+, ≥ 2 bis < 18 Jahre)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1363.html"
+    },
+    {
+     "t": "Selpercatinib (Neues Anwendungsgebiet: Schilddrüsenkarzinom, RET-Fusions+, refraktär für radioaktives Iod, ≥ 2 Jahre bis < 12 Jahre)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1364.html"
+    },
+    {
+     "t": "Mexiletin (Neues Anwendungsgebiet: Myotonie, 6 bis ≤ 17 Jahre, ≥ 20 kg)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1365.html"
+    },
+    {
+     "t": "Vamorolon (Neues Anwendungsgebiet: Duchenne-Muskeldystrophie, ≥ 2 bis < 4 Jahre)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1366.html"
+    },
+    {
+     "t": "Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der Nabelschnur (Hämatologische Malignitäten, allogene hämatopoetische Stammzelltransplantation angezeigt, keine Spende verfügbar)",
+     "d": "03.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1377.html"
+    },
+    {
+     "t": "Nivolumab/Relatlimab (Melanom, PD-L1-Expression < 1 %, fortgeschritten, Erstlinie, ≥ 12 Jahre)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1335.html"
+    },
+    {
+     "t": "Asciminib (Neues Anwendungsgebiet: Chronische myeloische Leukämie, Ph+, CML-CP mit T315I-Mutation, vorbehandelt)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1344.html"
+    },
+    {
+     "t": "Blinatumomab (Neubewertung Orphan > 30 Mio: Akute lymphatische B-​Zell-Leukämie, CD19+, rezidiviert oder refraktär, Erwachsene)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1345.html"
+    },
+    {
+     "t": "Blinatumomab (Neubewertung Orphan > 30 Mio: Akute lymphatische B-​Zell-Leukämie, Ph-, CD19+, rezidiviert / refraktär, nach ≥ 2 Vortherapien oder nach allogener Stammzelltransplantation, Kinder ≥ 1 Monat)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1348.html"
+    },
+    {
+     "t": "Blinatumomab (Neubewertung Orphan > 30 Mio: Akute lymphatische B-Zell-Leukämie, Ph-, CD19+, MRD-positiv, Erwachsene)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1349.html"
+    },
+    {
+     "t": "Aficamten (Hypertrophe obstruktive Kardiomyopathie)",
+     "d": "19.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1350.html"
+    }
+   ],
+   "hinweis": "Mengenrechnung: Beschluss vorhanden, Erstattungseintrag beim GKV-Spitzenverband nicht gefunden. Keine Aussage über den Stand einer Verhandlung."
+  },
+  "A7": {
+   "art": "amnog",
+   "titel": "Vereinbarte Erstattungsbeträge",
+   "zahl": 506,
+   "aufteilung": {
+    "Erstattungsbetrag vereinbart": 382,
+    "Unterlagen- und Patentschutz abgelaufen": 48,
+    "Vertrag durch Schiedsstelle festgesetzt": 21,
+    "Opt-Out": 21,
+    "Erstattungsbetrag vereinbart/ Festbetrag beachten": 15,
+    "Unterlagen- und Patentschutz abgelaufen/ Festbetrag beachten": 14,
+    "Erstattungsbetrag vereinbart/ Opt-Out": 3,
+    "Weitergeltung des geschiedsten Erstattungsbetrages vertraglich geregelt.": 1,
+    "Erstattungsbetrag vereinbart/ Unterlagen- und Patentschutz abgelaufen": 1
+   },
+   "eintraege": [
+    {
+     "t": "Belimumab (Benlysta)",
+     "d": "16.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/498.html"
+    },
+    {
+     "t": "Indacaterol/ Glycopyrronium (Ultibro Breezhaler/ Xoterna Breezhaler)",
+     "d": "08.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/86.html"
+    },
+    {
+     "t": "Mepolizumab (Nucala)",
+     "d": "08.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/765.html"
+    },
+    {
+     "t": "Tafamidis (Vyndaqel)",
+     "d": "08.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/622.html"
+    },
+    {
+     "t": "Darolutamid (Nubeqa)",
+     "d": "02.12.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1252.html"
+    },
+    {
+     "t": "Apixaban (Eliquis)",
+     "d": "23.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/132.html"
+    },
+    {
+     "t": "Delamanid (Deltyba)",
+     "d": "23.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/754.html"
+    },
+    {
+     "t": "Diflunisal (Attrogy)",
+     "d": "23.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1280.html"
+    },
+    {
+     "t": "Finerenon (Kerendia)",
+     "d": "23.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1339.html"
+    },
+    {
+     "t": "Vutrisiran (Amvuttra)",
+     "d": "23.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/892.html"
+    },
+    {
+     "t": "Amivantamab (Rybrevant)",
+     "d": "10.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1168.html"
+    },
+    {
+     "t": "Beremagen geperpavec (Vyjuvek)",
+     "d": "10.11.2026",
+     "u": "https://amnog.m-vf.de/verfahren/1250.html"
+    }
+   ]
+  }
+ }
+}
