@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Übersicht | AMNOG-Radar</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Lato,'Segoe UI',Arial,sans-serif;color:#1b1b1b;
+     background:#fff;line-height:1.55;font-size:16px}
+a{color:#0051A1}
+header.kopf{background:#0051A1;color:#fff;padding:1.1rem 1.4rem}
+header.kopf a{color:#fff;text-decoration:none}
+header.kopf .titel{font-size:1.25rem;font-weight:700}
+header.kopf nav{margin-top:.5rem;font-size:.92rem}
+header.kopf nav a{margin-right:1.2rem;opacity:.92}
+main{max-width:1120px;margin:0 auto;padding:1.6rem 1.4rem 4rem}
+h1{font-size:1.65rem;line-height:1.25;margin:.2rem 0 .4rem;color:#0051A1}
+h2{font-size:1.2rem;margin:2rem 0 .6rem;color:#0051A1;
+   border-bottom:2px solid #e6ecf4;padding-bottom:.3rem}
+h3{font-size:1.02rem;margin:1.3rem 0 .4rem}
+.stand{color:#5d6b7a;font-size:.86rem}
+.kacheln{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.2rem 0}
+.kachel{flex:1 1 150px;background:#f4f7fb;border-left:4px solid #0051A1;
+        padding:.7rem .9rem}
+.kachel .zahl{font-size:1.6rem;font-weight:700;color:#0051A1;display:block}
+.kachel .was{font-size:.82rem;color:#4a5765}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6rem 0}
+th,td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid #e3e8ee;
+      vertical-align:top}
+th{background:#f4f7fb;color:#28384a;font-weight:700}
+.knopf{display:inline-block;background:#BE9E53;color:#fff;text-decoration:none;
+       padding:.42rem .9rem;border-radius:3px;font-size:.9rem;font-weight:700}
+.steckbrief dt{font-weight:700;color:#4a5765;font-size:.82rem;
+               margin-top:.6rem}
+.steckbrief dd{margin:0}
+.zeitleiste{list-style:none;padding:0;margin:.6rem 0;border-left:3px solid
+            #e6ecf4}
+.zeitleiste li{padding:.25rem 0 .25rem 1rem;position:relative;font-size:.93rem}
+.zeitleiste li::before{content:'';position:absolute;left:-7px;top:.75rem;
+   width:11px;height:11px;border-radius:50%;background:#c9d6e5}
+.zeitleiste li.da::before{background:#0051A1}
+.marke{display:inline-block;font-size:.78rem;padding:.12rem .5rem;
+       border-radius:2px;background:#eef2f7;color:#33475e;white-space:nowrap}
+.satz{background:#f4f7fb;border-left:4px solid #0051A1;padding:.55rem .8rem;
+      margin:.4rem 0;font-size:.95rem}
+.quelle{font-size:.82rem;color:#5d6b7a;margin-top:2.5rem;border-top:1px solid
+        #e3e8ee;padding-top:.8rem}
+.filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.filter select,.filter input{font:inherit;font-size:.9rem;padding:.35rem .5rem;
+   border:1px solid #c9d6e5;border-radius:3px}
+.filter input[type=search]{min-width:260px}
+.leer{color:#6b7886;font-style:italic}
+</style></head><body>
+<header class="kopf"><div class="titel"><a href="index.html">AMNOG-Radar</a></div>
+<nav><a href="index.html">Übersicht</a><a href="liste.html">Alle Verfahren</a>
+<a href="wirkstoffe.html">Wirkstoffe</a><a href="suche.html">Endpunkte</a><a href="vergleich.html">Vergleichen</a><a href="zielgruppen.html">Zielgruppen</a><a href="gibt-es-das.html">Ähnliche finden</a><a href="unternehmen.html">Unternehmen</a><a href="anhoerungen.html">Anhörungen</a><a href="vorschau.html">Vorschau</a><a href="wolke.html">Wolke</a><a href="luecken.html">Lücken</a><a href="quelle.html">Quellen</a></nav></header>
+<main><h1>Nutzenbewertung von Arzneimitteln, Verfahren für Verfahren</h1>
+<p class="stand">Alle Zahlen gerechnet am 18.12.2026 aus den Veröffentlichungen des Gemeinsamen Bundesausschusses und des GKV-Spitzenverbands.</p>
+<div class="kacheln">
+<div class="kachel"><span class="zahl">1.413</span><span class="was">Verfahren insgesamt</span></div>
+<div class="kachel"><span class="zahl">75</span><span class="was">laufende Verfahren</span></div>
+<div class="kachel"><span class="zahl">1.294</span><span class="was">abgeschlossene Verfahren</span></div>
+<div class="kachel"><span class="zahl">44</span><span class="was">eingestellt oder freigestellt</span></div>
+<div class="kachel"><span class="zahl">1.687</span><span class="was">Beschlüsse</span></div>
+<div class="kachel"><span class="zahl">580</span><span class="was">Wirkstoffe</span></div>
+</div>
+<div class="kacheln">
+<div class="kachel"><span class="zahl">1.780</span><span class="was">Bewertungen je Patientengruppe</span></div>
+<div class="kachel"><span class="zahl">5.863</span><span class="was">Zeilen der Endpunkttabellen</span></div>
+<div class="kachel"><span class="zahl">19.095</span><span class="was">verlinkte Dokumente</span></div>
+<div class="kachel"><span class="zahl">506</span><span class="was">Erstattungsbeträge</span></div>
+<div class="kachel"><span class="zahl">22.916</span><span class="was">belegte Evidenzzeilen</span></div>
+</div>
+<h2>Ausmaß des Zusatznutzens, im Wortlaut der Beschlüsse</h2><p>Gezählt wird je Patientengruppe, nicht je Beschluss. Ein Beschluss kann für eine Gruppe einen Zusatznutzen feststellen und für die nächste keinen.</p><table><tr><th>Ausmaß</th><th>Patientengruppen</th></tr>
+<tr><td>nicht belegt</td><td>1069</td></tr>
+<tr><td>nicht quantifizierbar</td><td>264</td></tr>
+<tr><td>gering</td><td>205</td></tr>
+<tr><td>beträchtlich</td><td>181</td></tr>
+<tr><td>gilt als belegt</td><td>41</td></tr>
+<tr><td>erheblich</td><td>20</td></tr>
+</table>
+<h2>Verfahrensstatus, im Wortlaut des G-BA</h2><table><tr><th>Status</th><th>Verfahren</th></tr>
+<tr><td>Verfahren abgeschlossen</td><td>1294</td></tr>
+<tr><td>Verfahren begonnen</td><td>38</td></tr>
+<tr><td>Verfahren eingestellt</td><td>32</td></tr>
+<tr><td>Beschlussfassung wird vorbereitet</td><td>30</td></tr>
+<tr><td>wurde freigestellt</td><td>12</td></tr>
+<tr><td>Stellungnahmeverfahren eröffnet</td><td>6</td></tr>
+<tr><td>Verfahren ausgesetzt</td><td>1</td></tr>
+</table>
+<h2>Erstattungsbeträge nach Paragraf 130b SGB V</h2><table><tr><th>Status laut GKV-Spitzenverband</th><th>Arzneimittel</th></tr>
+<tr><td>Erstattungsbetrag vereinbart</td><td>382</td></tr>
+<tr><td>Unterlagen- und Patentschutz abgelaufen</td><td>48</td></tr>
+<tr><td>Vertrag durch Schiedsstelle festgesetzt</td><td>21</td></tr>
+<tr><td>Opt-Out</td><td>21</td></tr>
+<tr><td>Erstattungsbetrag vereinbart/ Festbetrag beachten</td><td>15</td></tr>
+<tr><td>Unterlagen- und Patentschutz abgelaufen/ Festbetrag beachten</td><td>14</td></tr>
+<tr><td>Erstattungsbetrag vereinbart/ Opt-Out</td><td>3</td></tr>
+<tr><td>Weitergeltung des geschiedsten Erstattungsbetrages vertraglich geregelt.</td><td>1</td></tr>
+<tr><td>Erstattungsbetrag vereinbart/ Unterlagen- und Patentschutz abgelaufen</td><td>1</td></tr>
+</table>
+<h2>Therapeutische Gebiete</h2><table><tr><th>Gebiet</th><th>Verfahren</th></tr>
+<tr><td>onkologische Erkrankungen</td><td>600</td></tr>
+<tr><td>Stoffwechselkrankheiten</td><td>213</td></tr>
+<tr><td>Infektionskrankheiten</td><td>129</td></tr>
+<tr><td>Krankheiten des Nervensystems</td><td>93</td></tr>
+<tr><td>Krankheiten des Blutes und der blutbildenden Organe</td><td>70</td></tr>
+<tr><td>Hauterkrankungen</td><td>60</td></tr>
+<tr><td>Sonstiges</td><td>46</td></tr>
+<tr><td>Krankheiten des Muskel-Skelett-Systems</td><td>46</td></tr>
+<tr><td>Krankheiten des Atmungssystems</td><td>39</td></tr>
+<tr><td>Krankheiten des Verdauungssystems</td><td>28</td></tr>
+<tr><td>Herz-Kreislauf-Erkrankungen</td><td>26</td></tr>
+<tr><td>Augenerkrankungen</td><td>26</td></tr>
+<tr><td>Krankheiten des Urogenitalsystems</td><td>23</td></tr>
+<tr><td>Psychische Erkrankungen</td><td>11</td></tr>
+</table>
+<h2>Zuletzt gefasste Beschlüsse</h2><table><tr><th>Datum</th><th>Wirkstoff</th><th>Beschluss</th></tr>
+<tr><td>03.12.2026</td><td>Selpercatinib</td><td><a href="verfahren/1362.html">Arzneimittel-Richtlinie/Anlage XII: Selpercatinib (Neues Anwendungsgebiet: RET-mutiertes medull</a></td></tr>
+<tr><td>03.12.2026</td><td>Selpercatinib</td><td><a href="verfahren/1363.html">Arzneimittel-Richtlinie/Anlage XII: Selpercatinib (Neues Anwendungsgebiet: solide Tumore, RET-F</a></td></tr>
+<tr><td>03.12.2026</td><td>Selpercatinib</td><td><a href="verfahren/1364.html">Arzneimittel-Richtlinie/Anlage XII: Selpercatinib (Neues Anwendungsgebiet: Schilddrüsenkarzinom</a></td></tr>
+<tr><td>03.12.2026</td><td>Mexiletin</td><td><a href="verfahren/1365.html">Arzneimittel-​​​​Richtlinie/Anlage XII: Mexiletin (Neues Anwendungsgebiet: Myotonie, 6 bis ≤ 17</a></td></tr>
+<tr><td>03.12.2026</td><td>Vamorolon</td><td><a href="verfahren/1366.html">Arzneimittel-Richtlinie/Anlage XII: Vamorolon (Neues Anwendungsgebiet: Duchenne-Muskeldystrophi</a></td></tr>
+<tr><td>03.12.2026</td><td>Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der Nabelschnur</td><td><a href="verfahren/1377.html">Arzneimittel-Richtlinie/Anlage XII: Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der </a></td></tr>
+<tr><td>19.11.2026</td><td>Toripalimab</td><td><a href="verfahren/1304.html">Arzneimittel-Richtlinie/Anlage XII: Toripalimab (Rezidiviertes oder metastasiertes Nasopharynxk</a></td></tr>
+<tr><td>19.11.2026</td><td>Nivolumab/Relatlimab</td><td><a href="verfahren/1335.html">Arzneimittel-Richtlinie/Anlage XII: Nivolumab/Relatlimab (Melanom, PD-L1-Expression &lt; 1 %, fort</a></td></tr>
+<tr><td>19.11.2026</td><td>Asciminib</td><td><a href="verfahren/1344.html">Arzneimittel-Richtlinie/Anlage XII: Asciminib (Neues Anwendungsgebiet: Chronische myeloische Le</a></td></tr>
+<tr><td>19.11.2026</td><td>Blinatumomab</td><td><a href="verfahren/1345.html">Arzneimittel-Richtlinie/Anlage XII: Blinatumomab (Neubewertung eines Orphan Drugs nach Überschr</a></td></tr>
+<tr><td>19.11.2026</td><td>Blinatumomab</td><td><a href="verfahren/1348.html">Arzneimittel-Richtlinie/Anlage XII: Blinatumomab (Neubewertung eines Orphan Drugs nach Überschr</a></td></tr>
+<tr><td>19.11.2026</td><td>Blinatumomab</td><td><a href="verfahren/1349.html">Arzneimittel-Richtlinie/Anlage XII: Blinatumomab (Neubewertung eines Orphan Drugs nach Überschr</a></td></tr>
+</table>
+<h2>Die sechs Schritte des AMNOG-Verfahrens</h2>
+<p class="stand">Stand 18.12.2026. Dieselben Zahlen liegen am Navigationsportal an.</p>
+<table><tr><th>Schritt</th><th>Was gezählt wird</th><th>Zahl</th></tr>
+<tr><td>A2 Dossier</td><td>Laufende Nutzenbewertungsverfahren</td><td>38</td></tr>
+<tr><td>A3 Nutzenbewertung</td><td>Veröffentlichte Nutzenbewertungen</td><td>1368</td></tr>
+<tr><td>A4 Stellungnahme</td><td>Laufende Stellungnahmeverfahren</td><td>44</td></tr>
+<tr><td>A5 Beschluss</td><td>Beschlüsse des G-BA</td><td>1687</td></tr>
+<tr><td>A6 Verhandlung</td><td>Verfahren mit Beschluss ohne Erstattungsbetrag<br><span class="stand">Mengenrechnung: Beschluss vorhanden, Erstattungseintrag beim GKV-Spitzenverband nicht gefunden. Keine Aussage über den Stand einer Verhandlung.</span></td><td>844</td></tr>
+<tr><td>A7 Erstattungsbetrag</td><td>Vereinbarte Erstattungsbeträge</td><td>506</td></tr>
+</table>
+<p><a class="knopf" href="liste.html">Alle Verfahren durchsuchen</a></p>
+<p class="quelle">Quelle der Verfahrensdaten: Gemeinsamer Bundesausschuss,
+<a href="https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/" target="_blank" rel="noopener">Nutzenbewertung nach Paragraf 35a SGB V</a>.
+Quelle der Erstattungsbeträge: GKV-Spitzenverband,
+<a href="https://www.gkv-spitzenverband.de/krankenversicherung/ebv-nach-130b-36898.html" target="_blank" rel="noopener">Erstattungsbeträge nach Paragraf 130b SGB V</a>.
+Alle Angaben im Wortlaut der Quelle, Stand 18.12.2026. Monitor Versorgungsforschung,
+eRelation AG, Bonn.</p>
+</main></body></html>

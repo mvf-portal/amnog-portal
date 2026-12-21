@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wirkstoffe | AMNOG-Radar</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Lato,'Segoe UI',Arial,sans-serif;color:#1b1b1b;
+     background:#fff;line-height:1.55;font-size:16px}
+a{color:#0051A1}
+header.kopf{background:#0051A1;color:#fff;padding:1.1rem 1.4rem}
+header.kopf a{color:#fff;text-decoration:none}
+header.kopf .titel{font-size:1.25rem;font-weight:700}
+header.kopf nav{margin-top:.5rem;font-size:.92rem}
+header.kopf nav a{margin-right:1.2rem;opacity:.92}
+main{max-width:1120px;margin:0 auto;padding:1.6rem 1.4rem 4rem}
+h1{font-size:1.65rem;line-height:1.25;margin:.2rem 0 .4rem;color:#0051A1}
+h2{font-size:1.2rem;margin:2rem 0 .6rem;color:#0051A1;
+   border-bottom:2px solid #e6ecf4;padding-bottom:.3rem}
+h3{font-size:1.02rem;margin:1.3rem 0 .4rem}
+.stand{color:#5d6b7a;font-size:.86rem}
+.kacheln{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.2rem 0}
+.kachel{flex:1 1 150px;background:#f4f7fb;border-left:4px solid #0051A1;
+        padding:.7rem .9rem}
+.kachel .zahl{font-size:1.6rem;font-weight:700;color:#0051A1;display:block}
+.kachel .was{font-size:.82rem;color:#4a5765}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6rem 0}
+th,td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid #e3e8ee;
+      vertical-align:top}
+th{background:#f4f7fb;color:#28384a;font-weight:700}
+.knopf{display:inline-block;background:#BE9E53;color:#fff;text-decoration:none;
+       padding:.42rem .9rem;border-radius:3px;font-size:.9rem;font-weight:700}
+.steckbrief dt{font-weight:700;color:#4a5765;font-size:.82rem;
+               margin-top:.6rem}
+.steckbrief dd{margin:0}
+.zeitleiste{list-style:none;padding:0;margin:.6rem 0;border-left:3px solid
+            #e6ecf4}
+.zeitleiste li{padding:.25rem 0 .25rem 1rem;position:relative;font-size:.93rem}
+.zeitleiste li::before{content:'';position:absolute;left:-7px;top:.75rem;
+   width:11px;height:11px;border-radius:50%;background:#c9d6e5}
+.zeitleiste li.da::before{background:#0051A1}
+.marke{display:inline-block;font-size:.78rem;padding:.12rem .5rem;
+       border-radius:2px;background:#eef2f7;color:#33475e;white-space:nowrap}
+.satz{background:#f4f7fb;border-left:4px solid #0051A1;padding:.55rem .8rem;
+      margin:.4rem 0;font-size:.95rem}
+.quelle{font-size:.82rem;color:#5d6b7a;margin-top:2.5rem;border-top:1px solid
+        #e3e8ee;padding-top:.8rem}
+.filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.filter select,.filter input{font:inherit;font-size:.9rem;padding:.35rem .5rem;
+   border:1px solid #c9d6e5;border-radius:3px}
+.filter input[type=search]{min-width:260px}
+.leer{color:#6b7886;font-style:italic}
+</style></head><body>
+<header class="kopf"><div class="titel"><a href="index.html">AMNOG-Radar</a></div>
+<nav><a href="index.html">Übersicht</a><a href="liste.html">Alle Verfahren</a>
+<a href="wirkstoffe.html">Wirkstoffe</a><a href="suche.html">Endpunkte</a><a href="vergleich.html">Vergleichen</a><a href="zielgruppen.html">Zielgruppen</a><a href="gibt-es-das.html">Ähnliche finden</a><a href="unternehmen.html">Unternehmen</a><a href="anhoerungen.html">Anhörungen</a><a href="vorschau.html">Vorschau</a><a href="wolke.html">Wolke</a><a href="luecken.html">Lücken</a><a href="quelle.html">Quellen</a></nav></header>
+<main><h1>Wirkstoffe</h1>
+<p class="stand">580 Wirkstoffe, Stand 18.12.2026. Die Zahl nennt die Bewertungsverfahren zu diesem Wirkstoff.</p>
+<table><tr><th>Wirkstoff</th><th>Verfahren</th></tr>
+<tr><td><a href="wirkstoff/pembrolizumab.html">Pembrolizumab</a></td><td>41</td></tr>
+<tr><td><a href="wirkstoff/nivolumab.html">Nivolumab</a></td><td>33</td></tr>
+<tr><td><a href="wirkstoff/ivacaftor.html">Ivacaftor</a></td><td>27</td></tr>
+<tr><td><a href="wirkstoff/ivacaftor-tezacaftor-elexacaftor.html">Ivacaftor/Tezacaftor/Elexacaftor</a></td><td>17</td></tr>
+<tr><td><a href="wirkstoff/daratumumab.html">Daratumumab</a></td><td>15</td></tr>
+<tr><td><a href="wirkstoff/blinatumomab.html">Blinatumomab</a></td><td>14</td></tr>
+<tr><td><a href="wirkstoff/brentuximab-vedotin.html">Brentuximab Vedotin</a></td><td>13</td></tr>
+<tr><td><a href="wirkstoff/dupilumab.html">Dupilumab</a></td><td>13</td></tr>
+<tr><td><a href="wirkstoff/atezolizumab.html">Atezolizumab</a></td><td>12</td></tr>
+<tr><td><a href="wirkstoff/durvalumab.html">Durvalumab</a></td><td>12</td></tr>
+<tr><td><a href="wirkstoff/olaparib.html">Olaparib</a></td><td>12</td></tr>
+<tr><td><a href="wirkstoff/selpercatinib.html">Selpercatinib</a></td><td>12</td></tr>
+<tr><td><a href="wirkstoff/trastuzumab-deruxtecan.html">Trastuzumab deruxtecan</a></td><td>10</td></tr>
+<tr><td><a href="wirkstoff/upadacitinib.html">Upadacitinib</a></td><td>10</td></tr>
+<tr><td><a href="wirkstoff/ibrutinib.html">Ibrutinib</a></td><td>9</td></tr>
+<tr><td><a href="wirkstoff/secukinumab.html">Secukinumab</a></td><td>9</td></tr>
+<tr><td><a href="wirkstoff/tislelizumab.html">Tislelizumab</a></td><td>9</td></tr>
+<tr><td><a href="wirkstoff/cabozantinib.html">Cabozantinib</a></td><td>8</td></tr>
+<tr><td><a href="wirkstoff/cannabidiol.html">Cannabidiol</a></td><td>8</td></tr>
+<tr><td><a href="wirkstoff/dapagliflozin.html">Dapagliflozin</a></td><td>8</td></tr>
+<tr><td><a href="wirkstoff/abemaciclib.html">Abemaciclib</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/acalabrutinib.html">Acalabrutinib</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/axicabtagen-ciloleucel.html">Axicabtagen-Ciloleucel</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/burosumab.html">Burosumab</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/ceftolozan-tazobactam.html">Ceftolozan/Tazobactam</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/lenvatinib.html">Lenvatinib</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/nintedanib.html">Nintedanib</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/osimertinib.html">Osimertinib</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/tisagenlecleucel.html">Tisagenlecleucel</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/tofacitinib.html">Tofacitinib</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/venetoclax.html">Venetoclax</a></td><td>7</td></tr>
+<tr><td><a href="wirkstoff/aflibercept.html">Aflibercept</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/avapritinib.html">Avapritinib</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/baricitinib.html">Baricitinib</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/cemiplimab.html">Cemiplimab</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/empagliflozin.html">Empagliflozin</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/ipilimumab.html">Ipilimumab</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/ixekizumab.html">Ixekizumab</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/luspatercept.html">Luspatercept</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/mepolizumab.html">Mepolizumab</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/obinutuzumab.html">Obinutuzumab</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/ramucirumab.html">Ramucirumab</a></td><td>6</td></tr>
+<tr><td><a href="wirkstoff/bedaquilin.html">Bedaquilin</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/bimekizumab.html">Bimekizumab</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/dabrafenib.html">Dabrafenib</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/enzalutamid.html">Enzalutamid</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/fingolimod.html">Fingolimod</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/guselkumab.html">Guselkumab</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/letermovir.html">Letermovir</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/lumacaftor-ivacaftor.html">Lumacaftor/Ivacaftor</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/perampanel.html">Perampanel</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/ravulizumab.html">Ravulizumab</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/remdesivir.html">Remdesivir</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/ribociclib.html">Ribociclib</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/risankizumab.html">Risankizumab</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/selumetinib.html">Selumetinib</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/serplulimab.html">Serplulimab</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/somapacitan.html">Somapacitan</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/tezacaftor-ivacaftor.html">Tezacaftor/Ivacaftor</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/zanubrutinib.html">Zanubrutinib</a></td><td>5</td></tr>
+<tr><td><a href="wirkstoff/amivantamab.html">Amivantamab</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/asciminib.html">Asciminib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/avelumab.html">Avelumab</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/belantamab-mafodotin.html">Belantamab-Mafodotin</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/bosutinib.html">Bosutinib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/bulevirtid.html">Bulevirtid</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/carfilzomib.html">Carfilzomib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/concizumab.html">Concizumab</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/crizotinib.html">Crizotinib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/dolutegravir.html">Dolutegravir</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/encorafenib.html">Encorafenib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/enfortumab-vedotin.html">Enfortumab Vedotin</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/epcoritamab.html">Epcoritamab</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/filgotinib.html">Filgotinib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/glecaprevir-pibrentasvir.html">Glecaprevir/Pibrentasvir</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/insulin-degludec.html">Insulin degludec</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/iptacopan.html">Iptacopan</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/isatuximab.html">Isatuximab</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/ivosidenib.html">Ivosidenib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/lisocabtagen-maraleucel.html">Lisocabtagen maraleucel</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/marstacimab.html">Marstacimab</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/niraparib.html">Niraparib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/pegcetacoplan.html">Pegcetacoplan</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/pertuzumab.html">Pertuzumab</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/pertuzumab-trastuzumab.html">Pertuzumab/Trastuzumab</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/polatuzumab-vedotin.html">Polatuzumab Vedotin</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/riociguat.html">Riociguat</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/rucaparib.html">Rucaparib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/sacituzumab-govitecan.html">Sacituzumab govitecan</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/saxagliptin-metformin.html">Saxagliptin/Metformin</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/tafamidis.html">Tafamidis</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/trametinib.html">Trametinib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/trifluridin-tipiracil.html">Trifluridin/Tipiracil</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/vandetanib.html">Vandetanib</a></td><td>4</td></tr>
+<tr><td><a href="wirkstoff/abirateronacetat.html">Abirateronacetat</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/afatinib.html">Afatinib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/alectinib.html">Alectinib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/alirocumab.html">Alirocumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/apalutamid.html">Apalutamid</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/apixaban.html">Apixaban</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/apremilast.html">Apremilast</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/belimumab.html">Belimumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/benralizumab.html">Benralizumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/brivaracetam.html">Brivaracetam</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/brolucizumab.html">Brolucizumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/ceritinib.html">Ceritinib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/dalbavancin.html">Dalbavancin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/dapagliflozin-metformin.html">Dapagliflozin/Metformin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/darolutamid.html">Darolutamid</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/dimethylfumarat.html">Dimethylfumarat</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/dostarlimab.html">Dostarlimab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/dulaglutid.html">Dulaglutid</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/efgartigimod-alfa.html">Efgartigimod alfa</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/elosulfase-alfa.html">Elosulfase alfa</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/elotuzumab.html">Elotuzumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/elvitegravir-cobicistat-emtricitabin-tenofoviralafenamid.html">Elvitegravir/Cobicistat/Emtricitabin/Tenofoviralafenamid</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/emicizumab.html">Emicizumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/entrectinib.html">Entrectinib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/eribulin.html">Eribulin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/esketamin.html">Esketamin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/evolocumab.html">Evolocumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/faricimab.html">Faricimab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/finerenon.html">Finerenon</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/glofitamab.html">Glofitamab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/idecabtagen-vicleucel.html">Idecabtagen vicleucel</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/idelalisib.html">Idelalisib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/imipenem-cilastatin-relebactam.html">Imipenem/Cilastatin/Relebactam</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/inclisiran.html">Inclisiran</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/inebilizumab.html">Inebilizumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/isavuconazol.html">Isavuconazol</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/lanadelumab.html">Lanadelumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/ledipasvir-sofosbuvir.html">Ledipasvir/Sofosbuvir</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/linagliptin.html">Linagliptin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/melphalanflufenamid.html">Melphalanflufenamid</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/midostaurin.html">Midostaurin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/migalastat.html">Migalastat</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/nirsevimab.html">Nirsevimab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/olezarsen.html">Olezarsen</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/onasemnogen-abeparvovec.html">Onasemnogen-Abeparvovec</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/palbociclib.html">Palbociclib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/pirtobrutinib.html">Pirtobrutinib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/pitolisant.html">Pitolisant</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/pomalidomid.html">Pomalidomid</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/ponatinib.html">Ponatinib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/regorafenib.html">Regorafenib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/retigabin.html">Retigabin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/rilpivirin.html">Rilpivirin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/ruxolitinib.html">Ruxolitinib</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/sarilumab.html">Sarilumab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/saxagliptin.html">Saxagliptin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/setmelanotid.html">Setmelanotid</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/sitagliptin.html">Sitagliptin</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/sofosbuvir.html">Sofosbuvir</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/sofosbuvir-velpatasvir.html">Sofosbuvir/Velpatasvir</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/teclistamab.html">Teclistamab</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/vosoritid.html">Vosoritid</a></td><td>3</td></tr>
+<tr><td><a href="wirkstoff/abrocitinib.html">Abrocitinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/aclidiniumbromid.html">Aclidiniumbromid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/afamelanotid.html">Afamelanotid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/albutrepenonacog-alfa.html">Albutrepenonacog alfa</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/andexanet-alfa.html">Andexanet alfa</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/asfotase-alfa.html">Asfotase alfa</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ataluren.html">Ataluren</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/atidarsagen-autotemcel-otl-200.html">Atidarsagen autotemcel OTL-200</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/atogepant.html">Atogepant</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/avacopan.html">Avacopan</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/avatrombopag.html">Avatrombopag</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/axitinib.html">Axitinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/baloxavir-marboxil.html">Baloxavir marboxil</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/belatacept.html">Belatacept</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/belzutifan.html">Belzutifan</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/berotralstat.html">Berotralstat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/bictegravir-emtricitabin-tenofoviralafenamid.html">Bictegravir/Emtricitabin/Tenofoviralafenamid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/binimetinib.html">Binimetinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/brexucabtagen-autoleucel-autologe-anti-cd19-transduzierte-cd3-zellen.html">Brexucabtagen-Autoleucel/Autologe Anti-CD19-transduzierte CD3+ Zellen</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/brigatinib.html">Brigatinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/cabotegravir.html">Cabotegravir</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/caplacizumab.html">Caplacizumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/casirivimab-imdevimab.html">Casirivimab/Imdevimab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/cefiderocol.html">Cefiderocol</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ceftazidim-avibactam.html">Ceftazidim/Avibactam</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/cerliponase-alfa.html">Cerliponase alfa</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ciltacabtagen-autoleucel.html">Ciltacabtagen autoleucel</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/cobicistat.html">Cobicistat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/daridorexant.html">Daridorexant</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/darunavir-cobicistat-emtricitabin-tenofoviralafenamid.html">Darunavir/Cobicistat/Emtricitabin/Tenofoviralafenamid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/datopotamab-deruxtecan.html">Datopotamab deruxtecan</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/decitabin-cedazuridin.html">Decitabin/Cedazuridin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/delgocitinib.html">Delgocitinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/depemokimab.html">Depemokimab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/deucravacitinib.html">Deucravacitinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/deutivacaftor-tezacaftor-vanzacaftor.html">Deutivacaftor/Tezacaftor/Vanzacaftor</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/dolutegravir-abacavir-lamivudin.html">Dolutegravir/Abacavir/Lamivudin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/doravirin.html">Doravirin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/doravirin-lamivudin-tenofovirdisoproxil.html">Doravirin/Lamivudin/Tenofovirdisoproxil</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/duvelisib.html">Duvelisib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/eftrenonacog-alfa.html">Eftrenonacog alfa</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/elafibranor.html">Elafibranor</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/elbasvir-grazoprevir.html">Elbasvir/Grazoprevir</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/eliglustat.html">Eliglustat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/elinzanetant.html">Elinzanetant</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/elvitegravir-cobicistat-emtricitabin-tenofovirdisoproxil.html">Elvitegravir/Cobicistat/Emtricitabin/Tenofovirdisoproxil</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/emtricitabin-rilpivirin-tenofovirdisoproxil.html">Emtricitabin/Rilpivirin/Tenofovirdisoproxil</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/eravacyclin.html">Eravacyclin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/erdnussprotein-als-entfettetes-pulver-von-arachis-hypogaea-l-semen-erdnusse.html">Erdnussprotein als entfettetes Pulver von Arachis hypogaea L., semen (Erdnüsse)</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/erenumab.html">Erenumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/evinacumab.html">Evinacumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/exagamglogen-autotemcel.html">Exagamglogen autotemcel</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/extrakt-aus-cannabis-sativa.html">Extrakt aus Cannabis Sativa</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/fedratinib.html">Fedratinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/fenfluramin.html">Fenfluramin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/fidaxomicin.html">Fidaxomicin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/fluticasonfuroat-umeclidinium-vilanterol.html">Fluticasonfuroat/Umeclidinium/Vilanterol</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/fluticasonfuroat-vilanterol-trifenatat.html">Fluticasonfuroat/Vilanterol-Trifenatat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/gadopiclenol.html">Gadopiclenol</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/glycerolphenylbutyrat.html">Glycerolphenylbutyrat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/idebenon.html">Idebenon</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/imlifidase.html">Imlifidase</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ingenolmebutat.html">Ingenolmebutat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/inotuzumab-ozogamicin.html">Inotuzumab ozogamicin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/insulin-degludec-liraglutid.html">Insulin degludec/Liraglutid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/insulin-glargin-lixisenatid.html">Insulin glargin/Lixisenatid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/insulin-icodec.html">Insulin icodec</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ixazomib.html">Ixazomib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/linzagolix.html">Linzagolix</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/lisdexamfetamindimesilat.html">Lisdexamfetamindimesilat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/lomitapid.html">Lomitapid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/lorlatinib.html">Lorlatinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/macitentan.html">Macitentan</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/maralixibat.html">Maralixibat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/melatonin.html">Melatonin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/mexiletin.html">Mexiletin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/mirikizumab.html">Mirikizumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/mirvetuximab-soravtansin.html">Mirvetuximab-Soravtansin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/momelotinib.html">Momelotinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/nemolizumab.html">Nemolizumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/nerandomilast.html">Nerandomilast</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/niraparib-abirateronacetat.html">Niraparib/Abirateronacetat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/nirmatrelvir-ritonavir.html">Nirmatrelvir/Ritonavir</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/nonacog-beta-pegol.html">Nonacog beta pegol</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/nusinersen.html">Nusinersen</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ocrelizumab.html">Ocrelizumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ocriplasmin.html">Ocriplasmin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/odronextamab.html">Odronextamab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/olipudase-alfa.html">Olipudase alfa</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/omaveloxolon.html">Omaveloxolon</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ozanimod.html">Ozanimod</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/pasireotid.html">Pasireotid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/patiromer.html">Patiromer</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/patisiran.html">Patisiran</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/pegvaliase.html">Pegvaliase</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ponesimod.html">Ponesimod</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/radium-223-dichlorid.html">Radium-223-dichlorid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/regadenoson.html">Regadenoson</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/relugolix-estradiol-norethisteronacetat.html">Relugolix/Estradiol/Norethisteronacetat</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/remimazolam.html">Remimazolam</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/repotrectinib.html">Repotrectinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/retifanlimab.html">Retifanlimab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/rimegepant.html">Rimegepant</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/risdiplam.html">Risdiplam</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sacubitril-valsartan.html">Sacubitril/Valsartan</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sebelipase-alfa.html">Sebelipase alfa</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/selinexor.html">Selinexor</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/semaglutid.html">Semaglutid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sepiapterin.html">Sepiapterin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sitagliptin-metformin.html">Sitagliptin/Metformin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sofosbuvir-velpatasvir-voxilaprevir.html">Sofosbuvir/Velpatasvir/Voxilaprevir</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/solriamfetol.html">Solriamfetol</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sotatercept.html">Sotatercept</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sotorasib.html">Sotorasib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sparsentan.html">Sparsentan</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sucroferric-oxyhydroxide.html">Sucroferric Oxyhydroxide</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/sugemalimab.html">Sugemalimab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/tafasitamab.html">Tafasitamab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/talazoparib.html">Talazoparib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/tebentafusp.html">Tebentafusp</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/teduglutid.html">Teduglutid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/tenofoviralafenamid.html">Tenofoviralafenamid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/teriflunomid.html">Teriflunomid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/tezepelumab.html">Tezepelumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/ticagrelor.html">Ticagrelor</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/tirzepatid.html">Tirzepatid</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/tixagevimab-cilgavimab.html">Tixagevimab/Cilgavimab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/toripalimab.html">Toripalimab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/tralokinumab.html">Tralokinumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/trastuzumab-emtansin.html">Trastuzumab Emtansin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/tremelimumab.html">Tremelimumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/tucatinib.html">Tucatinib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/vamorolon.html">Vamorolon</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/vedolizumab.html">Vedolizumab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/vemurafenib.html">Vemurafenib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/vigabatrin.html">Vigabatrin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/vildagliptin.html">Vildagliptin</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/vismodegib.html">Vismodegib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/vorasidenib.html">Vorasidenib</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/voretigen-neparvovec.html">Voretigen Neparvovec</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/vutrisiran.html">Vutrisiran</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/zolbetuximab.html">Zolbetuximab</a></td><td>2</td></tr>
+<tr><td><a href="wirkstoff/abaloparatid.html">Abaloparatid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/aclidiniumbromid-formoterol.html">Aclidiniumbromid/Formoterol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/acoramidis.html">Acoramidis</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/aficamten.html">Aficamten</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/albiglutid.html">Albiglutid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/alipogentiparvovec.html">Alipogentiparvovec</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/aliskiren-amlodipin.html">Aliskiren/Amlodipin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/allogene-genetisch-modifizierte-t-zellen.html">Allogene, genetisch modifizierte T-Zellen</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/alpelisib.html">Alpelisib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/amikacin-liposomal.html">Amikacin (liposomal)</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/angiotensin-ii-acetat.html">Angiotensin-II-Acetat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/anifrolumab.html">Anifrolumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/artesunat.html">Artesunat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/azilsartan-medoxomil.html">Azilsartan Medoxomil</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/aztreonam-avibactam.html">Aztreonam/Avibactam</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/beclometason-formoterol-glycopyrronium.html">Beclometason/Formoterol/Glycopyrronium</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/belumosudil.html">Belumosudil</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/bempedoinsaure.html">Bempedoinsäure</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/bempedoinsaure-ezetimib.html">Bempedoinsäure/Ezetimib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/beremagen-geperpavec.html">Beremagen geperpavec</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/betibeglogene-autotemcel.html">Betibeglogene Autotemcel</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/bevacizumab.html">Bevacizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/bezlotoxumab.html">Bezlotoxumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/birkenrindenextrakt.html">Birkenrindenextrakt</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/boceprevir.html">Boceprevir</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/brodalumab.html">Brodalumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/bromfenac.html">Bromfenac</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/cabazitaxel.html">Cabazitaxel</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/calcifediol.html">Calcifediol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/canagliflozin.html">Canagliflozin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/canagliflozin-metformin.html">Canagliflozin/Metformin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/capivasertib.html">Capivasertib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/capmatinib.html">Capmatinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/cariprazin.html">Cariprazin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/cefepim-enmetazobactam.html">Cefepim/Enmetazobactam</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ceftarolinfosamil.html">Ceftarolinfosamil</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/cenegermin.html">Cenegermin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/cenobamat.html">Cenobamat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/chloroprocain.html">Chloroprocain</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/cholsaure.html">Cholsäure</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/cipaglucosidase-alfa.html">Cipaglucosidase alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/cladribin.html">Cladribin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/clascoteron.html">Clascoteron</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/clesrovimab.html">Clesrovimab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/cobimetinib.html">Cobimetinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/colchicin.html">Colchicin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/colestilan.html">Colestilan</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/collagenase-aus-clostridium-histolyticum.html">Collagenase aus Clostridium histolyticum</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/crizanlizumab.html">Crizanlizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/crovalimab.html">Crovalimab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/dabigatranetexilat.html">Dabigatranetexilat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/daclatasvir.html">Daclatasvir</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/dacomitinib.html">Dacomitinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/damoctocog-alfa-pegol.html">Damoctocog alfa pegol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/danicopan.html">Danicopan</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/daraxonrasib.html">Daraxonrasib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/darvadstrocel.html">Darvadstrocel</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/dasabuvir.html">Dasabuvir</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/daunorubicin-cytarabin.html">Daunorubicin/Cytarabin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/decitabin.html">Decitabin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/defibrotid.html">Defibrotid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/delamanid.html">Delamanid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/denosumab.html">Denosumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/dexmedetomidin.html">Dexmedetomidin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/difelikefalin.html">Difelikefalin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/diflunisal.html">Diflunisal</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/dinutuximab-beta.html">Dinutuximab beta</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/diroximelfumarat.html">Diroximelfumarat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/dolutegravir-lamivudin.html">Dolutegravir/Lamivudin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/dolutegravir-rilpivirin.html">Dolutegravir/Rilpivirin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/donanemab.html">Donanemab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/donidalorsen.html">Donidalorsen</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/dorocubicel-nicht-expandierte-allogene-cd34-zellen-aus-der-nabelschnur.html">Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der Nabelschnur</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/doxecitin-doxribtimin.html">Doxecitin/Doxribtimin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/edoxaban.html">Edoxaban</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/efanesoctocog-alfa.html">Efanesoctocog alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/efbemalenograstim-alfa.html">Efbemalenograstim alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/efmoroctocog-alfa.html">Efmoroctocog alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/elacestrant.html">Elacestrant</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/eladocagene-exuparvovec.html">Eladocagene exuparvovec</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/elranatamab.html">Elranatamab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/empagliflozin-linagliptin.html">Empagliflozin/Linagliptin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/empagliflozin-metformin.html">Empagliflozin/Metformin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/emtricitabin-rilpivirin-tenofoviralafenamid.html">Emtricitabin/Rilpivirin/Tenofoviralafenamid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/emtricitabin-tenofoviralafenamid.html">Emtricitabin/Tenofoviralafenamid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/enalapril.html">Enalapril</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/eplontersen.html">Eplontersen</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/eptinezumab.html">Eptinezumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/erdafitinib.html">Erdafitinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ertugliflozin.html">Ertugliflozin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ertugliflozin-sitagliptin.html">Ertugliflozin/Sitagliptin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/eszopiclon.html">Eszopiclon</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/etelcalcetid.html">Etelcalcetid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/etranacogen-dezaparvovec.html">Etranacogen Dezaparvovec</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/etrasimod.html">Etrasimod</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/extrakt-aus-cannabisbluten.html">Extrakt aus Cannabisblüten</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/fampridin.html">Fampridin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/fezolinetant.html">Fezolinetant</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/fosdenopterin.html">Fosdenopterin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/fostamatinib.html">Fostamatinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/fostemsavir.html">Fostemsavir</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/fremanezumab.html">Fremanezumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/fruquintinib.html">Fruquintinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/futibatinib.html">Futibatinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/galcanezumab.html">Galcanezumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ganaxolon.html">Ganaxolon</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/garadacimab.html">Garadacimab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/gaxilose.html">Gaxilose</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/gemtuzumab-ozogamicin.html">Gemtuzumab Ozogamicin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/gilteritinib.html">Gilteritinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/givinostat.html">Givinostat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/givosiran.html">Givosiran</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/glasdegib.html">Glasdegib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/glucarpidase.html">Glucarpidase</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/glycopyrronium.html">Glycopyrronium</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/glycopyrroniumbromid.html">Glycopyrroniumbromid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/gozetotid.html">Gozetotid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/hydrocortison.html">Hydrocortison</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ibalizumab.html">Ibalizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/icosapent-ethyl.html">Icosapent-Ethyl</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/imetelstat.html">Imetelstat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/imlunestrant.html">Imlunestrant</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/inavolisib.html">Inavolisib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/indacaterol-glycopyrronium.html">Indacaterol/Glycopyrronium</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/indacaterol-mometason.html">Indacaterol/Mometason</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/indacaterolacetat-glycopyrroniumbromid-mometasonfuroat.html">Indacaterolacetat/Glycopyrroniumbromid/Mometasonfuroat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/indigocarmin.html">Indigocarmin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/inotersen.html">Inotersen</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/isofluran.html">Isofluran</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ivermectin.html">Ivermectin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/landiololhydrochlorid.html">Landiololhydrochlorid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/larotrectinib.html">Larotrectinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lasmiditan.html">Lasmiditan</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/latanoprost-netarsudil.html">Latanoprost/Netarsudil</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lazertinib.html">Lazertinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lebrikizumab.html">Lebrikizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lecanemab.html">Lecanemab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/leniolisib.html">Leniolisib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/levofloxacin-dexamethason.html">Levofloxacin/Dexamethason</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/linaclotid.html">Linaclotid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/linvoseltamab.html">Linvoseltamab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lixisenatid.html">Lixisenatid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lonafarnib.html">Lonafarnib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lonapegsomatropin.html">Lonapegsomatropin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/loncastuximab-tesirin.html">Loncastuximab tesirin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lonoctocog-alfa.html">Lonoctocog alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lumasiran.html">Lumasiran</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lurasidon.html">Lurasidon</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lurbinectedin.html">Lurbinectedin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lusutrombopag.html">Lusutrombopag</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lutetium-177lu-vipivotidtetraxetan.html">Lutetium (177Lu) Vipivotidtetraxetan</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lutetium-177lu-oxodotreotid.html">Lutetium-(177Lu)-Oxodotreotid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/macimorelinacetate.html">Macimorelinacetate</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/maribavir.html">Maribavir</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/mavacamten.html">Mavacamten</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/mavorixafor.html">Mavorixafor</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/meropenem-vaborbactam.html">Meropenem/Vaborbactam</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/metreleptin.html">Metreleptin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/mirabegron.html">Mirabegron</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/mirdametinib.html">Mirdametinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/misoprostol.html">Misoprostol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/mogamulizumab.html">Mogamulizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/mosunetuzumab.html">Mosunetuzumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/naldemedin.html">Naldemedin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/nalmefen.html">Nalmefen</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/natrium-zirkonium-cyclosilikat.html">Natrium-Zirkonium-Cyclosilikat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/natriumthiosulfat.html">Natriumthiosulfat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/necitumumab.html">Necitumumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/nepafenac.html">Nepafenac</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/neratinib.html">Neratinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/netupitant-palonosetron.html">Netupitant/Palonosetron</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/nipocalimab.html">Nipocalimab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/nirogacestat.html">Nirogacestat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/nivolumab-relatlimab.html">Nivolumab/Relatlimab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/nogapendekin-alfa-inbakicept.html">Nogapendekin alfa inbakicept</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/obeticholsaure.html">Obeticholsäure</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/obicetrapib.html">Obicetrapib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/obicetrapib-ezetimib.html">Obicetrapib/Ezetimib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/odevixibat.html">Odevixibat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/olaratumab.html">Olaratumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/olodaterol.html">Olodaterol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/olopatadin-mometason.html">Olopatadin/Mometason</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ombitasvir-paritaprevir-ritonavir.html">Ombitasvir/Paritaprevir/Ritonavir</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/opicapon.html">Opicapon</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/osilodrostat.html">Osilodrostat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ospemifen.html">Ospemifen</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/palopegteriparatid.html">Palopegteriparatid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/panobinostat.html">Panobinostat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/parathyroidhormon.html">Parathyroidhormon</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/pegunigalsidase-alfa.html">Pegunigalsidase alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/pegzilarginase.html">Pegzilarginase</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/pemigatinib.html">Pemigatinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/piperaquintetraphosphat-dihydroartemisinin.html">Piperaquintetraphosphat/Dihydroartemisinin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/pirfenidon.html">Pirfenidon</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/pitavastatin.html">Pitavastatin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/pixantron.html">Pixantron</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/plozasiran.html">Plozasiran</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/polihexanid.html">Polihexanid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/pralsetinib.html">Pralsetinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/prasteron.html">Prasteron</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/pretomanid.html">Pretomanid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/propranolol.html">Propranolol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/quizartinib.html">Quizartinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/relugolix.html">Relugolix</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/remibrutinib.html">Remibrutinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/reslizumab.html">Reslizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/resmetirom.html">Resmetirom</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/rezafungin.html">Rezafungin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/rilzabrutinib.html">Rilzabrutinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ripretinib.html">Ripretinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/rivaroxaban.html">Rivaroxaban</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/rolapitant.html">Rolapitant</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/romosozumab.html">Romosozumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ropeginterferon-alfa-2b.html">Ropeginterferon alfa-2b</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/roxadustat.html">Roxadustat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/rozanolixizumab.html">Rozanolixizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/rurioctocog-alfa-pegol.html">Rurioctocog alfa pegol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/safinamid.html">Safinamid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/sargramostim.html">Sargramostim</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/satralizumab.html">Satralizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/sebetralstat.html">Sebetralstat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/seladelpar.html">Seladelpar</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/selexipag.html">Selexipag</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/siltuximab.html">Siltuximab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/simeprevir.html">Simeprevir</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/simoctocog-alfa.html">Simoctocog alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/sipavibart.html">Sipavibart</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/siponimod.html">Siponimod</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/sipuleucel-t.html">Sipuleucel-T</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/sirolimus.html">Sirolimus</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/somatrogon.html">Somatrogon</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/sonidegib.html">Sonidegib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/sotrovimab.html">Sotrovimab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/spesolimab.html">Spesolimab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/sutimlimab.html">Sutimlimab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tabelecleucel.html">Tabelecleucel</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tafluprost-timolol.html">Tafluprost/Timolol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tagraxofusp.html">Tagraxofusp</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/talimogen-laherparepvec.html">Talimogen laherparepvec</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/talquetamab.html">Talquetamab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tarlatamab.html">Tarlatamab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tasimelteon.html">Tasimelteon</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tegafur-gimeracil-oteracil.html">Tegafur/Gimeracil/Oteracil</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/telaprevir.html">Telaprevir</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/telotristatethyl.html">Telotristatethyl</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/teplizumab.html">Teplizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tepotinib.html">Tepotinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/teprotumumab.html">Teprotumumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tildrakizumab.html">Tildrakizumab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tiotropium-olodaterol.html">Tiotropium/Olodaterol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tiratricol.html">Tiratricol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tirbanibulin.html">Tirbanibulin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tisotumab-vedotin.html">Tisotumab vedotin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tivozanib.html">Tivozanib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tofersen.html">Tofersen</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tolebrutinib.html">Tolebrutinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/tovorafenib.html">Tovorafenib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/trifaroten.html">Trifaroten</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/trofinetid.html">Trofinetid</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/turoctocog-alfa.html">Turoctocog alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/turoctocog-alfa-pegol.html">Turoctocog alfa pegol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/ublituximab.html">Ublituximab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/umeclidinium.html">Umeclidinium</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/umeclidinium-vilanterol.html">Umeclidinium/Vilanterol</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/vadadustat.html">Vadadustat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/valoctocogen-roxaparvovec.html">Valoctocogen Roxaparvovec</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/velmanase-alfa.html">Velmanase alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/vericiguat.html">Vericiguat</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/vestronidase-alfa.html">Vestronidase alfa</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/vibegron.html">Vibegron</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/vildagliptin-metformin.html">Vildagliptin/Metformin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/vimseltinib.html">Vimseltinib</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/voclosporin.html">Voclosporin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/volanesorsen.html">Volanesorsen</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/vortioxetin.html">Vortioxetin</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/voxelotor.html">Voxelotor</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/zanidatamab.html">Zanidatamab</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/zilucoplan.html">Zilucoplan</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/zuranolon.html">Zuranolon</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/lebende-larven-von-lucilia-sericata.html">lebende Larven von Lucilia sericata</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/radamts13.html">rADAMTS13</a></td><td>1</td></tr>
+<tr><td><a href="wirkstoff/rdesat-6-rcfp-10.html">rdESAT-6 /rCFP-10</a></td><td>1</td></tr>
+</table>
+<p class="quelle">Quelle der Verfahrensdaten: Gemeinsamer Bundesausschuss,
+<a href="https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/" target="_blank" rel="noopener">Nutzenbewertung nach Paragraf 35a SGB V</a>.
+Quelle der Erstattungsbeträge: GKV-Spitzenverband,
+<a href="https://www.gkv-spitzenverband.de/krankenversicherung/ebv-nach-130b-36898.html" target="_blank" rel="noopener">Erstattungsbeträge nach Paragraf 130b SGB V</a>.
+Alle Angaben im Wortlaut der Quelle, Stand 18.12.2026. Monitor Versorgungsforschung,
+eRelation AG, Bonn.</p>
+</main></body></html>

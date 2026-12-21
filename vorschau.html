@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Was als Nächstes kommt | AMNOG-Radar</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Lato,'Segoe UI',Arial,sans-serif;color:#1b1b1b;
+     background:#fff;line-height:1.55;font-size:16px}
+a{color:#0051A1}
+header.kopf{background:#0051A1;color:#fff;padding:1.1rem 1.4rem}
+header.kopf a{color:#fff;text-decoration:none}
+header.kopf .titel{font-size:1.25rem;font-weight:700}
+header.kopf nav{margin-top:.5rem;font-size:.92rem}
+header.kopf nav a{margin-right:1.2rem;opacity:.92}
+main{max-width:1120px;margin:0 auto;padding:1.6rem 1.4rem 4rem}
+h1{font-size:1.65rem;line-height:1.25;margin:.2rem 0 .4rem;color:#0051A1}
+h2{font-size:1.2rem;margin:2rem 0 .6rem;color:#0051A1;
+   border-bottom:2px solid #e6ecf4;padding-bottom:.3rem}
+h3{font-size:1.02rem;margin:1.3rem 0 .4rem}
+.stand{color:#5d6b7a;font-size:.86rem}
+.kacheln{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.2rem 0}
+.kachel{flex:1 1 150px;background:#f4f7fb;border-left:4px solid #0051A1;
+        padding:.7rem .9rem}
+.kachel .zahl{font-size:1.6rem;font-weight:700;color:#0051A1;display:block}
+.kachel .was{font-size:.82rem;color:#4a5765}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6rem 0}
+th,td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid #e3e8ee;
+      vertical-align:top}
+th{background:#f4f7fb;color:#28384a;font-weight:700}
+.knopf{display:inline-block;background:#BE9E53;color:#fff;text-decoration:none;
+       padding:.42rem .9rem;border-radius:3px;font-size:.9rem;font-weight:700}
+.steckbrief dt{font-weight:700;color:#4a5765;font-size:.82rem;
+               margin-top:.6rem}
+.steckbrief dd{margin:0}
+.zeitleiste{list-style:none;padding:0;margin:.6rem 0;border-left:3px solid
+            #e6ecf4}
+.zeitleiste li{padding:.25rem 0 .25rem 1rem;position:relative;font-size:.93rem}
+.zeitleiste li::before{content:'';position:absolute;left:-7px;top:.75rem;
+   width:11px;height:11px;border-radius:50%;background:#c9d6e5}
+.zeitleiste li.da::before{background:#0051A1}
+.marke{display:inline-block;font-size:.78rem;padding:.12rem .5rem;
+       border-radius:2px;background:#eef2f7;color:#33475e;white-space:nowrap}
+.satz{background:#f4f7fb;border-left:4px solid #0051A1;padding:.55rem .8rem;
+      margin:.4rem 0;font-size:.95rem}
+.quelle{font-size:.82rem;color:#5d6b7a;margin-top:2.5rem;border-top:1px solid
+        #e3e8ee;padding-top:.8rem}
+.filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.filter select,.filter input{font:inherit;font-size:.9rem;padding:.35rem .5rem;
+   border:1px solid #c9d6e5;border-radius:3px}
+.filter input[type=search]{min-width:260px}
+.leer{color:#6b7886;font-style:italic}
+
+#strahl{margin:22px 0 10px}
+.zbahn{display:grid;grid-template-columns:200px 1fr;gap:10px;
+  align-items:center;margin-bottom:7px;min-height:38px}
+.zbahn .wname{font-size:.84rem;text-align:right;color:#333;
+  line-height:1.25}
+.zbahn .wname b{display:block;font-weight:700}
+.zbahn .wname>span:not(.kz){color:#6b7684;font-size:.76rem;display:block}
+.zbahn .wname .kz{margin-top:2px;white-space:normal;display:flex;
+  justify-content:flex-end;flex-wrap:wrap;gap:3px}
+.zbahn .wname .kz .merk{margin:0 0 0 3px}
+/* Der Schwerpunkt: der gemessene Median, nicht das Mittel. */
+.mitte{position:absolute;top:2px;bottom:2px;width:2px;
+  background:#8a6d2f;opacity:.8;border-radius:1px}
+.zgleis{position:relative;height:30px;border-bottom:1px solid #d6dee7}
+.zgleis .bal{position:absolute;top:9px;height:7px;border-radius:4px;
+  background:#c8d6e6}
+.zgleis .pkt{position:absolute;top:6px;width:13px;height:13px;
+  border-radius:50%;border:2px solid #fff;transform:translateX(-6px)}
+.pkt.p-pruef{background:#9db4cc}
+.pkt.p-gut{background:#0051A1}
+.pkt.p-zul{background:#00804a}
+.zgleis .fenster{position:absolute;top:5px;height:15px;
+  background:repeating-linear-gradient(135deg,#f0e9d8 0 5px,
+  #e6dcc3 5px 10px);border-radius:3px;border:1px solid #ddd0ad}
+.zachse{display:flex;justify-content:space-between;margin-left:210px;
+  font-size:.76rem;color:#777;margin-top:2px}
+.zlegende{display:flex;flex-wrap:wrap;gap:16px;margin:10px 0 0 210px;
+  font-size:.78rem;color:#555}
+.zlegende i{display:inline-block;width:11px;height:11px;border-radius:50%;
+  margin-right:5px;vertical-align:-1px}
+.zlegende em{display:inline-block;width:18px;height:9px;border-radius:3px;
+  background:repeating-linear-gradient(135deg,#f0e9d8 0 5px,
+  #e6dcc3 5px 10px);border:1px solid #ddd0ad;margin-right:5px;
+  vertical-align:-1px}
+.merk{font-size:.74rem;background:#f0e9d8;color:#7a6530;padding:1px 6px;
+  border-radius:9px;white-space:nowrap;margin-left:4px}
+.merk.orph{background:#e4edf7;color:#2b5580}
+.hublink{font-size:.78rem}
+@media(max-width:700px){
+  .zbahn{grid-template-columns:1fr;gap:3px}
+  .zbahn .wname{text-align:left}
+  .zachse,.zlegende{margin-left:0}
+}
+</style>
+<style>
+.blaettern button{font:inherit;font-size:.9rem;padding:.3rem .8rem;
+  border:1px solid #c9d6e5;background:#f4f7fb;border-radius:3px;cursor:pointer}
+.blaettern button[disabled]{opacity:.4;cursor:default}
+.gegen{display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0}
+.gegen>div{flex:1 1 300px;background:#f4f7fb;border-left:4px solid #0051A1;
+  padding:.8rem 1rem;min-width:280px}
+.gegen h3{margin:.1rem 0 .5rem;color:#0051A1}
+.gegen dl{margin:0;font-size:.92rem}
+.gegen dt{font-weight:700;color:#4a5765;font-size:.8rem;margin-top:.55rem}
+.gegen dd{margin:0}
+.weg{background:#fff;border:1px dashed #c9d6e5;padding:.8rem 1rem;
+  color:#6b7886;font-style:italic}
+</style></head><body>
+<header class="kopf"><div class="titel"><a href="index.html">AMNOG-Radar</a></div>
+<nav><a href="index.html">Übersicht</a><a href="liste.html">Alle Verfahren</a>
+<a href="wirkstoffe.html">Wirkstoffe</a><a href="suche.html">Endpunkte</a><a href="vergleich.html">Vergleichen</a><a href="zielgruppen.html">Zielgruppen</a><a href="gibt-es-das.html">Ähnliche finden</a><a href="unternehmen.html">Unternehmen</a><a href="anhoerungen.html">Anhörungen</a><a href="vorschau.html">Vorschau</a><a href="wolke.html">Wolke</a><a href="luecken.html">Lücken</a><a href="quelle.html">Quellen</a></nav></header>
+<main>
+<h1>Was als Nächstes kommt</h1>
+<p class="vor">57 Wirkstoffe haben in der Europäischen Union
+eine Zulassung oder eine Empfehlung des Ausschusses für Humanarzneimittel,
+aber noch kein Verfahren nach Paragraf 35a SGB V. Nach dem Gesetz ist das
+Dossier zum Zeitpunkt des erstmaligen Inverkehrbringens einzureichen, der
+Beschluss ergeht binnen sechs Monaten nach Beginn der Bewertung.</p>
+
+<h2>Der Zeitstrahl</h2>
+<p class="stand">Die 40 jüngsten der Auswahl. Ein Punkt ist
+ein Datum aus der Arzneimitteltabelle der EMA, das schraffierte Feld das
+Fenster, in dem das Verfahren beim G-BA zu erwarten ist.</p>
+<div id="strahl"></div>
+<div class="zachse" id="zachse"></div>
+<p class="zlegende">
+  <span><i class="p-pruef"></i>Prüfung begann</span>
+  <span><i class="p-gut"></i>Ausschuss empfahl</span>
+  <span><i class="p-zul"></i>EU-Zulassung</span>
+  <span><em></em>Verfahren zu erwarten</span>
+</p>
+<p class="stand">Das Fenster ist gemessen, nicht geschätzt. Grundlage
+sind 515 Wirkstoffe, die in beiden Beständen stehen und nach dem
+1. Januar 2011 zugelassen wurden. Zwischen EU-Zulassung und
+Verfahrensbeginn liegen im Median <b>50 Tage</b>, im
+zehnten bis neunzigsten Perzentil <b>23 bis 457 Tage</b>.
+Das Fenster zeigt diese Spanne, nicht ein einzelnes Datum, der
+dunkle Strich den Median. Wo erst eine Empfehlung des Ausschusses
+vorliegt, sind weitere <b>60 Tage</b> aufgeschlagen, denn so
+lange braucht die Kommission im Median bis zur Zulassung, gemessen an
+944 Paaren. Gerechnet mit
+<span class="mono">am_vorschau.py</span>.</p>
+
+
+<div class="filter">
+  <label>Therapiegebiet <select id="gebiet"></select></label>
+  <label>Knowledge-Hub <select id="hub"></select></label>
+  <label>Stufe <select id="stufe">
+    <option value="">beide Stufen</option>
+    <option value="gutachten">CHMP-Empfehlung</option>
+    <option value="zulassung">EU-Zulassung</option>
+  </select></label>
+  <label>Suchen <input id="suche" type="search"
+    placeholder="zum Beispiel Onkologie oder Novartis"></label>
+</div>
+
+<p class="treffer"><b id="zahl">0</b> Wirkstoffe</p>
+<p class="filter"><button class="knopf" id="d_xls">Auswahl als Excel</button> <button class="knopf" id="d_doc">Auswahl als Word</button> <button class="knopf" id="d_png">Auswahl als Bild</button></p>
+<table id="tabelle" class="liste"></table>
+
+<h2>Was hier nicht steht, und warum</h2>
+<p class="stand">Nicht jede Zulassung führt zu einer Nutzenbewertung.
+119 Einträge der letzten drei Jahre sind deshalb ausgenommen:</p>
+<ul class="stand">
+  <li><b>Kein neuer Wirkstoff.</b> Derselbe Stoff war in der Europäischen
+  Union schon mehr als ein Jahr früher zugelassen. Furosemid, Levodopa
+  und Ketamin tauchen 2026 als zentrale Zulassung auf, ohne neu zu sein.
+  Erkannt wird das an der EMA-Tabelle selbst, nicht geraten.</li>
+  <li><b>Generika und Biosimilars.</b> Die EMA-Tabelle führt dafür eigene
+  Spalten, aus denen die Zuordnung stammt.</li>
+  <li><b>Impfstoffe.</b> Sie laufen über die Schutzimpfungs-Richtlinie,
+  nicht über Paragraf 35a.</li>
+  <li><b>Zurückgezogene, versagte, erloschene und ruhende Zulassungen.</b></li>
+</ul>
+<p class="stand">⚠ Diese Seite sagt, was nach Aktenlage ansteht. Sie sagt
+nicht, dass es kommt. Ein Unternehmer entscheidet selbst, ob er ein
+zugelassenes Mittel in Deutschland in Verkehr bringt. Bleibt das
+Inverkehrbringen aus, gibt es kein Verfahren. Umgekehrt kann ein
+Wirkstoff, der hier fehlt, trotzdem bewertet werden, etwa bei einer
+Erweiterung des Anwendungsgebiets eines längst zugelassenen Mittels.</p>
+<p class="stand">Die Zuordnung zu einem Knowledge-Hub stammt aus dem
+Zulassungsradar des Versorgungsforschungs-Hubs und reicht nur so weit,
+wie dieses Radar zurückblickt, also 180 Tage. Ältere Einträge tragen
+keinen Hub, auch wenn einer passen würde.</p>
+
+<p class="quelle">Quelle der Verfahrensdaten: Gemeinsamer Bundesausschuss,
+<a href="https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/" target="_blank" rel="noopener">Nutzenbewertung nach Paragraf 35a SGB V</a>.
+Quelle der Erstattungsbeträge: GKV-Spitzenverband,
+<a href="https://www.gkv-spitzenverband.de/krankenversicherung/ebv-nach-130b-36898.html" target="_blank" rel="noopener">Erstattungsbeträge nach Paragraf 130b SGB V</a>.
+Alle Angaben im Wortlaut der Quelle, Stand 18.12.2026. Monitor Versorgungsforschung,
+eRelation AG, Bonn.</p>
+</main><script>
+const DATEN = [{"name": "Ambelvist", "nummer": "EMEA/H/C/006443", "wirkstoff": "gadoquatrane", "stufe": "gutachten", "datum": "2026-12-10", "gutachten_am": "2026-12-10", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Magnetic Resonance Imaging", "atc": "V08CA", "gruppe": "Contrast media", "inhaber": "Bayer AG", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Lipfendra", "nummer": "EMEA/H/C/006815", "wirkstoff": "enlicitide decanoate", "stufe": "gutachten", "datum": "2026-12-10", "gutachten_am": "2026-12-10", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Hypercholesterolemia;Dyslipidemias", "atc": "C10AX", "gruppe": "Lipid modifying agents", "inhaber": "Merck Sharp & Dohme B.V.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["kardio"], "kein_verfahren_erwartet": []}, {"name": "Pasatru", "nummer": "EMEA/H/C/005750", "wirkstoff": "garetosmab", "stufe": "gutachten", "datum": "2026-12-10", "gutachten_am": "2026-12-10", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Myositis Ossificans", "atc": "", "gruppe": "", "inhaber": "Regeneron Ireland Designated Activity Company (DAC)", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["muskel"], "kein_verfahren_erwartet": []}, {"name": "Secorzio", "nummer": "EMEA/H/C/007131", "wirkstoff": "enlicitide decanoate", "stufe": "gutachten", "datum": "2026-12-10", "gutachten_am": "2026-12-10", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Hypercholesterolemia;Dyslipidemias", "atc": "C10AX", "gruppe": "Lipid modifying agents", "inhaber": "Merck Sharp & Dohme B.V.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["kardio"], "kein_verfahren_erwartet": []}, {"name": "Talemqi", "nummer": "EMEA/H/C/006896", "wirkstoff": "taletrectinib adipate", "stufe": "gutachten", "datum": "2026-12-10", "gutachten_am": "2026-12-10", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Carcinoma, Non-Small-Cell Lung", "atc": "L01EX", "gruppe": "Antineoplastic agents", "inhaber": "Eisai GmbH", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Yorlivi", "nummer": "EMEA/H/C/006515", "wirkstoff": "norucholic acid", "stufe": "gutachten", "datum": "2026-12-10", "gutachten_am": "2026-12-10", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Cholangitis, Sclerosing", "atc": "A05AA", "gruppe": "Bile and liver therapy", "inhaber": "Dr. Falk Pharma GmbH", "orphan": true, "prime": false, "bedingt": true, "atmp": false, "hubs": ["ncd"], "kein_verfahren_erwartet": []}, {"name": "Pimjetmi", "nummer": "EMEA/H/C/006383", "wirkstoff": "pimicotinib hydrochloride", "stufe": "gutachten", "datum": "2026-12-10", "gutachten_am": "2026-12-10", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Giant Cell Tumor of Tendon Sheath", "atc": "L01EX", "gruppe": "Antineoplastic agents", "inhaber": "Merck Europe B.V.", "orphan": true, "prime": true, "bedingt": false, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Beqalzi", "nummer": "EMEA/H/C/006770", "wirkstoff": "sonrotoclax", "stufe": "gutachten", "datum": "2026-12-10", "gutachten_am": "2026-12-10", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Lymphoma, Mantle-Cell", "atc": "L01XX", "gruppe": "Antineoplastic agents", "inhaber": "BeOne Medicines Netherlands B.V.", "orphan": false, "prime": false, "bedingt": true, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Gevalka", "nummer": "EMEA/H/C/006757", "wirkstoff": "ammonia solution, concentrated;ensartinib dihydrochloride", "stufe": "zulassung", "datum": "2026-11-16", "gutachten_am": "2026-09-17", "zulassung_am": "2026-11-16", "pruefung_ab": "", "gebiet": "Carcinoma, Non-Small-Cell Lung", "atc": "L01ED06", "gruppe": "Antineoplastic agents", "inhaber": "SFL Pharmaceuticals Deutschland GmbH", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Frehemgo", "nummer": "EMEA/H/C/006344", "wirkstoff": "denecimig", "stufe": "zulassung", "datum": "2026-11-12", "gutachten_am": "2026-09-17", "zulassung_am": "2026-11-12", "pruefung_ab": "", "gebiet": "Hemophilia A", "atc": "B02BX13", "gruppe": "Antihemorrhagics", "inhaber": "Novo Nordisk A/S", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["genom"], "kein_verfahren_erwartet": []}, {"name": "Klygefa", "nummer": "EMEA/H/C/006558", "wirkstoff": "gefurulimab", "stufe": "zulassung", "datum": "2026-11-12", "gutachten_am": "2026-09-17", "zulassung_am": "2026-11-12", "pruefung_ab": "", "gebiet": "Myasthenia Gravis", "atc": "L04AJ12", "gruppe": "Immunosuppressants", "inhaber": "Alexion Europe", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["muskel", "neuro"], "kein_verfahren_erwartet": []}, {"name": "Zeydovio", "nummer": "EMEA/H/C/005855", "wirkstoff": "glepaglutide acetate", "stufe": "zulassung", "datum": "2026-11-12", "gutachten_am": "2026-09-17", "zulassung_am": "2026-11-12", "pruefung_ab": "", "gebiet": "Short Bowel Syndrome", "atc": "A16AX", "gruppe": "Various alimentary tract and metabolism products", "inhaber": "Zealand Pharma A/S", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Sepalna", "nummer": "EMEA/H/C/006708", "wirkstoff": "senaparib", "stufe": "zulassung", "datum": "2026-11-12", "gutachten_am": "2026-09-17", "zulassung_am": "2026-11-12", "pruefung_ab": "", "gebiet": "Fallopian Tube Neoplasms;Peritoneal Neoplasms;Carcinoma, Ovarian Epithelial", "atc": "L01XK07", "gruppe": "Antineoplastic agents", "inhaber": "", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Povofortay", "nummer": "EMEA/H/C/006727", "wirkstoff": "povorcitinib phosphate", "stufe": "zulassung", "datum": "2026-11-12", "gutachten_am": "2026-09-17", "zulassung_am": "2026-11-12", "pruefung_ab": "", "gebiet": "Hidradenitis Suppurativa", "atc": "", "gruppe": "Immunosuppressants", "inhaber": "Incyte Biosciences Distribution B.V.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Aumseqa", "nummer": "EMEA/H/C/007167", "wirkstoff": "aumolertinib", "stufe": "gutachten", "datum": "2026-11-12", "gutachten_am": "2026-11-12", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Carcinoma, Non-Small-Cell Lung", "atc": "L01EB11", "gruppe": "Epidermal growth factor receptor (EGFR) tyrosine kinase inhibitors", "inhaber": "SFL Pharmaceuticals Deutschland GmbH", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Baxfendy", "nummer": "EMEA/H/C/006597", "wirkstoff": "baxdrostat", "stufe": "gutachten", "datum": "2026-11-12", "gutachten_am": "2026-11-12", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Hypertension", "atc": "C02K", "gruppe": "Antihypertensives", "inhaber": "AstraZeneca AB", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["kardio"], "kein_verfahren_erwartet": []}, {"name": "Zybrivo", "nummer": "EMEA/H/C/006743", "wirkstoff": "sintilimab", "stufe": "gutachten", "datum": "2026-11-12", "gutachten_am": "2026-11-12", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Carcinoma, Non-Small-Cell Lung", "atc": "L01F", "gruppe": "Antineoplastic agents", "inhaber": "Fortvita Biologics (Ireland) Limited", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Lynavoy", "nummer": "EMEA/H/C/006241", "wirkstoff": "Linerixibat", "stufe": "zulassung", "datum": "2026-10-22", "gutachten_am": "2026-07-23", "zulassung_am": "2026-10-22", "pruefung_ab": "", "gebiet": "Liver Cirrhosis, Biliary;Pruritus", "atc": "A05AX", "gruppe": "Bile and liver therapy", "inhaber": "GlaxoSmithKline Trading Services Limited", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["ncd"], "kein_verfahren_erwartet": []}, {"name": "Foundayo", "nummer": "EMEA/H/C/006632", "wirkstoff": "Orforglipron hemicalcium", "stufe": "gutachten", "datum": "2026-10-15", "gutachten_am": "2026-10-15", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Obesity;Overweight;Diabetes Mellitus", "atc": "A10BJ", "gruppe": "Drugs used in diabetes", "inhaber": "Eli Lilly Nederland B.V.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["diabetes", "adipositas"], "kein_verfahren_erwartet": []}, {"name": "Yuviwel", "nummer": "EMEA/H/C/006627", "wirkstoff": "navepegritide", "stufe": "gutachten", "datum": "2026-10-15", "gutachten_am": "2026-10-15", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Achondroplasia", "atc": "M05BX", "gruppe": "Drugs for treatment of bone diseases", "inhaber": "Ascendis Pharma Growth Disorders A/S", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["genom"], "kein_verfahren_erwartet": []}, {"name": "Yartemlea", "nummer": "EMEA/H/C/005247", "wirkstoff": "Narsoplimab", "stufe": "gutachten", "datum": "2026-10-15", "gutachten_am": "2026-10-15", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Thrombotic Microangiopathies;Hematopoietic Stem Cell Transplantation", "atc": "L01FX", "gruppe": "", "inhaber": "Omeros Ireland Limited", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Nezglyal", "nummer": "EMEA/H/C/006693", "wirkstoff": "leriglitazone", "stufe": "zulassung", "datum": "2026-09-21", "gutachten_am": "2026-07-23", "zulassung_am": "2026-09-21", "pruefung_ab": "", "gebiet": "Adrenoleukodystrophy", "atc": "A16AX23", "gruppe": "Other alimentary tract and metabolism products", "inhaber": "Neuraxpharm Pharmaceuticals S.L.", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["neuro", "genom"], "kein_verfahren_erwartet": []}, {"name": "Lyrokaul", "nummer": "EMEA/H/C/006694", "wirkstoff": "Lerodalcibep", "stufe": "zulassung", "datum": "2026-09-18", "gutachten_am": "2026-07-23", "zulassung_am": "2026-09-18", "pruefung_ab": "", "gebiet": "Hypercholesterolemia;Dyslipidemias", "atc": "C10AX19", "gruppe": "Lipid modifying agents", "inhaber": "LIB Therapeutics B.V.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["kardio"], "kein_verfahren_erwartet": []}, {"name": "Icotyde", "nummer": "EMEA/H/C/006730", "wirkstoff": "icotrokinra hydrochloride", "stufe": "zulassung", "datum": "2026-09-18", "gutachten_am": "2026-07-23", "zulassung_am": "2026-09-18", "pruefung_ab": "", "gebiet": "Psoriasis", "atc": "L04AC28", "gruppe": "Immunosuppressants", "inhaber": "Janssen-Cilag International", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["ncd"], "kein_verfahren_erwartet": []}, {"name": "Zokovea", "nummer": "EMEA/H/C/006063", "wirkstoff": "ensitrelvir fumaric acid", "stufe": "zulassung", "datum": "2026-09-18", "gutachten_am": "2026-06-23", "zulassung_am": "2026-09-18", "pruefung_ab": "", "gebiet": "COVID-19 virus infection", "atc": "J05AE16", "gruppe": "Antivirals for systemic use", "inhaber": "Shionogi B.V.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["impfen"], "kein_verfahren_erwartet": []}, {"name": "Lifyorli", "nummer": "EMEA/H/C/006731", "wirkstoff": "relacorilant", "stufe": "gutachten", "datum": "2026-09-17", "gutachten_am": "2026-09-17", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Fallopian Tube Neoplasms;Peritoneal Neoplasms;Carcinoma, Ovarian Epithelial", "atc": "", "gruppe": "Endocrine therapy", "inhaber": "Corcept Therapeutics Netherlands B.V.", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Daybu", "nummer": "EMEA/H/C/006482", "wirkstoff": "trofinetide", "stufe": "zulassung", "datum": "2026-08-20", "gutachten_am": "2026-06-25", "zulassung_am": "2026-08-20", "pruefung_ab": "", "gebiet": "Rett Syndrome", "atc": "N07XX24", "gruppe": "Other nervous system drugs", "inhaber": "Acadia Pharmaceuticals B.V.", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["neuro", "genom"], "kein_verfahren_erwartet": []}, {"name": "Meplyffa", "nummer": "EMEA/H/C/006736", "wirkstoff": "arimoclomol citrate", "stufe": "gutachten", "datum": "2026-07-23", "gutachten_am": "2026-07-23", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Niemann-Pick Diseases", "atc": "N07XX17", "gruppe": "Other nervous system drugs", "inhaber": "Zevra Denmark A/S", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["genom"], "kein_verfahren_erwartet": []}, {"name": "Etcamah", "nummer": "EMEA/H/C/006494", "wirkstoff": "camizestrant", "stufe": "zulassung", "datum": "2026-07-20", "gutachten_am": "2026-05-21", "zulassung_am": "2026-07-20", "pruefung_ab": "", "gebiet": "Breast Neoplasms", "atc": "L02BA05", "gruppe": "Endocrine therapy", "inhaber": "AstraZeneca AB", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Boey", "nummer": "EMEA/H/C/006420", "wirkstoff": "trenibotulinumtoxinE", "stufe": "zulassung", "datum": "2026-07-15", "gutachten_am": "2026-05-21", "zulassung_am": "2026-07-15", "pruefung_ab": "", "gebiet": "Stress, Psychological;Cosmetic Techniques", "atc": "Not yet assigned", "gruppe": "MUSCLE RELAXANTS;Other muscle relaxants, peripherally acting agents", "inhaber": "AbbVie Limited", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Bopediat", "nummer": "EMEA/H/C/006617", "wirkstoff": "furosemide", "stufe": "zulassung", "datum": "2026-05-29", "gutachten_am": "2026-03-26", "zulassung_am": "2026-05-29", "pruefung_ab": "", "gebiet": "Edema, Cardiac;Edema;Hypertension;Renal Insufficiency, Chronic", "atc": "C03CA01", "gruppe": "Sulfonamides, plain;Diuretics", "inhaber": "Proveca Pharma Limited", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["kardio", "ncd"], "kein_verfahren_erwartet": []}, {"name": "Adstiladrin", "nummer": "EMEA/H/C/005856", "wirkstoff": "nadofaragene firadenovec", "stufe": "zulassung", "datum": "2026-05-28", "gutachten_am": "2026-03-26", "zulassung_am": "2026-05-28", "pruefung_ab": "", "gebiet": "Non-Muscle Invasive Bladder Neoplasms", "atc": "L01XL10", "gruppe": "Antineoplastic agents", "inhaber": "Ferring Pharmaceuticals A/S", "orphan": false, "prime": false, "bedingt": true, "atmp": true, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Viokat", "nummer": "EMEA/H/C/006576", "wirkstoff": "diazoxide choline", "stufe": "gutachten", "datum": "2026-04-23", "gutachten_am": "2026-04-23", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Prader-Willi Syndrome", "atc": "N07X", "gruppe": "Other nervous system drugs", "inhaber": "", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["genom"], "kein_verfahren_erwartet": []}, {"name": "Palsonify", "nummer": "EMEA/H/C/006636", "wirkstoff": "paltusotine hydrochloride", "stufe": "zulassung", "datum": "2026-04-23", "gutachten_am": "2026-02-26", "zulassung_am": "2026-04-23", "pruefung_ab": "", "gebiet": "Acromegaly", "atc": "H01CB06", "gruppe": "Pituitary and hypothalamic hormones and analogues", "inhaber": "Crinetics Pharmaceuticals Europe GmbH", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Kygevvi", "nummer": "EMEA/H/C/005119", "wirkstoff": "doxecitine;Doxribtimine", "stufe": "zulassung", "datum": "2026-03-26", "gutachten_am": "2026-01-29", "zulassung_am": "2026-03-26", "pruefung_ab": "", "gebiet": "Mitochondrial Diseases", "atc": "A16AX29", "gruppe": "Other alimentary tract and metabolism products", "inhaber": "UCB Pharma", "orphan": true, "prime": true, "bedingt": false, "atmp": false, "hubs": ["genom"], "kein_verfahren_erwartet": []}, {"name": "Aqneursa", "nummer": "EMEA/H/C/006327", "wirkstoff": "L-acetylleucine", "stufe": "zulassung", "datum": "2026-01-19", "gutachten_am": "2025-11-13", "zulassung_am": "2026-01-19", "pruefung_ab": "", "gebiet": "Niemann-Pick Disease, Type C", "atc": "N07XX27", "gruppe": "Other nervous system drugs", "inhaber": "Intrabio Ireland Limited", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["genom"], "kein_verfahren_erwartet": []}, {"name": "Austedo", "nummer": "EMEA/H/C/006371", "wirkstoff": "deutetrabenazine", "stufe": "zulassung", "datum": "2026-01-08", "gutachten_am": "2025-11-05", "zulassung_am": "2026-01-08", "pruefung_ab": "", "gebiet": "Tardive Dyskinesia", "atc": "N07XX16", "gruppe": "Other nervous system drugs", "inhaber": "Teva GmbH", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["neuro"], "kein_verfahren_erwartet": []}, {"name": "Brinsupri", "nummer": "EMEA/H/C/005820", "wirkstoff": "Brensocatib monohydrate", "stufe": "zulassung", "datum": "2025-11-18", "gutachten_am": "2025-10-16", "zulassung_am": "2025-11-18", "pruefung_ab": "", "gebiet": "Bronchiectasis;Lung Diseases", "atc": "R03", "gruppe": "", "inhaber": "Insmed Netherlands B.V.", "orphan": false, "prime": true, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Winlevi", "nummer": "EMEA/H/C/006138", "wirkstoff": "clascoterone", "stufe": "zulassung", "datum": "2025-10-17", "gutachten_am": "2025-08-25", "zulassung_am": "2025-10-17", "pruefung_ab": "", "gebiet": "Acne Vulgaris", "atc": "D10AX06", "gruppe": "Other anti-acne preparations for topical use", "inhaber": "Cassiopea S.p.A.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Zurzuvae", "nummer": "EMEA/H/C/006488", "wirkstoff": "zuranolone", "stufe": "gutachten", "datum": "2025-07-24", "gutachten_am": "2025-07-24", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Depression, Postpartum", "atc": "N06A", "gruppe": "Psychoanaleptics", "inhaber": "Biogen Netherlands B.V.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["mental"], "kein_verfahren_erwartet": []}, {"name": "Aucatzyl", "nummer": "EMEA/H/C/005907", "wirkstoff": "obecabtagene autoleucel", "stufe": "zulassung", "datum": "2025-07-17", "gutachten_am": "2025-05-22", "zulassung_am": "2025-07-17", "pruefung_ab": "", "gebiet": "Precursor B-Cell Lymphoblastic Leukemia-Lymphoma", "atc": "L01XL", "gruppe": "Antineoplastic agents", "inhaber": "Autolus GmbH", "orphan": false, "prime": true, "bedingt": true, "atmp": true, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Ryjunea", "nummer": "EMEA/H/C/006324", "wirkstoff": "atropine sulfate", "stufe": "zulassung", "datum": "2025-06-02", "gutachten_am": "2025-03-27", "zulassung_am": "2025-06-02", "pruefung_ab": "", "gebiet": "Myopia", "atc": "S01FA01", "gruppe": "Ophthalmologicals", "inhaber": "Santen Oy", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["auge"], "kein_verfahren_erwartet": []}, {"name": "Vyjuvek", "nummer": "EMEA/H/C/006330", "wirkstoff": "Beremagene geperpavec", "stufe": "zulassung", "datum": "2025-04-23", "gutachten_am": "2025-02-27", "zulassung_am": "2025-04-23", "pruefung_ab": "", "gebiet": "Epidermolysis Bullosa Dystrophica", "atc": "D03AX16", "gruppe": "Preparations for treatment of wounds and ulcers", "inhaber": "Krystal Biotech Netherlands B.V.", "orphan": true, "prime": true, "bedingt": false, "atmp": true, "hubs": ["genom"], "kein_verfahren_erwartet": []}, {"name": "Tuzulby", "nummer": "EMEA/H/C/005975", "wirkstoff": "methylphenidate hydrochloride", "stufe": "zulassung", "datum": "2025-02-28", "gutachten_am": "2024-12-12", "zulassung_am": "2025-02-28", "pruefung_ab": "", "gebiet": "Attention Deficit Disorder with Hyperactivity", "atc": "N06BA04", "gruppe": "Psychoanaleptics", "inhaber": "Neuraxpharm Pharmaceuticals S.L.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["mental"], "kein_verfahren_erwartet": []}, {"name": "Gohibic", "nummer": "EMEA/H/C/006123", "wirkstoff": "vilobelimab", "stufe": "zulassung", "datum": "2025-01-13", "gutachten_am": "2024-11-14", "zulassung_am": "2025-01-13", "pruefung_ab": "", "gebiet": "Respiratory Distress Syndrome, Adult;COVID-19 virus infection", "atc": "L04AJ10", "gruppe": "Immunosuppressants, Complement inhibitors", "inhaber": "InflaRx GmbH", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["impfen"], "kein_verfahren_erwartet": []}, {"name": "Elahere", "nummer": "EMEA/H/C/005036", "wirkstoff": "mirvetuximab soravtansine", "stufe": "zulassung", "datum": "2024-11-14", "gutachten_am": "2024-09-19", "zulassung_am": "2024-11-14", "pruefung_ab": "", "gebiet": "Ovarian Neoplasms;Fallopian Tube Neoplasms;Peritoneal Neoplasms", "atc": "L01FX26", "gruppe": "Antineoplastic agents", "inhaber": "AbbVie Deutschland GmbH & Co. KG", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}, {"name": "Eurneffy", "nummer": "EMEA/H/C/006139", "wirkstoff": "epinephrine", "stufe": "zulassung", "datum": "2024-08-22", "gutachten_am": "2024-06-27", "zulassung_am": "2024-08-22", "pruefung_ab": "", "gebiet": "Anaphylaxis", "atc": "C01CA24", "gruppe": "Cardiac therapy", "inhaber": "ALK-Abelló A/S", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Tauvid", "nummer": "EMEA/H/C/006064", "wirkstoff": "Flortaucipir (18F)", "stufe": "zulassung", "datum": "2024-08-22", "gutachten_am": "2024-06-27", "zulassung_am": "2024-08-22", "pruefung_ab": "", "gebiet": "Radionuclide Imaging", "atc": "V09AX07", "gruppe": "Diagnostic radiopharmaceuticals", "inhaber": "Eli Lilly Nederland B.V.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Akantior", "nummer": "EMEA/H/C/005858", "wirkstoff": "Polihexanide", "stufe": "zulassung", "datum": "2024-08-22", "gutachten_am": "2024-05-30", "zulassung_am": "2024-08-22", "pruefung_ab": "", "gebiet": "Acanthamoeba Keratitis", "atc": "S01AX24", "gruppe": "Ophthalmologicals", "inhaber": "SIFI SPA", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["auge"], "kein_verfahren_erwartet": []}, {"name": "GalliaPharm", "nummer": "EMEA/H/C/006053", "wirkstoff": "gallium (68Ga) chloride;germanium (68Ge) chloride", "stufe": "zulassung", "datum": "2024-08-01", "gutachten_am": "2024-05-30", "zulassung_am": "2024-08-01", "pruefung_ab": "", "gebiet": "Radionuclide Imaging", "atc": "V09X", "gruppe": "Other diagnostic radiopharmaceuticals", "inhaber": "Eckert & Ziegler Radiopharma GmbH", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Zegalogue", "nummer": "EMEA/H/C/006214", "wirkstoff": "dasiglucagon hydrochloride", "stufe": "zulassung", "datum": "2024-07-24", "gutachten_am": "2024-05-30", "zulassung_am": "2024-07-24", "pruefung_ab": "", "gebiet": "Diabetes Mellitus", "atc": "H04AA02", "gruppe": "Pancreatic hormones", "inhaber": "Zealand Pharma A/S", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["diabetes"], "kein_verfahren_erwartet": []}, {"name": "Agilus", "nummer": "EMEA/H/C/006009", "wirkstoff": "dantrolene sodium, hemiheptahydrate", "stufe": "zulassung", "datum": "2024-05-29", "gutachten_am": "2024-03-21", "zulassung_am": "2024-05-29", "pruefung_ab": "", "gebiet": "Malignant Hyperthermia", "atc": "M03CA01", "gruppe": "MUSCLE RELAXANTS", "inhaber": "Norgine B.V.", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Neoatricon", "nummer": "EMEA/H/C/006044", "wirkstoff": "dopamine hydrochloride;Dopamine", "stufe": "zulassung", "datum": "2024-05-27", "gutachten_am": "2024-03-21", "zulassung_am": "2024-05-27", "pruefung_ab": "", "gebiet": "Hypotension", "atc": "C01CA04", "gruppe": "Cardiac therapy", "inhaber": "BrePco Biopharma Limited", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": [], "kein_verfahren_erwartet": []}, {"name": "Jeraygo", "nummer": "EMEA/H/C/006080", "wirkstoff": "aprocitentan", "stufe": "gutachten", "datum": "2024-04-26", "gutachten_am": "2024-04-26", "zulassung_am": "", "pruefung_ab": "", "gebiet": "Hypertension", "atc": "C02KN01", "gruppe": "Antihypertensives", "inhaber": "Idorsia Pharmaceuticals Deutschland GmbH", "orphan": false, "prime": false, "bedingt": false, "atmp": false, "hubs": ["kardio"], "kein_verfahren_erwartet": []}, {"name": "Casgevy", "nummer": "EMEA/H/C/005763", "wirkstoff": "Exagamglogene autotemcel", "stufe": "zulassung", "datum": "2024-02-09", "gutachten_am": "2023-12-14", "zulassung_am": "2024-02-09", "pruefung_ab": "", "gebiet": "beta-Thalassemia;Anemia, Sickle Cell", "atc": "B06AX05", "gruppe": "Other hematological agents", "inhaber": "Vertex Pharmaceuticals (Ireland) Limited", "orphan": true, "prime": true, "bedingt": true, "atmp": true, "hubs": ["genom"], "kein_verfahren_erwartet": []}, {"name": "Skyclarys", "nummer": "EMEA/H/C/006084", "wirkstoff": "omaveloxolone", "stufe": "zulassung", "datum": "2024-02-09", "gutachten_am": "2023-12-14", "zulassung_am": "2024-02-09", "pruefung_ab": "", "gebiet": "Friedreich Ataxia", "atc": "N07XX25", "gruppe": "Other nervous system drugs", "inhaber": "Biogen Netherlands B.V.", "orphan": true, "prime": false, "bedingt": false, "atmp": false, "hubs": ["neuro", "genom"], "kein_verfahren_erwartet": []}, {"name": "Krazati", "nummer": "EMEA/H/C/006013", "wirkstoff": "adagrasib", "stufe": "zulassung", "datum": "2024-01-05", "gutachten_am": "2023-11-09", "zulassung_am": "2024-01-05", "pruefung_ab": "", "gebiet": "Carcinoma, Non-Small-Cell Lung", "atc": "L01XX77", "gruppe": "Other antineoplastic agents", "inhaber": "Bristol-Myers Squibb Pharma EEIG", "orphan": false, "prime": false, "bedingt": true, "atmp": false, "hubs": ["onkologie"], "kein_verfahren_erwartet": []}];
+const HUBS = {"onkologie": "onkologie.m-vf.de", "kardio": "kardio.m-vf.de", "diabetes": "diabetes.m-vf.de", "adipositas": "adipositas.m-vf.de", "mental": "mental.m-vf.de", "impfen": "impfen.m-vf.de", "longevity": "longevity.m-vf.de", "ncd": "ncd.m-vf.de", "neuro": "neuro.m-vf.de", "muskel": "muskel.m-vf.de", "auge": "auge.m-vf.de", "kinder": "kinder.m-vf.de", "genom": "genom.m-vf.de"};
+const MEDIAN = 50;
+const P10 = 23;
+const P90 = 457;
+const VERSATZ = 60;
+const ZEIGE_STRAHL = 40;
+const STAND = "18.12.2026";
+const BILD_MAX = 60;
+
+// ------------------------------------------------- gemeinsame Bausteine
+
+function txt(s){
+  return String(s == null ? '' : s).replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function laden(blob, name){
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 400);
+}
+
+function stempel(){
+  return new Date().toISOString().slice(0, 10).replace(/-/g, '');
+}
+
+function tabelle_html(){
+  const a = AUSWAHL();
+  let s = '<table border="1"><tr>'
+    + a.spalten.map(c => '<th>' + txt(c) + '</th>').join('') + '</tr>';
+  for (const z of a.zeilen){
+    s += '<tr>' + z.map(c => '<td>' + txt(c) + '</td>').join('') + '</tr>';
+  }
+  return s + '</table>';
+}
+
+function fuss(){
+  return 'Quelle: Gemeinsamer Bundesausschuss und IQWiG, im Wortlaut. '
+    + 'Monitor Versorgungsforschung, eRelation AG, Bonn.';
+}
+
+function als_excel(){
+  const a = AUSWAHL();
+  if (!a.zeilen.length) return;
+  const s = '﻿<html xmlns:x="urn:schemas-microsoft-com:office:excel">'
+    + '<head><meta charset="utf-8"></head><body><p>' + txt(KOPFSATZ()) + '</p>'
+    + tabelle_html() + '<p>' + txt(fuss()) + '</p></body></html>';
+  laden(new Blob([s], {type: 'application/vnd.ms-excel'}),
+        DATEINAME + '-' + stempel() + '.xls');
+}
+
+function als_word(){
+  const a = AUSWAHL();
+  if (!a.zeilen.length) return;
+  const s = '﻿<html xmlns:w="urn:schemas-microsoft-com:office:word">'
+    + '<head><meta charset="utf-8"><style>body{font-family:Lato,Arial}'
+    + 'table{border-collapse:collapse;font-size:8pt}'
+    + 'td,th{border:1px solid #999;padding:3px;vertical-align:top}</style>'
+    + '</head><body><h2>' + txt(TITEL) + '</h2><p>' + txt(KOPFSATZ()) + '</p>'
+    + tabelle_html() + '<p>' + txt(fuss()) + '</p></body></html>';
+  laden(new Blob([s], {type: 'application/msword'}),
+        DATEINAME + '-' + stempel() + '.doc');
+}
+
+function umbruch(satz, g, breit){
+  const zeilen = [];
+  let z = '';
+  for (const w of satz.split(' ')){
+    const probe = z ? z + ' ' + w : w;
+    if (g.measureText(probe).width > breit && z){ zeilen.push(z); z = w; }
+    else z = probe;
+  }
+  if (z) zeilen.push(z);
+  return zeilen;
+}
+
+function als_bild(){
+  const a = AUSWAHL();
+  if (!a.zeilen.length) return;
+  const teil = a.zeilen.slice(0, BILD_MAX);
+  const sp = a.breiten;
+  const breit = sp.reduce((x, y) => x + y, 0) + 40;
+  const hoch = 150 + teil.length * 26 + 50;
+  const c = document.createElement('canvas');
+  const m = window.devicePixelRatio > 1 ? 2 : 1;
+  c.width = breit * m; c.height = hoch * m;
+  const g = c.getContext('2d');
+  g.scale(m, m);
+  g.fillStyle = '#fff'; g.fillRect(0, 0, breit, hoch);
+  g.fillStyle = '#0051A1'; g.fillRect(0, 0, breit, 56);
+  g.fillStyle = '#fff'; g.font = 'bold 20px Lato, Arial';
+  g.fillText(TITEL, 20, 34);
+  g.fillStyle = '#5d6b7a'; g.font = '12px Lato, Arial';
+  umbruch(KOPFSATZ(), g, breit - 40).slice(0, 2).forEach(
+    (z, i) => g.fillText(z, 20, 76 + i * 16));
+  let y = 122;
+  g.fillStyle = '#f4f7fb'; g.fillRect(20, y - 16, breit - 40, 24);
+  g.fillStyle = '#28384a'; g.font = 'bold 12px Lato, Arial';
+  let x = 24;
+  a.spalten.forEach((k, i) => { g.fillText(k, x, y); x += sp[i]; });
+  y += 24;
+  g.font = '12px Lato, Arial';
+  for (const z of teil){
+    g.strokeStyle = '#e3e8ee'; g.beginPath();
+    g.moveTo(20, y + 6); g.lineTo(breit - 20, y + 6); g.stroke();
+    g.fillStyle = '#1b1b1b';
+    x = 24;
+    z.slice(0, sp.length).forEach((t, k) => {
+      let s = String(t == null ? '' : t);
+      const voll = s;
+      while (s && g.measureText(s).width > sp[k] - 12) s = s.slice(0, -2);
+      if (s.length < voll.length) s = s.slice(0, -1) + '…';
+      g.fillText(s, x, y); x += sp[k];
+    });
+    y += 26;
+  }
+  g.fillStyle = '#5d6b7a'; g.font = '11px Lato, Arial';
+  g.fillText(a.zeilen.length > BILD_MAX
+    ? 'Bild zeigt die ersten ' + BILD_MAX + ' von ' + a.zeilen.length
+      + ' Zeilen. Vollständig in der Excel- oder Word-Datei.'
+    : fuss(), 20, y + 14);
+  c.toBlob(b => laden(b, DATEINAME + '-' + stempel() + '.png'));
+}
+
+function knoepfe_binden(){
+  const x = document.getElementById('d_xls');
+  if (x) x.onclick = als_excel;
+  const w = document.getElementById('d_doc');
+  if (w) w.onclick = als_word;
+  const b = document.getElementById('d_png');
+  if (b) b.onclick = als_bild;
+}
+
+
+const el = i => document.getElementById(i);
+const MON = ['Jan.','Feb.','März','Apr.','Mai','Juni','Juli','Aug.',
+             'Sept.','Okt.','Nov.','Dez.'];
+
+function dt(s){ return s ? new Date(s + 'T00:00:00') : null; }
+function dtxt(s){
+  const d = dt(s);
+  if(!d) return '';
+  return d.getDate() + '. ' + MON[d.getMonth()] + ' ' + d.getFullYear();
+}
+function tage(a, b){ return (b - a) / 86400000; }
+
+/* Das Fenster, in dem das Verfahren zu erwarten ist. Der gemessene
+   Vorlauf gilt ab der EU-Zulassung. Wer erst eine Empfehlung hat, muss
+   den gemessenen Versatz von VERSATZ Tagen aufschlagen, sonst liegt das
+   Fenster zwei Monate zu frueh. */
+function fenster(z){
+  const zu = dt(z.zulassung_am), gu = dt(z.gutachten_am);
+  const basis = zu || gu;
+  if(!basis) return null;
+  const v = zu ? 0 : VERSATZ;
+  return [basis.getTime() + (v + P10) * 86400000,
+          basis.getTime() + (v + P90) * 86400000,
+          basis.getTime() + (v + MEDIAN) * 86400000];
+}
+
+/* Der Zeitstrahl. Links der Wirkstoff, rechts die Bahn. Die Bahn deckt
+   immer denselben Zeitraum ab, sonst waeren die Balken nicht
+   vergleichbar. */
+function strahl(){
+  const zs = gefiltert().filter(z => z.pruefung_ab || z.gutachten_am
+                                  || z.zulassung_am).slice(0, ZEIGE_STRAHL);
+  if(!zs.length){ el('strahl').innerHTML =
+    '<p class="stand">Keine Auswahl mit Datumsangaben.</p>';
+    el('zachse').innerHTML = ''; return; }
+
+  let von = Infinity, bis = -Infinity;
+  zs.forEach(z => {
+    [z.pruefung_ab, z.gutachten_am, z.zulassung_am].forEach(s => {
+      const d = dt(s); if(!d) return;
+      von = Math.min(von, d.getTime()); bis = Math.max(bis, d.getTime());
+    });
+    const f0 = fenster(z);
+    if(f0) bis = Math.max(bis, f0[1]);
+  });
+  const spanne = bis - von || 1;
+  const pos = t => ((t - von) / spanne * 100).toFixed(2) + '%';
+
+  el('strahl').innerHTML = zs.map(z => {
+    const pr = dt(z.pruefung_ab), gu = dt(z.gutachten_am),
+          zu = dt(z.zulassung_am);
+    const erst = pr || gu || zu, letzt = zu || gu || pr;
+    let s = '<div class="zgleis">';
+    if(erst && letzt && letzt > erst)
+      s += '<i class="bal" style="left:' + pos(erst.getTime())
+         + ';width:' + ((letzt - erst) / spanne * 100).toFixed(2) + '%"></i>';
+    const f = fenster(z);
+    if(f){
+      s += '<i class="fenster" title="Verfahren zu erwarten zwischen '
+         + dtxt(new Date(f[0]).toISOString().slice(0,10)) + ' und '
+         + dtxt(new Date(f[1]).toISOString().slice(0,10))
+         + ', Schwerpunkt ' + dtxt(new Date(f[2]).toISOString().slice(0,10))
+         + '" style="left:' + pos(f[0])
+         + ';width:' + ((f[1] - f[0]) / spanne * 100).toFixed(2) + '%"></i>';
+      s += '<i class="mitte" style="left:' + pos(f[2]) + '"></i>';
+    }
+    if(pr) s += '<i class="pkt p-pruef" title="Prüfung begann '
+              + dtxt(z.pruefung_ab) + '" style="left:'
+              + pos(pr.getTime()) + '"></i>';
+    if(gu) s += '<i class="pkt p-gut" title="CHMP empfahl '
+              + dtxt(z.gutachten_am) + '" style="left:'
+              + pos(gu.getTime()) + '"></i>';
+    if(zu) s += '<i class="pkt p-zul" title="EU-Zulassung '
+              + dtxt(z.zulassung_am) + '" style="left:'
+              + pos(zu.getTime()) + '"></i>';
+    s += '</div>';
+    const kz = [];
+    if(z.orphan) kz.push('<span class="merk orph">Orphan</span>');
+    if(z.prime) kz.push('<span class="merk">PRIME</span>');
+    if(z.bedingt) kz.push('<span class="merk">bedingt</span>');
+    if(z.atmp) kz.push('<span class="merk">ATMP</span>');
+    const kurz = (z.wirkstoff || '').length > 30
+               ? (z.wirkstoff || '').slice(0, 29) + '…' : (z.wirkstoff || '');
+    return '<div class="zbahn"><div class="wname"><b>' + txt(z.name)
+         + '</b><span>' + txt(kurz) + '</span>'
+         + (kz.length ? '<span class="kz">' + kz.join('') + '</span>' : '')
+         + '</div>' + s + '</div>';
+  }).join('');
+
+  const schritt = spanne / 4;
+  el('zachse').innerHTML = [0,1,2,3,4].map(i =>
+    '<span>' + dtxt(new Date(von + schritt * i).toISOString().slice(0,10))
+    + '</span>').join('');
+}
+
+function gefiltert(){
+  const g = el('gebiet').value, h = el('hub').value,
+        st = el('stufe').value, q = el('suche').value.trim().toLowerCase();
+  return DATEN.filter(z =>
+       (!g || (z.gebiet || '').includes(g))
+    && (!h || (z.hubs || []).includes(h))
+    && (!st || z.stufe === st)
+    && (!q || (z.name + ' ' + z.wirkstoff + ' ' + z.inhaber + ' '
+               + z.gebiet).toLowerCase().includes(q)));
+}
+
+function tabelle(){
+  const zs = gefiltert();
+  el('zahl').textContent = zs.length;
+  const kopf = ['Wirkstoff', 'Handelsname', 'Stufe', 'Datum',
+                'Verfahren erwartet', 'Gebiet', 'Unternehmen', 'Hub'];
+  let s = '<thead><tr>' + kopf.map(k => '<th>' + k + '</th>').join('')
+        + '</tr></thead><tbody>';
+  zs.forEach(z => {
+    const f = fenster(z);
+    const sp = f ? dtxt(new Date(f[2]).toISOString().slice(0,10)) : '';
+    const spanneTxt = f
+      ? dtxt(new Date(f[0]).toISOString().slice(0,10)) + ' bis '
+        + dtxt(new Date(f[1]).toISOString().slice(0,10)) : '';
+    const hub = (z.hubs || []).filter(x => HUBS[x])
+      .map(x => '<a class="hublink" href="https://' + HUBS[x]
+                + '" rel="noopener">' + x + '</a>').join(', ');
+    s += '<tr><td>' + txt(z.wirkstoff) + '</td><td>' + txt(z.name)
+       + '</td><td>' + (z.stufe === 'zulassung' ? 'EU-Zulassung'
+                        : 'CHMP-Empfehlung')
+       + '</td><td class="mono">' + dtxt(z.datum)
+       + '</td><td class="mono" title="' + spanneTxt + '">' + sp
+       + '</td><td>' + txt((z.gebiet || '').replace(/;/g, ', '))
+       + '</td><td>' + txt(z.inhaber) + '</td><td>' + hub + '</td></tr>';
+  });
+  el('tabelle').innerHTML = s + '</tbody>';
+}
+
+function AUSWAHL(){
+  const zs = gefiltert();
+  return {
+    spalten: ['Wirkstoff', 'Handelsname', 'Stufe', 'Datum',
+              'Verfahren erwartet', 'frühestens', 'spätestens', 'Gebiet',
+              'ATC', 'Unternehmen', 'Orphan', 'PRIME', 'Hub'],
+    breiten: [26, 20, 16, 13, 14, 14, 14, 30, 10, 30, 8, 8, 16],
+    zeilen: zs.map(z => {
+      const f = fenster(z);
+      const a = f ? new Date(f[0]).toISOString().slice(0,10) : '';
+      const b = f ? new Date(f[1]).toISOString().slice(0,10) : '';
+      const m = f ? new Date(f[2]).toISOString().slice(0,10) : '';
+      return [z.wirkstoff, z.name,
+              z.stufe === 'zulassung' ? 'EU-Zulassung' : 'CHMP-Empfehlung',
+              z.datum, m, a, b, (z.gebiet || '').replace(/;/g, ', '),
+              z.atc, z.inhaber, z.orphan ? 'ja' : '',
+              z.prime ? 'ja' : '', (z.hubs || []).join(', ')];
+    }),
+  };
+}
+
+function KOPFSATZ(){
+  return 'Vorschau auf anstehende Nutzenbewertungen, '
+       + gefiltert().length + ' von ' + DATEN.length
+       + ' Wirkstoffen. Quelle: Arzneimitteltabelle der EMA, abgeglichen '
+       + 'gegen 1.413 Verfahren beim G-BA. Stand ' + STAND + '.';
+}
+
+function los(){
+  const geb = new Set(), hub = new Set();
+  DATEN.forEach(z => {
+    (z.gebiet || '').split(';').forEach(g => { if(g.trim()) geb.add(g.trim()); });
+    (z.hubs || []).forEach(h => hub.add(h));
+  });
+  el('gebiet').innerHTML = '<option value="">alle Gebiete</option>'
+    + [...geb].sort().map(g => '<option>' + txt(g) + '</option>').join('');
+  el('hub').innerHTML = '<option value="">alle Hubs</option>'
+    + [...hub].sort().map(h => '<option>' + txt(h) + '</option>').join('');
+  ['gebiet','hub','stufe'].forEach(i =>
+    el(i).addEventListener('change', zeichnen));
+  el('suche').addEventListener('input', zeichnen);
+  knoepfe_binden();
+  zeichnen();
+}
+
+function zeichnen(){ tabelle(); strahl(); }
+
+document.addEventListener('DOMContentLoaded', los);
+</script>
+</body></html>

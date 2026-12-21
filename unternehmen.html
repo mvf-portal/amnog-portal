@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wer lässt bewerten | AMNOG-Radar</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Lato,'Segoe UI',Arial,sans-serif;color:#1b1b1b;
+     background:#fff;line-height:1.55;font-size:16px}
+a{color:#0051A1}
+header.kopf{background:#0051A1;color:#fff;padding:1.1rem 1.4rem}
+header.kopf a{color:#fff;text-decoration:none}
+header.kopf .titel{font-size:1.25rem;font-weight:700}
+header.kopf nav{margin-top:.5rem;font-size:.92rem}
+header.kopf nav a{margin-right:1.2rem;opacity:.92}
+main{max-width:1120px;margin:0 auto;padding:1.6rem 1.4rem 4rem}
+h1{font-size:1.65rem;line-height:1.25;margin:.2rem 0 .4rem;color:#0051A1}
+h2{font-size:1.2rem;margin:2rem 0 .6rem;color:#0051A1;
+   border-bottom:2px solid #e6ecf4;padding-bottom:.3rem}
+h3{font-size:1.02rem;margin:1.3rem 0 .4rem}
+.stand{color:#5d6b7a;font-size:.86rem}
+.kacheln{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.2rem 0}
+.kachel{flex:1 1 150px;background:#f4f7fb;border-left:4px solid #0051A1;
+        padding:.7rem .9rem}
+.kachel .zahl{font-size:1.6rem;font-weight:700;color:#0051A1;display:block}
+.kachel .was{font-size:.82rem;color:#4a5765}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6rem 0}
+th,td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid #e3e8ee;
+      vertical-align:top}
+th{background:#f4f7fb;color:#28384a;font-weight:700}
+.knopf{display:inline-block;background:#BE9E53;color:#fff;text-decoration:none;
+       padding:.42rem .9rem;border-radius:3px;font-size:.9rem;font-weight:700}
+.steckbrief dt{font-weight:700;color:#4a5765;font-size:.82rem;
+               margin-top:.6rem}
+.steckbrief dd{margin:0}
+.zeitleiste{list-style:none;padding:0;margin:.6rem 0;border-left:3px solid
+            #e6ecf4}
+.zeitleiste li{padding:.25rem 0 .25rem 1rem;position:relative;font-size:.93rem}
+.zeitleiste li::before{content:'';position:absolute;left:-7px;top:.75rem;
+   width:11px;height:11px;border-radius:50%;background:#c9d6e5}
+.zeitleiste li.da::before{background:#0051A1}
+.marke{display:inline-block;font-size:.78rem;padding:.12rem .5rem;
+       border-radius:2px;background:#eef2f7;color:#33475e;white-space:nowrap}
+.satz{background:#f4f7fb;border-left:4px solid #0051A1;padding:.55rem .8rem;
+      margin:.4rem 0;font-size:.95rem}
+.quelle{font-size:.82rem;color:#5d6b7a;margin-top:2.5rem;border-top:1px solid
+        #e3e8ee;padding-top:.8rem}
+.filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.filter select,.filter input{font:inherit;font-size:.9rem;padding:.35rem .5rem;
+   border:1px solid #c9d6e5;border-radius:3px}
+.filter input[type=search]{min-width:260px}
+.leer{color:#6b7886;font-style:italic}
+
+.balken{display:inline-block;width:72px;height:7px;background:#e8eef5;
+  margin-left:7px;vertical-align:middle;border-radius:3px;overflow:hidden}
+.balken i{display:block;height:100%;background:#0051A1}
+.merk{font-size:.74rem;background:#f0e9d8;color:#7a6530;padding:1px 6px;
+  border-radius:9px;white-space:nowrap}
+#verlauf{margin:26px 0 8px}
+.spur{display:flex;align-items:flex-end;gap:10px;margin-bottom:9px}
+.spur .name{width:118px;font-size:.84rem;text-align:right;color:#444;
+  flex:none}
+.spur .gleis{position:relative;flex:1;height:36px;border-bottom:1px solid #d6dee7}
+.spur .gleis i{position:absolute;bottom:0;background:#0051A1;border-radius:2px 2px 0 0}
+.spur .summe{width:34px;font-weight:700;color:#0051A1;flex:none}
+.achse{display:flex;justify-content:space-between;margin-left:128px;
+  margin-right:34px;font-size:.78rem;color:#777}
+</style>
+<style>
+.blaettern button{font:inherit;font-size:.9rem;padding:.3rem .8rem;
+  border:1px solid #c9d6e5;background:#f4f7fb;border-radius:3px;cursor:pointer}
+.blaettern button[disabled]{opacity:.4;cursor:default}
+.gegen{display:flex;gap:1rem;flex-wrap:wrap;margin:1rem 0}
+.gegen>div{flex:1 1 300px;background:#f4f7fb;border-left:4px solid #0051A1;
+  padding:.8rem 1rem;min-width:280px}
+.gegen h3{margin:.1rem 0 .5rem;color:#0051A1}
+.gegen dl{margin:0;font-size:.92rem}
+.gegen dt{font-weight:700;color:#4a5765;font-size:.8rem;margin-top:.55rem}
+.gegen dd{margin:0}
+.weg{background:#fff;border:1px dashed #c9d6e5;padding:.8rem 1rem;
+  color:#6b7886;font-style:italic}
+</style></head><body>
+<header class="kopf"><div class="titel"><a href="index.html">AMNOG-Radar</a></div>
+<nav><a href="index.html">Übersicht</a><a href="liste.html">Alle Verfahren</a>
+<a href="wirkstoffe.html">Wirkstoffe</a><a href="suche.html">Endpunkte</a><a href="vergleich.html">Vergleichen</a><a href="zielgruppen.html">Zielgruppen</a><a href="gibt-es-das.html">Ähnliche finden</a><a href="unternehmen.html">Unternehmen</a><a href="anhoerungen.html">Anhörungen</a><a href="vorschau.html">Vorschau</a><a href="wolke.html">Wolke</a><a href="luecken.html">Lücken</a><a href="quelle.html">Quellen</a></nav></header>
+<main>
+<h1>Wer lässt bewerten</h1>
+<p class="vor">230 pharmazeutische Unternehmer haben seit 2011
+Verfahren nach Paragraf 35a SGB V durchlaufen, mit
+580 verschiedenen Wirkstoffen in
+1.413 Verfahren. Gezählt wird der Unternehmer, den der
+Beschluss nennt.</p>
+
+<div class="feld">
+  <label for="jahrvon">Erster Beschluss ab</label>
+  <select id="jahrvon"></select>
+</div>
+<div class="feld">
+  <label for="suchfeld">Unternehmer suchen</label>
+  <input type="search" id="suchfeld" placeholder="zum Beispiel Roche">
+</div>
+
+<p class="treffer"><b id="zahl">0</b> Unternehmer</p>
+<h2>Neue Wirkstoffe je Jahr</h2>
+<p class="stand">Die acht mit den meisten Wirkstoffen. Ein Balken ist ein
+Jahr, seine Höhe die Zahl der Wirkstoffe, deren erster Beschluss in
+diesem Jahr fiel.</p>
+<div id="verlauf"></div>
+<h2>Die Rangfolge</h2>
+<p class="filter"><button class="knopf" id="d_xls">Auswahl als Excel</button> <button class="knopf" id="d_doc">Auswahl als Word</button> <button class="knopf" id="d_png">Auswahl als Bild</button></p>
+<table id="tabelle" class="liste"></table>
+<p class="stand">⚠ Diese Seite zählt, sie bewertet nicht. Wie oft ein
+Unternehmer einen Zusatznutzen zuerkannt bekam, steht hier bewusst
+nicht. Die Zahl der Verfahren je Wirkstoff sagt nichts über Erfolg, sie
+hängt vor allem daran, für wie viele Anwendungsgebiete ein Wirkstoff
+zugelassen ist.</p>
+<p class="stand">Schreibweisen desselben Unternehmers sind
+zusammengefasst, Konzernzugehörigkeiten nicht. Verfahren, die zwei
+Unternehmen gemeinsam führen, stehen unter ihrem eigenen Namen und
+werden keinem der beiden zugerechnet.</p>
+
+<p class="quelle">Quelle der Verfahrensdaten: Gemeinsamer Bundesausschuss,
+<a href="https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/" target="_blank" rel="noopener">Nutzenbewertung nach Paragraf 35a SGB V</a>.
+Quelle der Erstattungsbeträge: GKV-Spitzenverband,
+<a href="https://www.gkv-spitzenverband.de/krankenversicherung/ebv-nach-130b-36898.html" target="_blank" rel="noopener">Erstattungsbeträge nach Paragraf 130b SGB V</a>.
+Alle Angaben im Wortlaut der Quelle, Stand 18.12.2026. Monitor Versorgungsforschung,
+eRelation AG, Bonn.</p>
+</main><script>
+const DATEN = {"reihen": [{"r": 1, "f": "Novartis Pharma GmbH", "w": 31, "v": 80, "g": "onkologische Erkrankungen", "ga": 37, "j": {"2012": 3, "2013": 3, "2014": 1, "2016": 5, "2015": 1, "2018": 2, "2019": 3, "2020": 3, "2021": 3, "2023": 3, "2024": 1, "2025": 1, "2026": 1}, "gem": false}, {"r": 2, "f": "AstraZeneca GmbH", "w": 24, "v": 72, "g": "onkologische Erkrankungen", "ga": 44, "j": {"2011": 1, "2012": 2, "2015": 1, "2018": 2, "2016": 4, "2019": 3, "2021": 2, "2022": 2, "2023": 3, "2025": 2, "2026": 2}, "gem": false}, {"r": 3, "f": "Pfizer Pharma GmbH", "w": 24, "v": 53, "g": "onkologische Erkrankungen", "ga": 24, "j": {"2012": 2, "2013": 2, "2018": 2, "2019": 4, "2017": 1, "2020": 1, "2021": 1, "2022": 4, "2024": 3, "2025": 3}, "gem": false}, {"r": 4, "f": "Roche Pharma AG", "w": 23, "v": 65, "g": "onkologische Erkrankungen", "ga": 49, "j": {"2012": 1, "2013": 1, "2014": 2, "2015": 1, "2016": 1, "2017": 1, "2018": 2, "2019": 1, "2020": 1, "2021": 4, "2022": 4, "2023": 1, "2024": 1, "2025": 1, "2026": 1}, "gem": false}, {"r": 5, "f": "Janssen-Cilag GmbH", "w": 23, "v": 62, "g": "onkologische Erkrankungen", "ga": 43, "j": {"2012": 3, "2013": 1, "2014": 4, "2015": 2, "2016": 1, "2018": 2, "2019": 1, "2021": 2, "2022": 1, "2023": 1, "2024": 3, "2025": 2}, "gem": false}, {"r": 6, "f": "Sanofi-Aventis Deutschland GmbH", "w": 20, "v": 48, "g": "onkologische Erkrankungen", "ga": 13, "j": {"2012": 1, "2013": 2, "2016": 1, "2018": 2, "2019": 2, "2020": 1, "2021": 1, "2022": 2, "2023": 2, "2024": 1, "2025": 1, "2026": 2}, "gem": false}, {"r": 7, "f": "Gilead Sciences GmbH", "w": 20, "v": 47, "g": "Infektionskrankheiten", "ga": 31, "j": {"2012": 1, "2013": 1, "2014": 2, "2015": 2, "2016": 2, "2017": 3, "2018": 1, "2021": 3, "2022": 2, "2023": 1, "2025": 2}, "gem": false}, {"r": 8, "f": "MSD Sharp & Dohme GmbH", "w": 17, "v": 78, "g": "onkologische Erkrankungen", "ga": 43, "j": {"2012": 1, "2013": 2, "2016": 1, "2017": 1, "2018": 3, "2019": 2, "2020": 2, "2021": 1, "2022": 1, "2025": 2, "2026": 1}, "gem": false}, {"r": 9, "f": "Lilly Deutschland GmbH", "w": 15, "v": 53, "g": "onkologische Erkrankungen", "ga": 31, "j": {"2015": 2, "2016": 1, "2020": 1, "2017": 2, "2019": 2, "2021": 1, "2023": 1, "2024": 2, "2025": 1, "2026": 2}, "gem": false}, {"r": 10, "f": "GlaxoSmithKline GmbH & Co. KG", "w": 15, "v": 34, "g": "onkologische Erkrankungen", "ga": 12, "j": {"2012": 2, "2014": 1, "2018": 3, "2015": 2, "2016": 1, "2021": 3, "2022": 1, "2024": 1, "2026": 1}, "gem": false}, {"r": 11, "f": "Bristol-Myers Squibb GmbH & Co. KGaA", "w": 14, "v": 62, "g": "onkologische Erkrankungen", "ga": 51, "j": {"2012": 2, "2015": 1, "2016": 2, "2022": 2, "2023": 3, "2024": 1, "2025": 2, "2026": 1}, "gem": false}, {"r": 12, "f": "Bayer Vital GmbH", "w": 12, "v": 24, "g": "onkologische Erkrankungen", "ga": 9, "j": {"2013": 1, "2014": 3, "2018": 1, "2019": 1, "2020": 2, "2022": 1, "2023": 1, "2025": 1, "2026": 1}, "gem": false}, {"r": 13, "f": "Takeda GmbH", "w": 11, "v": 25, "g": "onkologische Erkrankungen", "ga": 18, "j": {"2012": 1, "2013": 1, "2015": 1, "2017": 1, "2019": 2, "2021": 1, "2022": 1, "2023": 1, "2025": 2}, "gem": false}, {"r": 14, "f": "Amgen GmbH", "w": 10, "v": 30, "g": "onkologische Erkrankungen", "ga": 20, "j": {"2014": 1, "2016": 4, "2017": 1, "2020": 1, "2026": 2}, "gem": false}, {"r": 15, "f": "Boehringer Ingelheim Pharma GmbH & Co. KG", "w": 10, "v": 25, "g": "Stoffwechselkrankheiten", "ga": 8, "j": {"2012": 1, "2014": 3, "2015": 2, "2016": 2, "2019": 1, "2023": 1}, "gem": false}, {"r": 16, "f": "AbbVie Deutschland GmbH & Co. KG", "w": 9, "v": 36, "g": "onkologische Erkrankungen", "ga": 13, "j": {"2016": 2, "2017": 1, "2018": 1, "2019": 1, "2020": 1, "2024": 1, "2025": 2}, "gem": false}, {"r": 17, "f": "Novo Nordisk Pharma GmbH", "w": 9, "v": 23, "g": "Stoffwechselkrankheiten", "ga": 15, "j": {"2014": 2, "2015": 1, "2018": 1, "2019": 1, "2020": 1, "2024": 1, "2025": 2}, "gem": false}, {"r": 18, "f": "Swedish Orphan Biovitrum GmbH", "w": 9, "v": 17, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 8, "j": {"2020": 1, "2016": 2, "2018": 1, "2021": 1, "2022": 1, "2023": 1, "2024": 1, "2026": 1}, "gem": false}, {"r": 19, "f": "Astellas Pharma GmbH", "w": 8, "v": 15, "g": "onkologische Erkrankungen", "ga": 10, "j": {"2013": 1, "2014": 2, "2020": 1, "2022": 1, "2024": 1, "2025": 1}, "gem": false}, {"r": 20, "f": "ViiV Healthcare GmbH", "w": 7, "v": 12, "g": "Infektionskrankheiten", "ga": 12, "j": {"2014": 1, "2015": 1, "2018": 1, "2020": 1, "2021": 3}, "gem": false}, {"r": 21, "f": "Almirall Hermal GmbH", "w": 7, "v": 8, "g": "Hauterkrankungen", "ga": 4, "j": {"2016": 1, "2015": 1, "2013": 1, "2018": 1, "2019": 1, "2022": 1, "2024": 1}, "gem": false}, {"r": 22, "f": "Vertex Pharmaceuticals (Germany) GmbH", "w": 6, "v": 51, "g": "Stoffwechselkrankheiten", "ga": 49, "j": {"2016": 2, "2019": 1, "2021": 1, "2025": 1, "2026": 1}, "gem": false}, {"r": 23, "f": "Daiichi Sankyo Deutschland GmbH", "w": 6, "v": 16, "g": "onkologische Erkrankungen", "ga": 13, "j": {"2016": 1, "2021": 2, "2023": 1, "2024": 1, "2025": 1}, "gem": false}, {"r": 24, "f": "UCB Pharma GmbH", "w": 6, "v": 12, "g": "Krankheiten des Nervensystems", "ga": 5, "j": {"2016": 1, "2020": 1, "2022": 1, "2024": 2}, "gem": false}, {"r": 25, "f": "Biogen GmbH", "w": 6, "v": 8, "g": "Krankheiten des Nervensystems", "ga": 7, "j": {"2019": 1, "2023": 2, "2024": 2}, "gem": false}, {"r": 26, "f": "Alexion Pharma Deutschland GmbH", "w": 5, "v": 13, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 4, "j": {"2018": 1, "2020": 1, "2021": 1, "2023": 1, "2024": 1}, "gem": false}, {"r": 27, "f": "BioMarin Deutschland GmbH", "w": 5, "v": 11, "g": "Stoffwechselkrankheiten", "ga": 7, "j": {"2014": 1, "2021": 1, "2019": 1, "2022": 1, "2023": 1}, "gem": false}, {"r": 28, "f": "Pierre Fabre Pharma GmbH", "w": 5, "v": 9, "g": "onkologische Erkrankungen", "ga": 8, "j": {"2019": 2, "2020": 1, "2023": 1, "2025": 1}, "gem": false}, {"r": 29, "f": "Celgene GmbH", "w": 5, "v": 8, "g": "onkologische Erkrankungen", "ga": 4, "j": {"2014": 1, "2015": 1, "2021": 3}, "gem": false}, {"r": 30, "f": "LEO Pharma GmbH", "w": 5, "v": 8, "g": "Hauterkrankungen", "ga": 6, "j": {"2013": 1, "2018": 1, "2023": 1, "2025": 1, "2026": 1}, "gem": false}, {"r": 31, "f": "Chiesi GmbH", "w": 5, "v": 5, "g": "Stoffwechselkrankheiten", "ga": 3, "j": {"2015": 1, "2018": 1, "2021": 1, "2022": 1, "2024": 1}, "gem": false}, {"r": 32, "f": "Eisai GmbH", "w": 4, "v": 16, "g": "onkologische Erkrankungen", "ga": 10, "j": {"2012": 1, "2014": 1, "2015": 1, "2026": 1}, "gem": false}, {"r": 33, "f": "Ipsen Pharma GmbH", "w": 4, "v": 11, "g": "onkologische Erkrankungen", "ga": 9, "j": {"2017": 1, "2018": 1, "2025": 1, "2026": 1}, "gem": false}, {"r": 34, "f": "Incyte Biosciences Germany GmbH", "w": 4, "v": 7, "g": "onkologische Erkrankungen", "ga": 7, "j": {"2020": 1, "2021": 1, "2022": 1, "2026": 1}, "gem": false}, {"r": 35, "f": "Jazz Pharmaceuticals Germany GmbH", "w": 4, "v": 7, "g": "Krankheiten des Nervensystems", "ga": 4, "j": {"2019": 1, "2020": 1, "2024": 1, "2026": 1}, "gem": false}, {"r": 36, "f": "Johnson & Johnson", "w": 4, "v": 7, "g": "Krankheiten des Verdauungssystems", "ga": 2, "j": {"2025": 1, "2026": 1}, "gem": false}, {"r": 37, "f": "Alnylam Germany GmbH", "w": 4, "v": 6, "g": "Stoffwechselkrankheiten", "ga": 6, "j": {"2019": 1, "2020": 1, "2021": 1, "2023": 1}, "gem": false}, {"r": 38, "f": "CSL Behring GmbH", "w": 4, "v": 5, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 4, "j": {"2016": 1, "2017": 1, "2023": 1, "2025": 1}, "gem": false}, {"r": 39, "f": "Fresenius Medical Care Nephrologica Deutschland GmbH", "w": 4, "v": 5, "g": "Stoffwechselkrankheiten", "ga": 3, "j": {"2018": 1, "2022": 1, "2023": 1, "2026": 1}, "gem": false}, {"r": 40, "f": "Bristol-Myers Squibb GmbH & Co. KGaA/ AstraZeneca GmbH", "w": 4, "v": 4, "g": "Stoffwechselkrankheiten", "ga": 4, "j": {"2013": 3, "2019": 1}, "gem": true}, {"r": 41, "f": "Servier Deutschland GmbH", "w": 3, "v": 10, "g": "onkologische Erkrankungen", "ga": 10, "j": {"2017": 1, "2024": 1, "2026": 1}, "gem": false}, {"r": 42, "f": "Vertex Pharmaceuticals GmbH", "w": 3, "v": 7, "g": "Stoffwechselkrankheiten", "ga": 7, "j": {"2013": 1, "2020": 1, "2024": 1}, "gem": false}, {"r": 43, "f": "PAION Deutschland GmbH", "w": 3, "v": 5, "g": "Infektionskrankheiten", "ga": 2, "j": {"2022": 1, "2023": 1, "2026": 1}, "gem": false}, {"r": 44, "f": "PTC Therapeutics International Limited", "w": 3, "v": 5, "g": "Stoffwechselkrankheiten", "ga": 3, "j": {"2015": 1, "2023": 1, "2026": 1}, "gem": false}, {"r": 45, "f": "Galderma Laboratorium GmbH", "w": 3, "v": 4, "g": "Hauterkrankungen", "ga": 4, "j": {"2025": 2, "2021": 1}, "gem": false}, {"r": 46, "f": "Otsuka Pharma GmbH", "w": 3, "v": 4, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2023": 1, "2025": 1, "2026": 1}, "gem": false}, {"r": 47, "f": "Regeneron GmbH", "w": 3, "v": 4, "g": "onkologische Erkrankungen", "ga": 4, "j": {"2026": 3}, "gem": false}, {"r": 48, "f": "Shionogi GmbH", "w": 3, "v": 4, "g": "Infektionskrankheiten", "ga": 2, "j": {"2016": 1, "2020": 1, "2022": 1}, "gem": false}, {"r": 49, "f": "Stemline Therapeutics B.V.", "w": 3, "v": 4, "g": "onkologische Erkrankungen", "ga": 4, "j": {"2021": 1, "2023": 1, "2024": 1}, "gem": false}, {"r": 50, "f": "Lundbeck GmbH", "w": 3, "v": 3, "g": "Psychische Erkrankungen", "ga": 2, "j": {"2015": 2, "2023": 1}, "gem": false}, {"r": 51, "f": "Norgine GmbH", "w": 3, "v": 3, "g": "Sonstiges", "ga": 3, "j": {"2022": 1, "2025": 1}, "gem": false}, {"r": 52, "f": "Santen GmbH", "w": 3, "v": 3, "g": "Augenerkrankungen", "ga": 3, "j": {"2015": 1, "2021": 1, "2023": 1}, "gem": false}, {"r": 53, "f": "Shire Deutschland GmbH", "w": 3, "v": 3, "g": "Psychische Erkrankungen", "ga": 1, "j": {"2013": 1, "2017": 1, "2018": 1}, "gem": false}, {"r": 54, "f": "Takeda Pharma Vertrieb GmbH & Co. KG", "w": 3, "v": 3, "g": "Krankheiten des Verdauungssystems", "ga": 2, "j": {"2013": 1, "2015": 1, "2018": 1}, "gem": false}, {"r": 55, "f": "BeiGene Germany GmbH", "w": 2, "v": 11, "g": "onkologische Erkrankungen", "ga": 11, "j": {"2022": 1, "2025": 1}, "gem": false}, {"r": 56, "f": "Kyowa Kirin GmbH", "w": 2, "v": 8, "g": "Stoffwechselkrankheiten", "ga": 7, "j": {"2018": 1, "2020": 1}, "gem": false}, {"r": 57, "f": "Accord Healthcare GmbH", "w": 2, "v": 6, "g": "onkologische Erkrankungen", "ga": 6, "j": {"2023": 1, "2025": 1}, "gem": false}, {"r": 58, "f": "Advanz Pharma Germany GmbH", "w": 2, "v": 4, "g": "Infektionskrankheiten", "ga": 4, "j": {"2023": 1, "2024": 1}, "gem": false}, {"r": 59, "f": "Amicus Therapeutics GmbH", "w": 2, "v": 4, "g": "Stoffwechselkrankheiten", "ga": 4, "j": {"2016": 1, "2024": 1}, "gem": false}, {"r": 60, "f": "Actelion Pharmaceuticals Deutschland GmbH", "w": 2, "v": 3, "g": "Herz-Kreislauf-Erkrankungen", "ga": 3, "j": {"2014": 1, "2016": 1}, "gem": false}, {"r": 61, "f": "Aegerion Pharmaceuticals GmbH", "w": 2, "v": 3, "g": "Stoffwechselkrankheiten", "ga": 3, "j": {"2014": 1, "2019": 1}, "gem": false}, {"r": 62, "f": "InfectoPharm Arzneimittel und Consilium GmbH", "w": 2, "v": 3, "g": "Krankheiten des Nervensystems", "ga": 2, "j": {"2019": 1, "2026": 1}, "gem": false}, {"r": 63, "f": "Santhera Pharmaceuticals GmbH", "w": 2, "v": 3, "g": "Krankheiten des Muskel-Skelett-Systems", "ga": 2, "j": {"2016": 1, "2024": 1}, "gem": false}, {"r": 64, "f": "TESARO Bio Germany GmbH", "w": 2, "v": 3, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2017": 1, "2018": 1}, "gem": false}, {"r": 65, "f": "Theramex Ireland Limited", "w": 2, "v": 3, "g": "Krankheiten des Urogenitalsystems", "ga": 2, "j": {"2024": 1, "2025": 1}, "gem": false}, {"r": 66, "f": "Ultragenyx Germany GmbH", "w": 2, "v": 3, "g": "Stoffwechselkrankheiten", "ga": 3, "j": {"2019": 1, "2024": 1}, "gem": false}, {"r": 67, "f": "Vifor Pharma Deutschland GmbH", "w": 2, "v": 3, "g": "Krankheiten des Urogenitalsystems", "ga": 2, "j": {"2022": 1, "2025": 1}, "gem": false}, {"r": 68, "f": "Akcea Therapeutics Germany GmbH", "w": 2, "v": 2, "g": "Stoffwechselkrankheiten", "ga": 2, "j": {"2019": 1, "2020": 1}, "gem": false}, {"r": 69, "f": "Ascendis Pharma Endocrinology GmbH", "w": 2, "v": 2, "g": "Stoffwechselkrankheiten", "ga": 2, "j": {"2024": 2}, "gem": false}, {"r": 70, "f": "Berlin-Chemie AG", "w": 2, "v": 2, "g": "Krankheiten des Atmungssystems", "ga": 1, "j": {"2023": 1, "2024": 1}, "gem": false}, {"r": 71, "f": "Berlin-Chemie AG/Menarini Group", "w": 2, "v": 2, "g": "Stoffwechselkrankheiten", "ga": 2, "j": {}, "gem": true}, {"r": 72, "f": "Biogen Idec GmbH", "w": 2, "v": 2, "g": "Krankheiten des Nervensystems", "ga": 2, "j": {"2012": 1, "2016": 1}, "gem": false}, {"r": 73, "f": "Bristol-Myers Squibb Pharma EEIG", "w": 2, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2021": 2}, "gem": false}, {"r": 74, "f": "Deciphera Pharmaceuticals (Netherlands) B.V.", "w": 2, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2022": 1, "2026": 1}, "gem": false}, {"r": 75, "f": "Dompé farmaceutici S.p.A", "w": 2, "v": 2, "g": "Augenerkrankungen", "ga": 1, "j": {"2018": 2}, "gem": false}, {"r": 76, "f": "Genzyme GmbH", "w": 2, "v": 2, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2015": 1, "2017": 1}, "gem": false}, {"r": 77, "f": "Gilead Sciences Ireland UC", "w": 2, "v": 2, "g": "Infektionskrankheiten", "ga": 2, "j": {"2021": 2}, "gem": false}, {"r": 78, "f": "Immedica Pharma Germany GmbH", "w": 2, "v": 2, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 79, "f": "Merck Serono GmbH", "w": 2, "v": 2, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2018": 1, "2020": 1}, "gem": false}, {"r": 80, "f": "Proveca Limited", "w": 2, "v": 2, "g": "Sonstiges", "ga": 1, "j": {"2018": 1, "2024": 1}, "gem": false}, {"r": 81, "f": "SpringWorks Therapeutics Ireland Limited", "w": 2, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2026": 2}, "gem": false}, {"r": 82, "f": "Teva GmbH", "w": 2, "v": 2, "g": "Krankheiten des Atmungssystems", "ga": 1, "j": {"2017": 1, "2019": 1}, "gem": false}, {"r": 83, "f": "Blueprint Medicines (Germany) GmbH", "w": 1, "v": 5, "g": "onkologische Erkrankungen", "ga": 5, "j": {"2021": 1}, "gem": false}, {"r": 84, "f": "GW Pharmaceuticals plc", "w": 1, "v": 5, "g": "Krankheiten des Nervensystems", "ga": 4, "j": {"2020": 1}, "gem": false}, {"r": 85, "f": "Argenx Germany GmbH", "w": 1, "v": 3, "g": "Krankheiten des Nervensystems", "ga": 3, "j": {"2023": 1}, "gem": false}, {"r": 86, "f": "BeOne Medicines Germany GmbH", "w": 1, "v": 3, "g": "onkologische Erkrankungen", "ga": 3, "j": {"2026": 1}, "gem": false}, {"r": 87, "f": "Bristol-Myers Squibb GmbH & Co. KGaA / Pfizer Deutschland GmbH", "w": 1, "v": 3, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 3, "j": {"2012": 1}, "gem": true}, {"r": 88, "f": "Oncopeptides AB", "w": 1, "v": 3, "g": "onkologische Erkrankungen", "ga": 3, "j": {"2023": 1}, "gem": false}, {"r": 89, "f": "Rhythm Pharmaceuticals Inc.", "w": 1, "v": 3, "g": "Stoffwechselkrankheiten", "ga": 3, "j": {"2022": 1}, "gem": false}, {"r": 90, "f": "Alfasigma GmbH", "w": 1, "v": 2, "g": "Krankheiten des Muskel-Skelett-Systems", "ga": 2, "j": {}, "gem": false}, {"r": 91, "f": "Amgen Europe B.V.", "w": 1, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2022": 1}, "gem": false}, {"r": 92, "f": "Astellas Pharma Europe B.V.", "w": 1, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2022": 1}, "gem": false}, {"r": 93, "f": "BioCryst Pharma Deutschland GmbH", "w": 1, "v": 2, "g": "Sonstiges", "ga": 2, "j": {"2021": 1}, "gem": false}, {"r": 94, "f": "Bioprojet Deutschland GmbH", "w": 1, "v": 2, "g": "Krankheiten des Nervensystems", "ga": 2, "j": {"2022": 1}, "gem": false}, {"r": 95, "f": "Boehringer Ingelheim Pharma GmbH und Co. KG", "w": 1, "v": 2, "g": "Krankheiten des Atmungssystems", "ga": 2, "j": {}, "gem": false}, {"r": 96, "f": "Clovis Oncology Germany GmbH", "w": 1, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2019": 1}, "gem": false}, {"r": 97, "f": "Desitin Arzneimittel GmbH", "w": 1, "v": 2, "g": "Krankheiten des Nervensystems", "ga": 2, "j": {"2025": 1}, "gem": false}, {"r": 98, "f": "Fresenius Medical Care Deutschland GmbH", "w": 1, "v": 2, "g": "Sonstiges", "ga": 2, "j": {"2015": 1}, "gem": false}, {"r": 99, "f": "Gentili Pharma GmbH", "w": 1, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {}, "gem": false}, {"r": 100, "f": "Guerbet GmbH", "w": 1, "v": 2, "g": "Sonstiges", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 101, "f": "Hansa Biopharma AB", "w": 1, "v": 2, "g": "Krankheiten des Urogenitalsystems", "ga": 2, "j": {"2021": 1}, "gem": false}, {"r": 102, "f": "Idorsia Pharmaceuticals Germany GmbH", "w": 1, "v": 2, "g": "Krankheiten des Nervensystems", "ga": 2, "j": {"2023": 1}, "gem": false}, {"r": 103, "f": "Immunocore Ireland Ltd.", "w": 1, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2022": 1}, "gem": false}, {"r": 104, "f": "Kite, a Gilead Company", "w": 1, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2019": 1}, "gem": false}, {"r": 105, "f": "Lupin Europe GmbH", "w": 1, "v": 2, "g": "Krankheiten des Nervensystems", "ga": 2, "j": {"2019": 1}, "gem": false}, {"r": 106, "f": "Merck Serono GmbH / Pfizer Pharma GmbH", "w": 1, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2018": 1}, "gem": true}, {"r": 107, "f": "Orchard Therapeutics GmbH", "w": 1, "v": 2, "g": "Stoffwechselkrankheiten", "ga": 2, "j": {"2021": 1}, "gem": false}, {"r": 108, "f": "Secura Bio Limited", "w": 1, "v": 2, "g": "onkologische Erkrankungen", "ga": 2, "j": {"2022": 1}, "gem": false}, {"r": 109, "f": "Zogenix GmbH", "w": 1, "v": 2, "g": "Krankheiten des Nervensystems", "ga": 2, "j": {"2021": 1}, "gem": false}, {"r": 110, "f": "AOP Orphan Pharmaceuticals AG", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2020": 1}, "gem": false}, {"r": 111, "f": "ARIAD Pharmaceuticals (Germany) GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2019": 1}, "gem": false}, {"r": 112, "f": "Acadia Pharmaceuticals (Germany) GmbH", "w": 1, "v": 1, "g": "Psychische Erkrankungen", "ga": 1, "j": {}, "gem": false}, {"r": 113, "f": "Advanced Accelerator Applications Germany GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2017": 1}, "gem": false}, {"r": 114, "f": "Aimmune Therapeutics Germany GmbH", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 115, "f": "Albireo Pharma AB", "w": 1, "v": 1, "g": "Krankheiten des Verdauungssystems", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 116, "f": "Alcon Pharma GmbH", "w": 1, "v": 1, "g": "Augenerkrankungen", "ga": 1, "j": {"2013": 1}, "gem": false}, {"r": 117, "f": "Amarin Pharmaceuticals Ireland Limited", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 118, "f": "Amivas Ireland Ltd", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 119, "f": "Amomed Pharma GmbH", "w": 1, "v": 1, "g": "Herz-Kreislauf-Erkrankungen", "ga": 1, "j": {"2017": 1}, "gem": false}, {"r": 120, "f": "Amryt Pharma GmbH", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2023": 1}, "gem": false}, {"r": 121, "f": "Angelini Pharma Deutschland GmbH", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 122, "f": "Apontis Pharma Deutschland GmbH & Co. KG", "w": 1, "v": 1, "g": "Herz-Kreislauf-Erkrankungen", "ga": 1, "j": {"2026": 1}, "gem": false}, {"r": 123, "f": "Arrowhead Pharmaceuticals Ireland Limited", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {}, "gem": false}, {"r": 124, "f": "Astra Zeneca GmbH & Bristol-Myers Squibb GmbH CO. KG", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2013": 1}, "gem": false}, {"r": 125, "f": "AstraZeneca GmbH ·", "w": 1, "v": 1, "g": "Herz-Kreislauf-Erkrankungen", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 126, "f": "AveXis", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2020": 1}, "gem": false}, {"r": 127, "f": "Basilea Pharmaceutica International Ltd.", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2016": 1}, "gem": false}, {"r": 128, "f": "Bausch & Lomb/Dr. Mann Pharma", "w": 1, "v": 1, "g": "Augenerkrankungen", "ga": 1, "j": {"2012": 1}, "gem": true}, {"r": 129, "f": "Bial-Portela & Ca, S.A.", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2017": 1}, "gem": false}, {"r": 130, "f": "BioMonde GmbH", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2014": 1}, "gem": false}, {"r": 131, "f": "Bioprojet Pharma SARL", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2017": 1}, "gem": false}, {"r": 132, "f": "Blueprint Medicines GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 133, "f": "Bristol-Myers Squibb GmbH & Co. KGaA und AstraZeneca GmbH", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2014": 1}, "gem": false}, {"r": 134, "f": "CTI Life Sciences Ltd.", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2013": 1}, "gem": false}, {"r": 135, "f": "Clinuvel (Europe) Limited", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 136, "f": "Clinuvel (UK) Limited", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2016": 1}, "gem": false}, {"r": 137, "f": "Consilient Health Ltd.", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 138, "f": "Cordex Biologics International Ltd", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2026": 1}, "gem": false}, {"r": 139, "f": "Cytokinetics Germany GmbH", "w": 1, "v": 1, "g": "Herz-Kreislauf-Erkrankungen", "ga": 1, "j": {"2026": 1}, "gem": false}, {"r": 140, "f": "Dendreon UK Limited", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2015": 1}, "gem": false}, {"r": 141, "f": "Diurnal Ltd.", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2018": 1}, "gem": false}, {"r": 142, "f": "Dr. August Wolff GmbH & Co. KG Arzneimittel", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2023": 1}, "gem": false}, {"r": 143, "f": "EUSA Pharma (Germany) GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2017": 1}, "gem": false}, {"r": 144, "f": "EUSA Pharma GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2018": 1}, "gem": false}, {"r": 145, "f": "EigerBio Europe Ltd.", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2023": 1}, "gem": false}, {"r": 146, "f": "Endoceutics, Inc.", "w": 1, "v": 1, "g": "Krankheiten des Urogenitalsystems", "ga": 1, "j": {"2019": 1}, "gem": false}, {"r": 147, "f": "Evive Biotech", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 148, "f": "Firma Orion Corporation", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2011": 1}, "gem": false}, {"r": 149, "f": "GE Healthcare Buchler GmbH & Co. KG", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2019": 1}, "gem": false}, {"r": 150, "f": "Galapagos Biopharma Germany GmbH", "w": 1, "v": 1, "g": "Krankheiten des Verdauungssystems", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 151, "f": "Gedeon Richter Pharma GmbH", "w": 1, "v": 1, "g": "Krankheiten des Urogenitalsystems", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 152, "f": "Gedeon Richter Pharma GmbH Allgemeine", "w": 1, "v": 1, "g": "Krankheiten des Urogenitalsystems", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 153, "f": "Genmab Germany GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2026": 1}, "gem": false}, {"r": 154, "f": "Gentium SpA", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2013": 1}, "gem": false}, {"r": 155, "f": "Geron Netherlands B.V.", "w": 1, "v": 1, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 1, "j": {}, "gem": false}, {"r": 156, "f": "Gilead Sciecnes GmbH", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2018": 1}, "gem": false}, {"r": 157, "f": "Global Blood Therapeutics Germany GmbH", "w": 1, "v": 1, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 158, "f": "Grifols Deutschland GmbH", "w": 1, "v": 1, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 1, "j": {"2020": 1}, "gem": false}, {"r": 159, "f": "Hennig Arzneimittel GmbH & Co. KG", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 160, "f": "Hexal AG", "w": 1, "v": 1, "g": "Krankheiten des Verdauungssystems", "ga": 1, "j": {"2020": 1}, "gem": false}, {"r": 161, "f": "Horizon Therapeutics GmbH", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2023": 1}, "gem": false}, {"r": 162, "f": "ITF Pharma GmbH", "w": 1, "v": 1, "g": "Krankheiten des Muskel-Skelett-Systems", "ga": 1, "j": {"2026": 1}, "gem": false}, {"r": 163, "f": "ImmunityBio, Inc.", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {}, "gem": false}, {"r": 164, "f": "Insmed Germany GmbH", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 165, "f": "InterMune Deutschland GmbH", "w": 1, "v": 1, "g": "Krankheiten des Atmungssystems", "ga": 1, "j": {"2012": 1}, "gem": false}, {"r": 166, "f": "Intercept Pharma Deutschland GmbH", "w": 1, "v": 1, "g": "Krankheiten des Verdauungssystems", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 167, "f": "Janssen", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 168, "f": "KalVista Pharmaceuticals Germany GmbH", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2026": 1}, "gem": false}, {"r": 169, "f": "Krystal Biotech", "w": 1, "v": 1, "g": "Hauterkrankungen", "ga": 1, "j": {"2026": 1}, "gem": false}, {"r": 170, "f": "Laboratoires CTRS", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2014": 1}, "gem": false}, {"r": 171, "f": "Leo Pharma A/S", "w": 1, "v": 1, "g": "Hauterkrankungen", "ga": 1, "j": {"2022": 1}, "gem": true}, {"r": 172, "f": "MEDICE Arzneimittel Pütter GmbH & Co. KG", "w": 1, "v": 1, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 173, "f": "MYR GmbH", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 174, "f": "Madrigal Pharmaceuticals EU Limited", "w": 1, "v": 1, "g": "Krankheiten des Verdauungssystems", "ga": 1, "j": {"2026": 1}, "gem": false}, {"r": 175, "f": "Meduna Arzneimittel GmbH", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2013": 1}, "gem": false}, {"r": 176, "f": "Merck Europe B.V.", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 177, "f": "Merck Serono GmbH und Pfizer Pharma GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 178, "f": "Merck Sharp & Dohme B.V.", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 179, "f": "Merckle Recordati GmbH", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2011": 1}, "gem": false}, {"r": 180, "f": "Mirum Pharmaceuticals Germany GmbH", "w": 1, "v": 1, "g": "Krankheiten des Verdauungssystems", "ga": 1, "j": {"2023": 1}, "gem": false}, {"r": 181, "f": "Mirum Pharmaceuticals International B.V.", "w": 1, "v": 1, "g": "Krankheiten des Verdauungssystems", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 182, "f": "Mitsubishi Pharma Deutschland GmbH", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2013": 1}, "gem": false}, {"r": 183, "f": "Mundipharma", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 184, "f": "NPS Pharma Germany GmbH", "w": 1, "v": 1, "g": "Krankheiten des Verdauungssystems", "ga": 1, "j": {"2015": 1}, "gem": false}, {"r": 185, "f": "Neuraxpharm Arzneimittel GmbH", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 186, "f": "Nordic Pharma GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2012": 1}, "gem": false}, {"r": 187, "f": "Novartis Gene Therapies EU Limited", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 188, "f": "Novartis Radiopharmaceuticals GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2023": 1}, "gem": false}, {"r": 189, "f": "Octapharma GmbH", "w": 1, "v": 1, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 1, "j": {"2015": 1}, "gem": false}, {"r": 190, "f": "Otsuka Novel Products GmbH", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 191, "f": "Outlook Therapeutics Limited", "w": 1, "v": 1, "g": "Augenerkrankungen", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 192, "f": "Oxurion NV", "w": 1, "v": 1, "g": "Augenerkrankungen", "ga": 1, "j": {"2019": 1}, "gem": false}, {"r": 193, "f": "Partner Therapeutics Ltd", "w": 1, "v": 1, "g": "", "ga": 0, "j": {"2025": 1}, "gem": false}, {"r": 194, "f": "Pharma Mar S.A.", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {}, "gem": false}, {"r": 195, "f": "Pharming Group BV", "w": 1, "v": 1, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 1, "j": {}, "gem": false}, {"r": 196, "f": "Pierre Fabre Dermatologie", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2015": 1}, "gem": false}, {"r": 197, "f": "Plusultra pharma GmbH", "w": 1, "v": 1, "g": "Hauterkrankungen", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 198, "f": "Portola Deutschland GmbH", "w": 1, "v": 1, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 199, "f": "Purpose Pharma International AB", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2026": 1}, "gem": false}, {"r": 200, "f": "RIEMSER Pharma GmbH", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2016": 1}, "gem": false}, {"r": 201, "f": "Rapidscan Pharma Solutions EU Ltd.", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2012": 1}, "gem": false}, {"r": 202, "f": "Rare Thyroid Therapeutics International AB", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 203, "f": "Recordati Pharma GmbH", "w": 1, "v": 1, "g": "Psychische Erkrankungen", "ga": 1, "j": {"2018": 1}, "gem": false}, {"r": 204, "f": "Recordati Rare Diseases Germany GmbH", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 205, "f": "Revolution Medicines Netherlands B.V.", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {}, "gem": false}, {"r": 206, "f": "SERB GmbH", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 207, "f": "SERB SA", "w": 1, "v": 1, "g": "Krankheiten des Urogenitalsystems", "ga": 1, "j": {"2020": 1}, "gem": false}, {"r": 208, "f": "SIFI S.p.A.", "w": 1, "v": 1, "g": "Augenerkrankungen", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 209, "f": "Seagen Germany GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 210, "f": "Sedana Medical AB", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2022": 1}, "gem": false}, {"r": 211, "f": "Sentynl Therapeutics", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 212, "f": "Serum Life Science Europe GmbH", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 213, "f": "Shire Deutschland GmbH, Teil der Takeda Group", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2019": 1}, "gem": false}, {"r": 214, "f": "Shire Deutschland GmbH, jetzt Teil der Takeda Group", "w": 1, "v": 1, "g": "Psychische Erkrankungen", "ga": 1, "j": {"2019": 1}, "gem": false}, {"r": 215, "f": "Stallergenes GmbH", "w": 1, "v": 1, "g": "Sonstiges", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 216, "f": "Sun Pharmaceuticals Germany GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2018": 1}, "gem": false}, {"r": 217, "f": "Synageva BioPharma Limited", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2018": 1}, "gem": false}, {"r": 218, "f": "Taiho Pharma Netherlands", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 219, "f": "Theratechnologies Europe limited", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2021": 1}, "gem": false}, {"r": 220, "f": "ThromboGenics NV / Alcon Pharma GmbH", "w": 1, "v": 1, "g": "Augenerkrankungen", "ga": 1, "j": {"2013": 1}, "gem": true}, {"r": 221, "f": "VENTER PHARMA S.L.", "w": 1, "v": 1, "g": "Stoffwechselkrankheiten", "ga": 1, "j": {"2016": 1}, "gem": false}, {"r": 222, "f": "Vanda Pharmaceuticals Inc.", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2017": 1}, "gem": false}, {"r": 223, "f": "Vertanical GmbH", "w": 1, "v": 1, "g": "Krankheiten des Muskel-Skelett-Systems", "ga": 1, "j": {}, "gem": false}, {"r": 224, "f": "Viatris Germany GmbH", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2025": 1}, "gem": false}, {"r": 225, "f": "Zambon S.p.A.", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2015": 1}, "gem": false}, {"r": 226, "f": "bluebird bio (Germany) GmbH", "w": 1, "v": 1, "g": "Krankheiten des Blutes und der blutbildenden Organe", "ga": 1, "j": {"2020": 1}, "gem": false}, {"r": 227, "f": "pharmaand Deutschland GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2024": 1}, "gem": false}, {"r": 228, "f": "sanofi-aventis groupe/Genzyme GmbH", "w": 1, "v": 1, "g": "Krankheiten des Nervensystems", "ga": 1, "j": {"2014": 1}, "gem": true}, {"r": 229, "f": "sigma-tau Arzneimittel GmbH", "w": 1, "v": 1, "g": "Infektionskrankheiten", "ga": 1, "j": {"2012": 1}, "gem": false}, {"r": 230, "f": "zr pharma& GmbH", "w": 1, "v": 1, "g": "onkologische Erkrankungen", "ga": 1, "j": {"2023": 1}, "gem": false}], "firmen": 230, "verfahren": 1413, "wirkstoffe": 580};
+const ZEIGE = 40;
+const STAND = "18.12.2026";
+const BILD_MAX = 60;
+
+// ------------------------------------------------- gemeinsame Bausteine
+
+function txt(s){
+  return String(s == null ? '' : s).replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function laden(blob, name){
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 400);
+}
+
+function stempel(){
+  return new Date().toISOString().slice(0, 10).replace(/-/g, '');
+}
+
+function tabelle_html(){
+  const a = AUSWAHL();
+  let s = '<table border="1"><tr>'
+    + a.spalten.map(c => '<th>' + txt(c) + '</th>').join('') + '</tr>';
+  for (const z of a.zeilen){
+    s += '<tr>' + z.map(c => '<td>' + txt(c) + '</td>').join('') + '</tr>';
+  }
+  return s + '</table>';
+}
+
+function fuss(){
+  return 'Quelle: Gemeinsamer Bundesausschuss und IQWiG, im Wortlaut. '
+    + 'Monitor Versorgungsforschung, eRelation AG, Bonn.';
+}
+
+function als_excel(){
+  const a = AUSWAHL();
+  if (!a.zeilen.length) return;
+  const s = '﻿<html xmlns:x="urn:schemas-microsoft-com:office:excel">'
+    + '<head><meta charset="utf-8"></head><body><p>' + txt(KOPFSATZ()) + '</p>'
+    + tabelle_html() + '<p>' + txt(fuss()) + '</p></body></html>';
+  laden(new Blob([s], {type: 'application/vnd.ms-excel'}),
+        DATEINAME + '-' + stempel() + '.xls');
+}
+
+function als_word(){
+  const a = AUSWAHL();
+  if (!a.zeilen.length) return;
+  const s = '﻿<html xmlns:w="urn:schemas-microsoft-com:office:word">'
+    + '<head><meta charset="utf-8"><style>body{font-family:Lato,Arial}'
+    + 'table{border-collapse:collapse;font-size:8pt}'
+    + 'td,th{border:1px solid #999;padding:3px;vertical-align:top}</style>'
+    + '</head><body><h2>' + txt(TITEL) + '</h2><p>' + txt(KOPFSATZ()) + '</p>'
+    + tabelle_html() + '<p>' + txt(fuss()) + '</p></body></html>';
+  laden(new Blob([s], {type: 'application/msword'}),
+        DATEINAME + '-' + stempel() + '.doc');
+}
+
+function umbruch(satz, g, breit){
+  const zeilen = [];
+  let z = '';
+  for (const w of satz.split(' ')){
+    const probe = z ? z + ' ' + w : w;
+    if (g.measureText(probe).width > breit && z){ zeilen.push(z); z = w; }
+    else z = probe;
+  }
+  if (z) zeilen.push(z);
+  return zeilen;
+}
+
+function als_bild(){
+  const a = AUSWAHL();
+  if (!a.zeilen.length) return;
+  const teil = a.zeilen.slice(0, BILD_MAX);
+  const sp = a.breiten;
+  const breit = sp.reduce((x, y) => x + y, 0) + 40;
+  const hoch = 150 + teil.length * 26 + 50;
+  const c = document.createElement('canvas');
+  const m = window.devicePixelRatio > 1 ? 2 : 1;
+  c.width = breit * m; c.height = hoch * m;
+  const g = c.getContext('2d');
+  g.scale(m, m);
+  g.fillStyle = '#fff'; g.fillRect(0, 0, breit, hoch);
+  g.fillStyle = '#0051A1'; g.fillRect(0, 0, breit, 56);
+  g.fillStyle = '#fff'; g.font = 'bold 20px Lato, Arial';
+  g.fillText(TITEL, 20, 34);
+  g.fillStyle = '#5d6b7a'; g.font = '12px Lato, Arial';
+  umbruch(KOPFSATZ(), g, breit - 40).slice(0, 2).forEach(
+    (z, i) => g.fillText(z, 20, 76 + i * 16));
+  let y = 122;
+  g.fillStyle = '#f4f7fb'; g.fillRect(20, y - 16, breit - 40, 24);
+  g.fillStyle = '#28384a'; g.font = 'bold 12px Lato, Arial';
+  let x = 24;
+  a.spalten.forEach((k, i) => { g.fillText(k, x, y); x += sp[i]; });
+  y += 24;
+  g.font = '12px Lato, Arial';
+  for (const z of teil){
+    g.strokeStyle = '#e3e8ee'; g.beginPath();
+    g.moveTo(20, y + 6); g.lineTo(breit - 20, y + 6); g.stroke();
+    g.fillStyle = '#1b1b1b';
+    x = 24;
+    z.slice(0, sp.length).forEach((t, k) => {
+      let s = String(t == null ? '' : t);
+      const voll = s;
+      while (s && g.measureText(s).width > sp[k] - 12) s = s.slice(0, -2);
+      if (s.length < voll.length) s = s.slice(0, -1) + '…';
+      g.fillText(s, x, y); x += sp[k];
+    });
+    y += 26;
+  }
+  g.fillStyle = '#5d6b7a'; g.font = '11px Lato, Arial';
+  g.fillText(a.zeilen.length > BILD_MAX
+    ? 'Bild zeigt die ersten ' + BILD_MAX + ' von ' + a.zeilen.length
+      + ' Zeilen. Vollständig in der Excel- oder Word-Datei.'
+    : fuss(), 20, y + 14);
+  c.toBlob(b => laden(b, DATEINAME + '-' + stempel() + '.png'));
+}
+
+function knoepfe_binden(){
+  const x = document.getElementById('d_xls');
+  if (x) x.onclick = als_excel;
+  const w = document.getElementById('d_doc');
+  if (w) w.onclick = als_word;
+  const b = document.getElementById('d_png');
+  if (b) b.onclick = als_bild;
+}
+
+
+const JAHRE = [];
+for (let j = 2011; j <= 2026; j++) JAHRE.push(String(j));
+
+function anteil(z){ return z.v && z.w ? (z.v / z.w) : 0; }
+
+function gefiltert(){
+  const ab = document.getElementById('jahrvon').value;
+  const q = (document.getElementById('suchfeld').value || '')
+    .trim().toLowerCase();
+  return DATEN.reihen.filter(z => {
+    if (q && !z.f.toLowerCase().includes(q)) return false;
+    if (ab){
+      // Zaehlt nur Wirkstoffe, deren erster Beschluss ab diesem Jahr liegt.
+      const n = JAHRE.filter(j => j >= ab)
+        .reduce((s, j) => s + (z.j[j] || 0), 0);
+      if (!n) return false;
+      z._w = n;
+    } else {
+      z._w = z.w;
+    }
+    return true;
+  }).sort((a, b) => (b._w - a._w) || (b.v - a.v));
+}
+
+const TITEL = 'AMNOG-Radar, Unternehmer';
+const DATEINAME = 'amnog-unternehmer';
+const SPALTEN = ['Rang', 'Unternehmer', 'Wirkstoffe', 'Verfahren',
+                 'Verfahren je Wirkstoff', 'häufigstes Gebiet'];
+
+function AUSWAHL(){
+  return {
+    spalten: SPALTEN,
+    breiten: [70, 300, 120, 120, 170, 260],
+    zeilen: gefiltert().map((z, i) => [
+      i + 1, z.f, z._w, z.v,
+      anteil(z) ? anteil(z).toFixed(1).replace('.', ',') : '',
+      z.g ? z.g + ' (' + z.ga + ')' : '',
+    ]),
+  };
+}
+
+function KOPFSATZ(){
+  const ab = document.getElementById('jahrvon').value;
+  const q = (document.getElementById('suchfeld').value || '').trim();
+  const n = gefiltert().length;
+  let s = 'AMNOG-Radar, Unternehmer. ' + n + ' von '
+    + DATEN.firmen + ' Unternehmern.';
+  if (ab) s += ' Erster Beschluss ab ' + ab + '.';
+  if (q) s += ' Suche: ' + q + '.';
+  return s + ' Stand der Daten: ' + STAND + '.';
+}
+
+function balken(z, groesste){
+  const b = Math.round(z._w / groesste * 100);
+  return '<span class="balken"><i style="width:' + b + '%"></i></span>';
+}
+
+function zeichnen(){
+  const zs = gefiltert();
+  const groesste = zs.length ? zs[0]._w : 1;
+  document.getElementById('zahl').textContent = zs.length;
+  const kopf = '<tr><th>Rang</th><th>Unternehmer</th>'
+    + '<th class="r">Wirkstoffe</th><th class="r">Verfahren</th>'
+    + '<th class="r">je Wirkstoff</th><th>häufigstes Gebiet</th></tr>';
+  const leib = zs.slice(0, ZEIGE).map((z, i) =>
+    '<tr><td class="r">' + (i + 1) + '</td>'
+    + '<td>' + txt(z.f) + (z.gem
+      ? ' <span class="merk" title="Verfahren zweier Unternehmen '
+        + 'gemeinsam">gemeinsam</span>' : '') + '</td>'
+    + '<td class="r"><b>' + z._w + '</b> ' + balken(z, groesste) + '</td>'
+    + '<td class="r">' + z.v + '</td>'
+    + '<td class="r">' + (anteil(z)
+      ? anteil(z).toFixed(1).replace('.', ',') : '') + '</td>'
+    + '<td class="stand">' + txt(z.g) + (z.ga ? ' (' + z.ga + ')' : '')
+    + '</td></tr>').join('');
+  const rest = zs.length > ZEIGE
+    ? '<tr><td></td><td class="stand">und ' + (zs.length - ZEIGE)
+      + ' weitere Unternehmer</td><td class="r stand">'
+      + zs.slice(ZEIGE).reduce((s, z) => s + z._w, 0)
+      + '</td><td class="r stand">'
+      + zs.slice(ZEIGE).reduce((s, z) => s + z.v, 0)
+      + '</td><td></td><td></td></tr>'
+    : '';
+  document.getElementById('tabelle').innerHTML = kopf + leib + rest;
+  verlauf(zs.slice(0, 8));
+}
+
+function verlauf(zs){
+  const c = document.getElementById('verlauf');
+  if (!zs.length){ c.innerHTML = ''; return; }
+  const hoch = Math.max(1, ...zs.map(z =>
+    Math.max(...JAHRE.map(j => z.j[j] || 0))));
+  const bw = 100 / JAHRE.length;
+  c.innerHTML = zs.map(z => {
+    const stapel = JAHRE.map((j, i) => {
+      const n = z.j[j] || 0;
+      if (!n) return '';
+      const h = Math.round(n / hoch * 34);
+      return '<i style="left:' + (i * bw) + '%;width:' + (bw - 1.2)
+        + '%;height:' + h + 'px" title="' + j + ': ' + n
+        + (n === 1 ? ' Wirkstoff' : ' Wirkstoffe') + '"></i>';
+    }).join('');
+    return '<div class="spur"><span class="name">' + txt(z.f.split(' ')[0])
+      + '</span><span class="gleis">' + stapel + '</span>'
+      + '<span class="summe">' + z._w + '</span></div>';
+  }).join('')
+    + '<div class="achse"><span>2011</span><span>2026</span></div>';
+}
+
+function los(){
+  const s = document.getElementById('jahrvon');
+  s.innerHTML = '<option value="">alle Jahre</option>'
+    + JAHRE.map(j => '<option value="' + j + '">' + j + '</option>').join('');
+  s.addEventListener('change', zeichnen);
+  document.getElementById('suchfeld').addEventListener('input', zeichnen);
+  knoepfe_binden();
+  zeichnen();
+}
+
+document.addEventListener('DOMContentLoaded', los);
+</script>
+</body></html>

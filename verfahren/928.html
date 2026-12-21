@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Finerenon | AMNOG-Radar</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Lato,'Segoe UI',Arial,sans-serif;color:#1b1b1b;
+     background:#fff;line-height:1.55;font-size:16px}
+a{color:#0051A1}
+header.kopf{background:#0051A1;color:#fff;padding:1.1rem 1.4rem}
+header.kopf a{color:#fff;text-decoration:none}
+header.kopf .titel{font-size:1.25rem;font-weight:700}
+header.kopf nav{margin-top:.5rem;font-size:.92rem}
+header.kopf nav a{margin-right:1.2rem;opacity:.92}
+main{max-width:1120px;margin:0 auto;padding:1.6rem 1.4rem 4rem}
+h1{font-size:1.65rem;line-height:1.25;margin:.2rem 0 .4rem;color:#0051A1}
+h2{font-size:1.2rem;margin:2rem 0 .6rem;color:#0051A1;
+   border-bottom:2px solid #e6ecf4;padding-bottom:.3rem}
+h3{font-size:1.02rem;margin:1.3rem 0 .4rem}
+.stand{color:#5d6b7a;font-size:.86rem}
+.kacheln{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.2rem 0}
+.kachel{flex:1 1 150px;background:#f4f7fb;border-left:4px solid #0051A1;
+        padding:.7rem .9rem}
+.kachel .zahl{font-size:1.6rem;font-weight:700;color:#0051A1;display:block}
+.kachel .was{font-size:.82rem;color:#4a5765}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6rem 0}
+th,td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid #e3e8ee;
+      vertical-align:top}
+th{background:#f4f7fb;color:#28384a;font-weight:700}
+.knopf{display:inline-block;background:#BE9E53;color:#fff;text-decoration:none;
+       padding:.42rem .9rem;border-radius:3px;font-size:.9rem;font-weight:700}
+.steckbrief dt{font-weight:700;color:#4a5765;font-size:.82rem;
+               margin-top:.6rem}
+.steckbrief dd{margin:0}
+.zeitleiste{list-style:none;padding:0;margin:.6rem 0;border-left:3px solid
+            #e6ecf4}
+.zeitleiste li{padding:.25rem 0 .25rem 1rem;position:relative;font-size:.93rem}
+.zeitleiste li::before{content:'';position:absolute;left:-7px;top:.75rem;
+   width:11px;height:11px;border-radius:50%;background:#c9d6e5}
+.zeitleiste li.da::before{background:#0051A1}
+.marke{display:inline-block;font-size:.78rem;padding:.12rem .5rem;
+       border-radius:2px;background:#eef2f7;color:#33475e;white-space:nowrap}
+.satz{background:#f4f7fb;border-left:4px solid #0051A1;padding:.55rem .8rem;
+      margin:.4rem 0;font-size:.95rem}
+.quelle{font-size:.82rem;color:#5d6b7a;margin-top:2.5rem;border-top:1px solid
+        #e3e8ee;padding-top:.8rem}
+.filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.filter select,.filter input{font:inherit;font-size:.9rem;padding:.35rem .5rem;
+   border:1px solid #c9d6e5;border-radius:3px}
+.filter input[type=search]{min-width:260px}
+.leer{color:#6b7886;font-style:italic}
+</style></head><body>
+<header class="kopf"><div class="titel"><a href="../index.html">AMNOG-Radar</a></div>
+<nav><a href="../index.html">Übersicht</a><a href="../liste.html">Alle Verfahren</a>
+<a href="../wirkstoffe.html">Wirkstoffe</a><a href="../suche.html">Endpunkte</a><a href="../vergleich.html">Vergleichen</a><a href="../zielgruppen.html">Zielgruppen</a><a href="../gibt-es-das.html">Ähnliche finden</a><a href="../unternehmen.html">Unternehmen</a><a href="../anhoerungen.html">Anhörungen</a><a href="../vorschau.html">Vorschau</a><a href="../wolke.html">Wolke</a><a href="../luecken.html">Lücken</a><a href="../quelle.html">Quellen</a></nav></header>
+<main><h1>Finerenon</h1>
+<p class="stand">Finerenon (Chronische Nierenerkrankung bei Typ-2-Diabetes, Stadium 3 und 4 mit Albuminurie)</p>
+<dl class="steckbrief">
+<dt>Handelsname</dt><dd>Kerendia</dd>
+<dt>Pharmazeutischer Unternehmer</dt><dd>Bayer Vital GmbH</dd>
+<dt>Therapeutisches Gebiet</dt><dd>Chronische Nierenerkrankung (CKD) (Krankheiten des Urogenitalsystems)</dd>
+<dt>Anlass</dt><dd>Erstbewertung</dd>
+<dt>Vorgangsnummer</dt><dd>2023-03-01-D-908</dd>
+<dt>Verfahrensstatus</dt><dd>Verfahren abgeschlossen</dd>
+<dt>Bemerkung des G-BA</dt><dd>Nutzenbewertung nach 5. Kapitel § 1 Abs. 2 Nr. 1 VerfO</dd>
+</dl>
+<p><a class="knopf" href="https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/928/" target="_blank" rel="noopener">Verfahren beim G-BA</a></p>
+<h2>Anwendungsgebiet laut Fachinformation</h2><div class="satz">Kerendia wird angewendet zur Behandlung von chronischer Nierenerkrankung (Stadium 3 und 4 mit Albuminurie) in Verbindung mit Typ-2-Diabetes bei Erwachsenen</div>
+<h2>Fristen</h2><ul class="zeitleiste">
+<li class="da"><strong>01.03.2023</strong> Beginn des Verfahrens</li>
+<li class="da"><strong>01.06.2023</strong> Nutzenbewertung veröffentlicht, Stellungnahmeverfahren beginnt</li>
+<li class="da"><strong>22.06.2023</strong> Fristende für schriftliche Stellungnahmen</li>
+<li class="da"><strong>10.07.2023</strong> mündliche Anhörung</li>
+<li class="da"><strong>17.08.2023</strong> Beschlussfassung</li>
+</ul>
+<h2>Beschlüsse (2)</h2>
+<h3>16.11.2023 <span class="marke">Nutzenbewertung</span></h3><p class="stand">Arzneimittel-Richtlinie/Anlage XII und Anlage XIIa: Finerenon (Chronische Nierenerkrankung bei Typ-2-Diabetes, Stadium 3 und 4 mit Albuminurie) – Kombinationstherapie</p>
+<p class="stand">In Kraft getreten am 16.11.2023. Veröffentlicht: BAnz AT 18.01.2024 B2.</p>
+<p class="leer">Dieser Beschluss nennt keine Kategorie im geprüften Wortlaut.</p>
+<p class="stand">Beim G-BA: <a href="https://www.g-ba.de/downloads/39-261-6284/2023-11-16_AM-RL-XII-XIIa_Finerenon_D-908_BAnz.pdf" target="_blank" rel="noopener">Beschlusstext</a> . <a href="https://www.g-ba.de/downloads/40-268-9963/2023-11-16_AM-RL-XII-XIIa_Finerenon_D-908_TrG.pdf" target="_blank" rel="noopener">Tragende Gründe</a></p>
+<h3>17.08.2023 <span class="marke">Nutzenbewertung</span></h3><p class="stand">Arzneimittel-Richtlinie/Anlage XII und XIIa: Finerenon (Chronische Nierenerkrankung bei Typ-2-Diabetes, Stadium 3 und 4 mit Albuminurie)</p>
+<p class="stand">In Kraft getreten am 17.08.2023. Veröffentlicht: BAnz AT 04.10.2023 B1.</p>
+<h4>Ausmaß des Zusatznutzens und Aussagekraft der Nachweise</h4>
+<p><strong>Bewertete Patientengruppe</strong>
+</p>
+<div class="satz">Ein Zusatznutzen ist nicht belegt</div>
+<h4>Studienergebnisse nach Endpunkten</h4><table><tr><th>Gruppe</th><th>Endpunktkategorie</th><th>Effektrichtung</th><th>Zusammenfassung</th></tr>
+<tr><td>-</td><td>Mortalität</td><td>↔</td><td>Keine für die Nutzenbewertung relevanten Unterschiede</td></tr>
+<tr><td>-</td><td>Morbidität</td><td>↔</td><td>Insgesamt keine für die Nutzenbewertung relevanten Unterschiede. Vorteil bei eGFR- Abnahme ≥ 57 %, der jedoch aufgrund der Unsicherheiten bei der Umsetzung der zVT nicht beurteilt werden kann.</td></tr>
+<tr><td>-</td><td>Gesundheitsbezogene Lebensqualität</td><td>↔</td><td>Keine für die Nutzenbewertung relevanten Unterschiede</td></tr>
+<tr><td>-</td><td>Nebenwirkungen</td><td>n. b.</td><td>Es liegen keine bewertbaren Daten vor.</td></tr>
+</table>
+<h4>Anzahl der Patientinnen und Patienten</h4><div class="satz">Erwachsene mit chronischer Nierenerkrankung (Stadium 3 und 4 mit Albuminurie) in Verbindung mit Typ-2-Diabetes ca. 304 500 – 322 500 Patientinnen und Patienten</div>
+<h4>Therapiekosten</h4><div class="satz">Jahrestherapiekosten: Erwachsene mit chronischer Nierenerkrankung (Stadium 3 und 4 mit Albuminurie) in Verbindung mit Typ-2-Diabetes Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient Zu bewertendes Arzneimittel: Finerenon 1 195,71 € + optimierte Standardtherapie patientenindividuell unterschiedlich Zweckmäßige Vergleichstherapie: optimierte Standardtherapie patientenindividuell unterschiedlich Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. August 2023) Kosten für zusätzlich notwendige GKV-Leistungen: entfällt</div>
+<p class="stand">Beim G-BA: <a href="https://www.g-ba.de/downloads/39-261-6129/2023-08-17_AM-RL-XII_Finerenon_D-908_BAnz.pdf" target="_blank" rel="noopener">Beschlusstext</a> . <a href="https://www.g-ba.de/downloads/40-268-9750/2023-08-17_AM-RL-XII_Finerenon_D-908_TrG.pdf" target="_blank" rel="noopener">Tragende Gründe</a> . <a href="https://www.g-ba.de/downloads/40-268-10119/2023-08-17_AM-RL-XII_Finerenon_D-908_ZD.pdf" target="_blank" rel="noopener">Zusammenfassende Dokumentation</a></p>
+<h2>Evidenz je Endpunkt aus der Nutzenbewertung des IQWiG (138)</h2>
+<p>Jede Zeile traegt ihr Zitat aus dem Dokument. Zeilen ohne nachgeschlagenen Beleg werden nicht gezeigt.</p>
+<h3>FIDELIO-DKD</h3>
+<table><tr><th>Endpunkt</th><th>Teilgruppe</th><th>Maß</th><th>Wert</th><th>95-Prozent-Konfidenzintervall</th><th>Signifikanz laut Quelle</th></tr>
+<tr><td>Abbruch wegen UEs (ergänzend dargestellt)<br><span class="stand">Nebenwirkungen, dichotom</span></td><td></td><td>RR</td><td>1,25</td><td>1,02 bis 1,53</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,25 [1,02; 1,53]; 0,030</td></tr>
+<tr><td>Abbruch wegen UEs (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>RR</td><td>1,25</td><td>1,02 bis 1,53</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,25 [1,02; 1,53]; 0,030</td></tr>
+<tr><td>Auswirkungen der Nierenerkrankung auf das tägliche Leben<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>0,64</td><td>−0,13 bis 1,41</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,64 [−0,13; 1,41] 0,102</td></tr>
+<tr><td>Auswirkungen der Nierenerkrankung auf das tägliche Leben<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>0,64</td><td>-0,13 bis 1,41</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,64 [−0,13; 1,41] 0,102</td></tr>
+<tr><td>ESRD<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,88</td><td>0,69 bis 1,13</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,88 [0,69; 1,13]; 0,316</td></tr>
+<tr><td>ESRD</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,88</td><td>0,69 bis 1,13</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,88 [0,69; 1,13]; 0,316</td></tr>
+<tr><td>Gesamthospitalisierung (ergänzend dargestellt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,95</td><td>0,87 bis 1,03</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,95 [0,87; 1,03]; 0,184</td></tr>
+<tr><td>Gesamthospitalisierung (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,95</td><td>0,87 bis 1,03</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,95 [0,87; 1,03]; 0,184</td></tr>
+<tr><td>Gesamtmortalität</td><td></td><td>HR</td><td>0,87</td><td>0,72 bis 1,05</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,87 [0,72; 1,05]; 0,157</td></tr>
+<tr><td>Gesamtmortalität<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,87</td><td>0,72 bis 1,05</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,87 [0,72; 1,05]; 0,157</td></tr>
+<tr><td>Gesamtmortalität</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,87</td><td>0,72 bis 1,05</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,87 [0,72; 1,05]; 0,157</td></tr>
+<tr><td>Gesundheitsbezogene Lebensqualität (MCS)<br><span class="stand">KDQOL-36</span></td><td>MCS</td><td>MD</td><td>−0,11</td><td>−0,59 bis 0,37</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,11 [−0,59; 0,37]</td></tr>
+<tr><td>Gesundheitsbezogene Lebensqualität (PCS)<br><span class="stand">KDQOL-36</span></td><td>PCS</td><td>MD</td><td>0,49</td><td>0,04 bis 0,93</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,49 [0,04; 0,93]</td></tr>
+<tr><td>Hyperkaliämie (PT, SUE) (ergänzend dargestellt)<br><span class="stand">Nebenwirkungen, dichotom</span></td><td></td><td>RR</td><td>3,32</td><td>1,75 bis 6,32</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 3,32 [1,75; 6,32]; &lt; 0,001</td></tr>
+<tr><td>Hyperkaliämie (PT, SUE) (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>RR</td><td>3,32</td><td>1,75 bis 6,32</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 3,32 [1,75; 6,32]; &lt; 0,001</td></tr>
+<tr><td>Krankheitslast der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>0,26</td><td>−0,96 bis 1,48</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,26 [−0,96; 1,48] 0,674</td></tr>
+<tr><td>Krankheitslast der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>0,26</td><td>-0,96 bis 1,48</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,26 [−0,96; 1,48] 0,674</td></tr>
+<tr><td>MCS<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>-0,11</td><td>-0,59 bis 0,37</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,11 [−0,59; 0,37] 0,650</td></tr>
+<tr><td>MCS (psychischer Summenscore)<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>−0,11</td><td>−0,59 bis 0,37</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,11 [−0,59; 0,37] 0,650</td></tr>
+<tr><td>Nierenversagen<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,89</td><td>0,74 bis 1,08</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,89 [0,74; 1,08]; 0,228</td></tr>
+<tr><td>Nierenversagen</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,89</td><td>0,74 bis 1,08</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,89 [0,74; 1,08]; 0,228</td></tr>
+<tr><td>PCS<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>0,49</td><td>0,04 bis 0,93</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,49 [0,04; 0,93] 0,032</td></tr>
+<tr><td>PCS (körperlicher Summenscore)<br><span class="stand">KDQOL-36</span></td><td></td><td>MD</td><td>0,49</td><td>0,04 bis 0,93</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,49 [0,04; 0,93] 0,032</td></tr>
+<tr><td>PCS (körperlicher Summenscore)<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>0,49</td><td>0,04 bis 0,93</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,49 [0,04; 0,93] 0,032</td></tr>
+<tr><td>Renale Morbidität mit eGFR Abnahme ≥ 40 % (kombinierter Endpunkt) (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,82</td><td>0,72 bis 0,92</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,82 [0,72; 0,92]; 0,001</td></tr>
+<tr><td>Renale Morbidität mit eGFR-Abnahme ≥ 57 % (kombinierter Endpunkt)</td><td></td><td>HR</td><td>0,78</td><td>0,66 bis 0,92</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,78 [0,66; 0,92]; 0,004</td></tr>
+<tr><td>SUEs (ergänzend dargestellt)<br><span class="stand">Nebenwirkungen, dichotom</span></td><td></td><td>RR</td><td>0,92</td><td>0,85 bis 1,00</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,92 [0,85; 1,00]; 0,041</td></tr>
+<tr><td>SUEs (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>RR</td><td>0,92</td><td>0,85 bis 1,00</td><td>nicht berichtet</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,92 [0,85; 1,00]; 0,041</td></tr>
+<tr><td>Symptome und Probleme der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>−0,23</td><td>−0,87 bis 0,41</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,23 [−0,87; 0,41] 0,485</td></tr>
+<tr><td>Symptome und Probleme der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>-0,23</td><td>-0,87 bis 0,41</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,23 [−0,87; 0,41] 0,485</td></tr>
+<tr><td>anhaltende Abnahme der eGFR auf &lt; 15 mL/min/1,73 m²<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,84</td><td>0,69 bis 1,04</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,84 [0,69; 1,04]; 0,108</td></tr>
+<tr><td>anhaltende Abnahme der eGFR auf &lt; 15 mL/min/1,73 m²</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,84</td><td>0,69 bis 1,04</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,84 [0,69; 1,04]; 0,108</td></tr>
+<tr><td>bestätigte Verschlechterung der CKD zu Stadium 4 oder 5 (ergänzend dargestellt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,86</td><td>0,75 bis 0,98</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,86 [0,75; 0,98]; 0,024</td></tr>
+<tr><td>bestätigte Verschlechterung der CKD zu Stadium 4 oder 5 (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,86</td><td>0,75 bis 0,98</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,86 [0,75; 0,98]; 0,024</td></tr>
+<tr><td>eGFR Abnahme ≥ 57 %<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,70</td><td>0,57 bis 0,85</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,70 [0,57; 0,85]; &lt; 0,001</td></tr>
+<tr><td>eGFR Abnahme ≥ 57 %</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,70</td><td>0,57 bis 0,85</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,70 [0,57; 0,85]; &lt; 0,001</td></tr>
+<tr><td>eGFR-Abnahme ≥ 57 %</td><td></td><td>HR</td><td>0,70</td><td>0,57 bis 0,85</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,70 [0,57; 0,85]</td></tr>
+<tr><td>eGFR-Abnahme ≥ 57 %</td><td></td><td>HR</td><td>0,70</td><td>0,57 bis 0,85</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,70 [0,57; 0,85]; &lt; 0,001</td></tr>
+<tr><td>kardiovaskuläre Morbidität (kombinierter Endpunkt) (ergänzend dargestellt)</td><td></td><td>HR</td><td>0,84</td><td>0,73 bis 0,97</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,84 [0,73; 0,97]; 0,020</td></tr>
+<tr><td>kardiovaskuläre Morbidität (kombinierter Endpunkt) (ergänzend dargestellt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,84</td><td>0,73 bis 0,97</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,84 [0,73; 0,97]; 0,020</td></tr>
+<tr><td>kardiovaskuläre Morbidität (kombinierter Endpunkt) (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,84</td><td>0,73 bis 0,97</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,84 [0,73; 0,97]; 0,020</td></tr>
+<tr><td>kardiovaskulärer Tod<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,83</td><td>0,65 bis 1,06</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,83 [0,65; 1,06]; 0,140</td></tr>
+<tr><td>kardiovaskulärer Tod</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,83</td><td>0,65 bis 1,06</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,83 [0,65; 1,06]; 0,140</td></tr>
+<tr><td>nicht tödlicher Myokardinfarkt<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,78</td><td>0,56 bis 1,09</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,78 [0,56; 1,09]; 0,146</td></tr>
+<tr><td>nicht tödlicher Myokardinfarkt</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,78</td><td>0,56 bis 1,09</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,78 [0,56; 1,09]; 0,146</td></tr>
+<tr><td>nicht tödlicher Schlaganfall<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>1,06</td><td>0,78 bis 1,45</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,06 [0,78; 1,45]; 0,700</td></tr>
+<tr><td>nicht tödlicher Schlaganfall</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>1,06</td><td>0,78 bis 1,45</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,06 [0,78; 1,45]; 0,700</td></tr>
+<tr><td>renal bedingter Tod<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>1,02</td><td>0,14 bis 7,24</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,02 [0,14; 7,24]; 0,985</td></tr>
+<tr><td>renal bedingter Tod</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>1,02</td><td>0,14 bis 7,24</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,02 [0,14; 7,24]; 0,985</td></tr>
+<tr><td>renale Morbidität (kombinierter Endpunkt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,78</td><td>0,66 bis 0,92</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,78 [0,66; 0,92]; 0,004</td></tr>
+<tr><td>renale Morbidität (kombinierter Endpunkt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,78</td><td>0,66 bis 0,92</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,78 [0,66; 0,92]; 0,004</td></tr>
+<tr><td>renale Morbidität mit eGFR Abnahme ≥ 40 % (kombinierter Endpunkt) (ergänzend dargestellt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,82</td><td>0,72 bis 0,92</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,82 [0,72; 0,92]; 0,001</td></tr>
+<tr><td>renale Morbidität mit eGFR-Abnahme ≥ 57 % (kombinierter Endpunkt)</td><td></td><td>HR</td><td>0,78</td><td>0,66 bis 0,92</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,78 [0,66; 0,92]; 0,004</td></tr>
+<tr><td>schwere Herzinsuffizienzereignisse (operationalisiert als Hospitalisierung aufgrund von Herzinsuffizienz)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,87</td><td>0,69 bis 1,10</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,87 [0,69; 1,10]; 0,242</td></tr>
+<tr><td>schwere Herzinsuffizienzereignisse (operationalisiert als Hospitalisierung aufgrund von Herzinsuffizienz)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,87</td><td>0,69 bis 1,10</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,87 [0,69; 1,10]; 0,242</td></tr>
+</table>
+<h3>FIGARO-DKD</h3>
+<table><tr><th>Endpunkt</th><th>Teilgruppe</th><th>Maß</th><th>Wert</th><th>95-Prozent-Konfidenzintervall</th><th>Signifikanz laut Quelle</th></tr>
+<tr><td>Abbruch wegen UEs (ergänzend dargestellt)<br><span class="stand">Nebenwirkungen, dichotom</span></td><td></td><td>RR</td><td>1,37</td><td>1,05 bis 1,78</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,37 [1,05; 1,78]; 0,019</td></tr>
+<tr><td>Abbruch wegen UEs (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>RR</td><td>1,37</td><td>1,05 bis 1,78</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,37 [1,05; 1,78]; 0,019</td></tr>
+<tr><td>Auswirkungen der Nierenerkrankung auf das tägliche Leben<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>−0,18</td><td>−1,07 bis 0,71</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,18 [−1,07; 0,71]; 0,694</td></tr>
+<tr><td>Auswirkungen der Nierenerkrankung auf das tägliche Leben<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>-0,18</td><td>-1,07 bis 0,71</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,18 [−1,07; 0,71]; 0,694</td></tr>
+<tr><td>Bestätigte Verschlechterung der CKD zu Stadium 4 oder 5 (ergänzend dargestellt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>1,30</td><td>0,97 bis 1,75</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,30 [0,97; 1,75];  0,074</td></tr>
+<tr><td>Bestätigte Verschlechterung der CKD zu Stadium 4 oder 5 (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>1,30</td><td>0,97 bis 1,75</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,30 [0,97; 1,75]; 0,074</td></tr>
+<tr><td>EQ-5D VAS Gesundheitszustand<br><span class="stand">EQ-5D VAS</span></td><td></td><td>LS MD</td><td>−0,16</td><td>−1,18 bis 0,86</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,16 [−1,18; 0,86]; 0,758</td></tr>
+<tr><td>ESRD<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,98</td><td>0,48 bis 2,01</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,98 [0,48; 2,01];  0,964</td></tr>
+<tr><td>ESRD</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,98</td><td>0,48 bis 2,01</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,98 [0,48; 2,01]; 0,964</td></tr>
+<tr><td>Gesamthospitalisierung (ergänzend dargestellt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,97</td><td>0,87 bis 1,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,97 [0,87; 1,07];  0,521</td></tr>
+<tr><td>Gesamthospitalisierung (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,97</td><td>0,87 bis 1,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,97 [0,87; 1,07]; 0,521</td></tr>
+<tr><td>Gesamtmortalität</td><td></td><td>HR</td><td>1,05</td><td>0,85 bis 1,31</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,05 [0,85; 1,31];</td></tr>
+<tr><td>Gesamtmortalität</td><td></td><td>HR</td><td>1,05</td><td>0,85 bis 1,31</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,05 [0,85; 1,31];  0,648</td></tr>
+<tr><td>Gesamtmortalität<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>1,05</td><td>0,85 bis 1,31</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,05 [0,85; 1,31];  0,648</td></tr>
+<tr><td>Gesamtmortalität</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>1,05</td><td>0,85 bis 1,31</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: Gesamtmortalität 1359 n. e. 167 (12,3) 1362 n. e. 159 (11,7) 1,05 [0,85; 1,31]; 0,648</td></tr>
+<tr><td>Gesundheitszustand (EQ-5D VAS)<br><span class="stand">EQ-5D VAS</span></td><td></td><td>MD</td><td>−0,16</td><td>−1,18 bis 0,86</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,16 [−1,18; 0,86]; 0,758</td></tr>
+<tr><td>Gesundheitszustand (EQ-5D VAS)<br><span class="stand">EQ-5D VAS</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>-0,16</td><td>-1,18 bis 0,86</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,16 [−1,18; 0,86]; 0,758</td></tr>
+<tr><td>Hyperkaliämie (PT, SUE) (ergänzend dargestellt)<br><span class="stand">Nebenwirkungen, dichotom</span></td><td></td><td>RR</td><td>7,00</td><td>1,59 bis 30,72</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 7,00 [1,59; 30,72]; 0,010</td></tr>
+<tr><td>Hyperkaliämie (PT, SUE) (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>RR</td><td>7,00</td><td>1,59 bis 30,72</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 7,00 [1,59; 30,72]; 0,010</td></tr>
+<tr><td>Krankheitslast der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>−0,37</td><td>−1,81 bis 1,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,37 [−1,81; 1,07]; 0,613</td></tr>
+<tr><td>Krankheitslast der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>-0,37</td><td>-1,81 bis 1,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,37 [−1,81; 1,07]; 0,613</td></tr>
+<tr><td>MCS<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>0,53</td><td>-0,10 bis 1,15</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,53 [−0,10; 1,15]; 0,100</td></tr>
+<tr><td>MCS (psychischer Summenscore)<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>0,53</td><td>−0,10 bis 1,15</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,53 [−0,10; 1,15]; 0,100</td></tr>
+<tr><td>Nierenversagen<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,96</td><td>0,54 bis 1,70</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,96 [0,54; 1,70];  0,887</td></tr>
+<tr><td>Nierenversagen</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,96</td><td>0,54 bis 1,70</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,96 [0,54; 1,70]; 0,887</td></tr>
+<tr><td>PCS<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>0,10</td><td>-0,49 bis 0,68</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,10 [−0,49; 0,68]; 0,748</td></tr>
+<tr><td>PCS (körperlicher Summenscore)<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>0,10</td><td>−0,49 bis 0,68</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,10 [−0,49; 0,68]; 0,748</td></tr>
+<tr><td>Renale Morbidität mit eGFR Abnahme ≥ 40 % (kombinierter Endpunkt) (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>1,18</td><td>0,92 bis 1,51</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,18 [0,92; 1,51]; 0,200</td></tr>
+<tr><td>Renale Morbidität mit eGFR-Abnahme ≥ 57 % (kombinierter Endpunkt)</td><td></td><td>HR</td><td>1,15</td><td>0,71 bis 1,87</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,15 [0,71; 1,87]; 0,569</td></tr>
+<tr><td>SUEs (ergänzend dargestellt)<br><span class="stand">Nebenwirkungen, dichotom</span></td><td></td><td>RR</td><td>0,97</td><td>0,88 bis 1,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,97 [0,88; 1,07]; 0,514</td></tr>
+<tr><td>SUEs (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>RR</td><td>0,97</td><td>0,88 bis 1,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,97 [0,88; 1,07]; 0,514</td></tr>
+<tr><td>Symptome und Probleme der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td></td><td>LS MD</td><td>0,14</td><td>−0,65 bis 0,93</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,14 [−0,65; 0,93]; 0,722</td></tr>
+<tr><td>Symptome und Probleme der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>LS MD</td><td>0,14</td><td>-0,65 bis 0,93</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,14 [−0,65; 0,93]; 0,722</td></tr>
+<tr><td>anhaltende Abnahme der eGFR auf &lt; 15 mL/min/1,73 m²<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,90</td><td>0,45 bis 1,81</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,90 [0,45; 1,81];  0,772</td></tr>
+<tr><td>anhaltende Abnahme der eGFR auf &lt; 15 mL/min/1,73 m²</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,90</td><td>0,45 bis 1,81</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,90 [0,45; 1,81]; 0,772</td></tr>
+<tr><td>eGFR Abnahme ≥ 57 %<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>1,11</td><td>0,59 bis 2,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,11 [0,59; 2,07]; 0,746</td></tr>
+<tr><td>eGFR Abnahme ≥ 57 %</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>1,11</td><td>0,59 bis 2,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,11 [0,59; 2,07]; 0,746</td></tr>
+<tr><td>kardiovaskuläre Morbidität (kombinierter Endpunkt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,84</td><td>0,69 bis 1,02</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,84 [0,69; 1,02];  0,072</td></tr>
+<tr><td>kardiovaskuläre Morbidität (kombinierter Endpunkt) (ergänzend dargestellt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,84</td><td>0,69 bis 1,02</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,84 [0,69; 1,02]; 0,072</td></tr>
+<tr><td>kardiovaskulärer Tod<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,99</td><td>0,74 bis 1,32</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,99 [0,74; 1,32]; 0,932</td></tr>
+<tr><td>kardiovaskulärer Tod</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,99</td><td>0,74 bis 1,32</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,99 [0,74; 1,32]; 0,932</td></tr>
+<tr><td>nicht tödlicher Myokardinfarkt<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,89</td><td>0,60 bis 1,31</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,89 [0,60; 1,31];  0,548</td></tr>
+<tr><td>nicht tödlicher Myokardinfarkt</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,89</td><td>0,60 bis 1,31</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,89 [0,60; 1,31]; 0,548</td></tr>
+<tr><td>nicht tödlicher Schlaganfall<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,70</td><td>0,44 bis 1,10</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,70 [0,44; 1,10];  0,116</td></tr>
+<tr><td>nicht tödlicher Schlaganfall</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,70</td><td>0,44 bis 1,10</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,70 [0,44; 1,10]; 0,116</td></tr>
+<tr><td>renal bedingter Tod<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td></td><td></td><td>nicht berichtet</td></tr>
+<tr><td colspan="6" class="stand">Beleg: n. b. 0,296</td></tr>
+<tr><td>renal bedingter Tod</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>n. b.</td><td></td><td>nicht berichtet</td></tr>
+<tr><td colspan="6" class="stand">Beleg: n. b. 0,296</td></tr>
+<tr><td>renale Morbidität mit eGFR Abnahme ≥ 40 % (kombinierter Endpunkt) (ergänzend dargestellt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>1,18</td><td>0,92 bis 1,51</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,18 [0,92; 1,51];  0,200</td></tr>
+<tr><td>renale Morbidität mit eGFR Abnahme ≥ 57 % (kombinierter Endpunkt)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>1,15</td><td>0,71 bis 1,87</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,15 [0,71; 1,87]; 0,569</td></tr>
+<tr><td>renale Morbidität mit eGFR Abnahme ≥ 57 % (kombinierter Endpunkt)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>1,15</td><td>0,71 bis 1,87</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,15 [0,71; 1,87]; 0,569</td></tr>
+<tr><td>renale Morbidität mit eGFR-Abnahme ≥ 57 % (kombinierter Endpunkt)</td><td></td><td>HR</td><td>1,15</td><td>0,71 bis 1,87</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,15 [0,71; 1,87]; 0,569</td></tr>
+<tr><td>schwere Herzinsuffizienzereignisse (operationalisiert als Hospitalisierung aufgrund von Herzinsuffizienz)<br><span class="stand">Zeit bis zum Ereignis</span></td><td></td><td>HR</td><td>0,79</td><td>0,56 bis 1,12</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,79 [0,56; 1,12];  0,187</td></tr>
+<tr><td>schwere Herzinsuffizienzereignisse (operationalisiert als Hospitalisierung aufgrund von Herzinsuffizienz)</td><td>Finerenon + optimierte Standardtherapie vs. Placebo + optimierte Standardtherapie</td><td>HR</td><td>0,79</td><td>0,56 bis 1,12</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,79 [0,56; 1,12]; 0,187</td></tr>
+</table>
+<h3>Gesamt</h3>
+<table><tr><th>Endpunkt</th><th>Teilgruppe</th><th>Maß</th><th>Wert</th><th>95-Prozent-Konfidenzintervall</th><th>Signifikanz laut Quelle</th></tr>
+<tr><td>Abbruch wegen UEs</td><td></td><td>RR</td><td>1,29</td><td>1,10 bis 1,52</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,29 [1,10; 1.52]; 0,002</td></tr>
+<tr><td>Abbruch wegen UEs (ergänzend dargestellt)</td><td></td><td>RR</td><td>1,29</td><td>1,10 bis 1,52</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 1,29 [1,10; 1.52]; 0,002</td></tr>
+<tr><td>Auswirkungen der Nierenerkrankung auf das tägliche Leben<br><span class="stand">KDQOL-36</span></td><td></td><td>MD</td><td>0,29</td><td>−0,29 bis 0,87</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,29 [−0,29; 0,87]; 0,331</td></tr>
+<tr><td>Gesamtmortalität</td><td></td><td>HR</td><td>0,94</td><td>0,82 bis 1,09</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,94 [0,82; 1,09]; 0,421</td></tr>
+<tr><td>Gesamtüberleben</td><td>Population mit Begleitbehandlung mit SGLT2-Inhibitoren zu Baseline</td><td>HR</td><td>0,53</td><td>0,21 bis 1,34</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,53 [0,21; 1,34]</td></tr>
+<tr><td>Gesundheitsbezogene Lebensqualität (Auswirkungen der Nierenerkrankung auf das tägliche Leben)<br><span class="stand">KDQOL-36</span></td><td>Auswirkungen der Nierenerkrankung auf das tägliche Leben</td><td>MD</td><td>0,29</td><td>−0,29 bis 0,87</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,29 [−0,29; 0,87]</td></tr>
+<tr><td>Gesundheitsbezogene Lebensqualität (PCS)<br><span class="stand">KDQOL-36</span></td><td>PCS</td><td>MD</td><td>0,38</td><td>0,04 bis 0,72</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,38 [0,04; 0,72]</td></tr>
+<tr><td>Gesundheitsbezogene Lebensqualität (Symptome und Probleme der Nierenerkrankung)<br><span class="stand">KDQOL-36</span></td><td>Symptome und Probleme der Nierenerkrankung</td><td>MD</td><td>−0,18</td><td>−0,67 bis 0,30</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,18 [−0,67; 0,30]</td></tr>
+<tr><td>Hyperkaliämie (PT, SUE)</td><td></td><td>RR</td><td>3,85</td><td>2,14 bis 6.91</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 3,85 [2,14; 6.91]; &lt; 0,001</td></tr>
+<tr><td>Hyperkaliämie (PT, SUE) (ergänzend dargestellt)</td><td></td><td>RR</td><td>3,85</td><td>2,14 bis 6,91</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 3,85 [2,14; 6.91]; &lt; 0,001</td></tr>
+<tr><td>Krankheitslast der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td></td><td>MD</td><td>0,08</td><td>−0,83 bis 0,99</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,08 [−0,83,0,99]; 0,863</td></tr>
+<tr><td>MCS (psychischer Summenscore)<br><span class="stand">KDQOL-36</span></td><td></td><td>MD</td><td>0,02</td><td>−0,34 bis 0,39</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,02 [−0,34; 0,39]; 0,894</td></tr>
+<tr><td>Nierenversagen</td><td></td><td>HR</td><td>0,90</td><td>0,75 bis 1,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,90 [0,75; 1,07]</td></tr>
+<tr><td>Nierenversagen</td><td></td><td>HR</td><td>0,90</td><td>0,75 bis 1,07</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,90 [0,75; 1,07];  0,233</td></tr>
+<tr><td>PCS (körperlicher Summenscore)<br><span class="stand">KDQOL-36</span></td><td></td><td>MD</td><td>0,38</td><td>0,04 bis 0,72</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,38 [0,04; 0,72]; 0,030</td></tr>
+<tr><td>Renale Morbidität mit eGFR-Abnahme ≥ 57 % (kombinierter Endpunkt)</td><td></td><td>HR</td><td>0,82</td><td>0,70 bis 0,96</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,82 [0,70; 0,96]; 0,014</td></tr>
+<tr><td>SUEs (ergänzend dargestellt)</td><td></td><td>RR</td><td>0,94</td><td>0,88 bis 1,00</td><td>nicht berichtet</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,94 [0,88; 1,00]; 0,044</td></tr>
+<tr><td>Schwere kardiovaskuläre Ereignisse (ergänzend dargestellt)</td><td></td><td>HR</td><td>0,90</td><td>0,81 bis 0,99</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,90 [0,81; 0,99]; 0,028</td></tr>
+<tr><td>Symptome und Probleme der Nierenerkrankung<br><span class="stand">KDQOL-36</span></td><td></td><td>MD</td><td>−0,18</td><td>−0,67 bis 0,30</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: −0,18 [−0,67; 0,30]; 0,454</td></tr>
+<tr><td>eGFR-Abnahme ≥ 57 %</td><td></td><td>HR</td><td>0,73</td><td>0,60 bis 0,89</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,73 [0,60; 0,89]</td></tr>
+<tr><td>eGFR-Abnahme ≥ 57 %</td><td></td><td>HR</td><td>0,73</td><td>0,60 bis 0,89</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,73 [0,60; 0,89]; 0,001</td></tr>
+<tr><td>kardiovaskuläre Morbidität (kombinierter Endpunkt)</td><td></td><td>HR</td><td>0,84</td><td>0,74 bis 0,94</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,84 [0,74; 0,94]; 0,003</td></tr>
+<tr><td>kardiovaskuläre Morbidität (kombinierter Endpunkt)</td><td>Population mit Begleitbehandlung mit SGLT2-Inhibitoren zu Baseline</td><td>HR</td><td>0,67</td><td>0,34 bis 1,33</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,67 [0,34; 1,33]</td></tr>
+<tr><td>kardiovaskuläre Morbidität (kombinierter Endpunkt) (ergänzend dargestellt)</td><td></td><td>HR</td><td>0,84</td><td>0,74 bis 0,94</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,84 [0,74; 0,94]; 0,003</td></tr>
+<tr><td>kardiovaskulärer Tod</td><td></td><td>HR</td><td>0,89</td><td>0,74 bis 1,08</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,89 [0,74; 1,08]; 0,234</td></tr>
+<tr><td>renal bedingter Tod</td><td></td><td>HR</td><td>0,69</td><td>0,12 bis 4,14</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,69 [0,12; 4,14]</td></tr>
+<tr><td>renale Morbidität mit eGFR-Abnahme ≥ 57 % (kombinierter Endpunkt)</td><td></td><td>HR</td><td>0,82</td><td>0,70 bis 0,96</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,82 [0,70; 0,96]; 0,014</td></tr>
+<tr><td>renale Morbidität mit eGFR-Abnahme ≥ 57 % (kombinierter Endpunkt)</td><td>Population mit Begleitbehandlung mit SGLT2-Inhibitoren zu Baseline</td><td>HR</td><td>0,60</td><td>0,13 bis 2,79</td><td>nein</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,60 [0,13; 2,79]</td></tr>
+</table>
+<h3>Gesamt (IPD-Metaanalyse)</h3>
+<table><tr><th>Endpunkt</th><th>Teilgruppe</th><th>Maß</th><th>Wert</th><th>95-Prozent-Konfidenzintervall</th><th>Signifikanz laut Quelle</th></tr>
+<tr><td>Gesamtmortalität</td><td>Region: Andere</td><td>HR</td><td>2,94</td><td>1,43 bis 6,07</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 2,94 [1,43; 6,07]</td></tr>
+<tr><td>Gesamtmortalität</td><td>Region: Asien</td><td>HR</td><td>0,61</td><td>0,42 bis 0,88</td><td>ja</td></tr>
+<tr><td colspan="6" class="stand">Beleg: 0,61 [0,42; 0,88]</td></tr>
+</table>
+<h2>Dossier des pharmazeutischen Unternehmers (5 Dateien)</h2>
+<p>Ein Dossier besteht aus vier Modulen. Modul 3 und 4 liegen je Anwendungsgebiet gesondert vor, darum die Buchstaben.</p>
+<table><tr><th>Modul</th><th>Inhalt laut Inhaltsverzeichnis</th><th>Größe</th></tr>
+<tr><td><a href="https://www.g-ba.de/downloads/92-975-6434/2023_02_22_Modul1_Finerenon.pdf" target="_blank" rel="noopener">Modul 1</a></td><td>Zusammenfassung aller Aussagen des Dossiers</td><td>PDF 491,71 kB</td></tr>
+<tr><td><a href="https://www.g-ba.de/downloads/92-975-6435/2023_02_22_Modul2_Finerenon.pdf" target="_blank" rel="noopener">Modul 2</a></td><td>Allgemeine Angaben zum Arzneimittel, zugelassene Anwendungsgebiete</td><td>PDF 1,08 MB</td></tr>
+<tr><td><a href="https://www.g-ba.de/downloads/92-975-6436/2023_02_22_Modul3A_Finerenon.pdf" target="_blank" rel="noopener">Modul 3</a></td><td>Zweckmäßige Vergleichstherapie, Anzahl der Patientinnen und Patienten, Kosten für die GKV</td><td>PDF 1,14 MB</td></tr>
+<tr><td><a href="https://www.g-ba.de/downloads/92-975-6438/2023_02_22_Modul4A_Finerenon.pdf" target="_blank" rel="noopener">Modul 4</a></td><td>Medizinischer Nutzen und Zusatznutzen, Methodik, Ergebnisse, abschließende Bewertung der Unterlagen</td><td>PDF 8,85 MB</td></tr>
+<tr><td><a href="https://www.g-ba.de/downloads/92-975-6439/2023_02_22_Modul4A_Anhang_4_H_Finerenon.pdf" target="_blank" rel="noopener">Anhang zu Modul 4</a></td><td>Rohauswertungen einzelner Studien, ohne Dossierstruktur</td><td>PDF 19,73 MB</td></tr>
+</table>
+<h2>Weitere Dokumente beim G-BA (14)</h2><p>Alle Dokumente bleiben beim G-BA. Das Radar spiegelt sie nicht.</p><table><tr><th>Art</th><th>Dokument</th><th>Größe</th></tr>
+<tr><td>zVT</td><td><a href="https://www.g-ba.de/downloads/92-975-6442/2023-03-01_Informationen-zVT_Finerenon_D-908.pdf" target="_blank" rel="noopener">Informationen zur zweckmäßigen Vergleichstherapie</a></td><td>PDF 1,70 MB</td></tr>
+<tr><td>Nutzenbewertung</td><td><a href="https://www.g-ba.de/downloads/92-975-6440/2023-03-01_Nutzenbewertung-IQWIG_Finerenon_D-908.pdf" target="_blank" rel="noopener">Nutzenbewertung IQWiG</a></td><td>PDF 1,40 MB</td></tr>
+<tr><td>Nutzenbewertung</td><td><a href="https://www.g-ba.de/downloads/92-975-6441/2023-03-01_Benennung-Kombinationen-Entwurf-SNV_Finerenon_D-908.pdf" target="_blank" rel="noopener">Benennung Kombinationen - Entwurf für Stellungnahmeverfahren</a></td><td>PDF 210,43 kB</td></tr>
+<tr><td>Nutzenbewertung</td><td><a href="https://www.g-ba.de/downloads/92-975-6678/2023-08-17_Addendum-IQWiG_Finerenon_D-908.pdf" target="_blank" rel="noopener">Addendum zur Nutzenbewertung des IQWiG</a></td><td>PDF 547,44 kB</td></tr>
+<tr><td>Wortprotokoll</td><td><a href="https://www.g-ba.de/downloads/91-1031-928/2023-07-10_Wortprotokoll_Finerenon_D-908.pdf" target="_blank" rel="noopener">Wortprotokoll zur mündlichen Anhörung</a></td><td>PDF 217,70 kB</td></tr>
+<tr><td>Geltende Fassung</td><td><a href="https://www.g-ba.de/downloads/91-1385-928/2023-11-16_Geltende-Fassung_Finerenon_D-908.pdf" target="_blank" rel="noopener">Finerenon</a></td><td>PDF 254,31 kB</td></tr>
+<tr><td>Beschlusstext</td><td><a href="https://www.g-ba.de/downloads/39-261-6284/2023-11-16_AM-RL-XII-XIIa_Finerenon_D-908_BAnz.pdf" target="_blank" rel="noopener">Beschlusstext</a></td><td>PDF 818,09 kB</td></tr>
+<tr><td>Beschlussergaenzung</td><td><a href="https://www.g-ba.de/downloads/40-268-9963/2023-11-16_AM-RL-XII-XIIa_Finerenon_D-908_TrG.pdf" target="_blank" rel="noopener">Tragende Gründe zum Beschluss</a></td><td>PDF 107,78 kB</td></tr>
+<tr><td>Beschlusstext</td><td><a href="https://www.g-ba.de/downloads/39-261-6129/2023-08-17_AM-RL-XII_Finerenon_D-908_BAnz.pdf" target="_blank" rel="noopener">Beschlusstext</a></td><td>PDF 1,12 MB</td></tr>
+<tr><td>Beschlussergaenzung</td><td><a href="https://www.g-ba.de/downloads/40-268-9750/2023-08-17_AM-RL-XII_Finerenon_D-908_TrG.pdf" target="_blank" rel="noopener">Tragende Gründe zum Beschluss</a></td><td>PDF 334,12 kB</td></tr>
+<tr><td>Beschlussergaenzung</td><td><a href="https://www.g-ba.de/downloads/40-268-10119/2023-08-17_AM-RL-XII_Finerenon_D-908_ZD.pdf" target="_blank" rel="noopener">Zusammenfassende Dokumentation</a></td><td>PDF 5,01 MB</td></tr>
+<tr><td>Sonstiges (englisch)</td><td><a href="https://www.g-ba.de/downloads/91-1455-928/2023-11-16_Current-Version_Finerenone_D-908_EN.pdf" target="_blank" rel="noopener">Finerenone</a></td><td>PDF 911,59 kB</td></tr>
+<tr><td>Sonstiges (englisch)</td><td><a href="https://www.g-ba.de/downloads/39-1464-6129/2023-08-17_AM-RL-XII_Finerenon_D-908_EN.pdf" target="_blank" rel="noopener">Resolution</a></td><td>PDF 1,05 MB</td></tr>
+<tr><td>Sonstiges (englisch)</td><td><a href="https://www.g-ba.de/downloads/40-1465-9750/2023-08-17_AM-RL-XII_Finerenon_D-908_TrG_EN.pdf" target="_blank" rel="noopener">Justification</a></td><td>PDF 902,53 kB</td></tr>
+</table>
+<p><a href="../wirkstoff/finerenon.html">Alle Verfahren zu Finerenon</a></p>
+<p class="quelle">Quelle der Verfahrensdaten: Gemeinsamer Bundesausschuss,
+<a href="https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/" target="_blank" rel="noopener">Nutzenbewertung nach Paragraf 35a SGB V</a>.
+Quelle der Erstattungsbeträge: GKV-Spitzenverband,
+<a href="https://www.gkv-spitzenverband.de/krankenversicherung/ebv-nach-130b-36898.html" target="_blank" rel="noopener">Erstattungsbeträge nach Paragraf 130b SGB V</a>.
+Alle Angaben im Wortlaut der Quelle, Stand 18.12.2026. Monitor Versorgungsforschung,
+eRelation AG, Bonn.</p>
+</main></body></html>
