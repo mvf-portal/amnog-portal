@@ -286,7 +286,10 @@ C.addEventListener('click',function(e){
 // loescht die Auspraegung in `eng` und zieht das Kaestchen oben nach.
 // Ein zweiter Klick auf dieselbe Kugel nimmt sie wieder heraus.
 function kugelGesetzt(m,w){
-  var a=perKugel[m]; return !!(a && a.indexOf(w)>=0);
+  // Der Ring sagt "diese Auspraegung schraenkt gerade ein", darum `eng`
+  // und nicht `perKugel`. Ein von Hand gesetztes Kaestchen traegt den
+  // Ring also mit.
+  var a=eng[m]; return !!(a && a.indexOf(w)>=0);
 }
 function kaestchen(m,w,an){
   var S=document.getElementById('eng');
@@ -302,13 +305,13 @@ function kugelKlick(m,w){
   if(!eng[m]) eng[m]=[];
   if(!perKugel[m]) perKugel[m]=[];
   var a=eng[m],g=perKugel[m],i=a.indexOf(w),j=g.indexOf(w);
-  if(j>=0){                       // war per Kugel gesetzt, also herausnehmen
-    g.splice(j,1);
-    if(i>=0) a.splice(i,1);
+  if(i>=0){                       // schraenkt schon ein, also herausnehmen
+    a.splice(i,1);
+    if(j>=0) g.splice(j,1);
     kaestchen(m,w,false);
   }else{
-    g.push(w);
-    if(i<0) a.push(w);
+    a.push(w);
+    if(j<0) g.push(w);
     kaestchen(m,w,true);
   }
   legendeBauen();malen();
