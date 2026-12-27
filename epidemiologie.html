@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Epidemiologie | AMNOG-Radar</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Lato,'Segoe UI',Arial,sans-serif;color:#1b1b1b;
+     background:#fff;line-height:1.55;font-size:16px}
+a{color:#0051A1}
+header.kopf{background:#0051A1;color:#fff;padding:1.1rem 1.4rem}
+header.kopf a{color:#fff;text-decoration:none}
+header.kopf .titel{font-size:1.25rem;font-weight:700}
+header.kopf nav{margin-top:.5rem;font-size:.92rem}
+header.kopf nav a{margin-right:1.2rem;opacity:.92}
+main{max-width:1120px;margin:0 auto;padding:1.6rem 1.4rem 4rem}
+h1{font-size:1.65rem;line-height:1.25;margin:.2rem 0 .4rem;color:#0051A1}
+h2{font-size:1.2rem;margin:2rem 0 .6rem;color:#0051A1;
+   border-bottom:2px solid #e6ecf4;padding-bottom:.3rem}
+h3{font-size:1.02rem;margin:1.3rem 0 .4rem}
+.stand{color:#5d6b7a;font-size:.86rem}
+.kacheln{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.2rem 0}
+.kachel{flex:1 1 150px;background:#f4f7fb;border-left:4px solid #0051A1;
+        padding:.7rem .9rem}
+.kachel .zahl{font-size:1.6rem;font-weight:700;color:#0051A1;display:block}
+.kachel .was{font-size:.82rem;color:#4a5765}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6rem 0}
+th,td{text-align:left;padding:.42rem .55rem;border-bottom:1px solid #e3e8ee;
+      vertical-align:top}
+th{background:#f4f7fb;color:#28384a;font-weight:700}
+.knopf{display:inline-block;background:#BE9E53;color:#fff;text-decoration:none;
+       padding:.42rem .9rem;border-radius:3px;font-size:.9rem;font-weight:700}
+.steckbrief dt{font-weight:700;color:#4a5765;font-size:.82rem;
+               margin-top:.6rem}
+.steckbrief dd{margin:0}
+.zeitleiste{list-style:none;padding:0;margin:.6rem 0;border-left:3px solid
+            #e6ecf4}
+.zeitleiste li{padding:.25rem 0 .25rem 1rem;position:relative;font-size:.93rem}
+.zeitleiste li::before{content:'';position:absolute;left:-7px;top:.75rem;
+   width:11px;height:11px;border-radius:50%;background:#c9d6e5}
+.zeitleiste li.da::before{background:#0051A1}
+.marke{display:inline-block;font-size:.78rem;padding:.12rem .5rem;
+       border-radius:2px;background:#eef2f7;color:#33475e;white-space:nowrap}
+.satz{background:#f4f7fb;border-left:4px solid #0051A1;padding:.55rem .8rem;
+      margin:.4rem 0;font-size:.95rem}
+.quelle{font-size:.82rem;color:#5d6b7a;margin-top:2.5rem;border-top:1px solid
+        #e3e8ee;padding-top:.8rem}
+.filter{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.filter select,.filter input{font:inherit;font-size:.9rem;padding:.35rem .5rem;
+   border:1px solid #c9d6e5;border-radius:3px}
+.filter input[type=search]{min-width:260px}
+.leer{color:#6b7886;font-style:italic}
+</style></head><body>
+<header class="kopf"><div class="titel"><a href="index.html">AMNOG-Radar</a></div>
+<nav><a href="index.html">Übersicht</a><a href="liste.html">Alle Verfahren</a>
+<a href="wirkstoffe.html">Wirkstoffe</a><a href="suche.html">Endpunkte</a><a href="vergleich.html">Vergleichen</a><a href="zielgruppen.html">Zielgruppen</a><a href="epidemiologie.html">Epidemiologie</a><a href="gibt-es-das.html">Ähnliche finden</a><a href="unternehmen.html">Unternehmen</a><a href="anhoerungen.html">Anhörungen</a><a href="vorschau.html">Vorschau</a><a href="wolke.html">Wolke</a><a href="luecken.html">Lücken</a><a href="quelle.html">Quellen</a></nav></header><img src="https://knowledge-hubs.m-vf.de/band/band-amnog.svg" alt="AMNOG-Radar in Zahlen" style="display:block;width:100%;height:auto">
+<main>
+<style>
+td.z,th.z{text-align:right;white-space:nowrap}
+table.matrix td.z{font-variant-numeric:tabular-nums;padding:0}
+table.matrix td.z span{display:block;padding:.42rem .55rem;text-align:right}
+table.matrix tr:last-child td{border-top:2px solid #c9d6e5;font-weight:700}
+table.matrix td.null{color:#b4bfcb}
+.scroll{overflow-x:auto}
+</style>
+
+<h1>Wie viele Patientinnen und Patienten eine Nutzenbewertung betrifft</h1>
+<p class="stand">Alle Zahlen gerechnet am 27.12.2026 aus 2.162 Angaben zur Zielpopulation, die in den Beschlüssen des Gemeinsamen Bundesausschusses und in den Nutzenbewertungen des IQWiG im Wortlaut stehen.</p>
+<div class="kacheln"><div class="kachel"><span class="zahl">2.162</span><span class="was">Angaben zur Zielpopulation</span></div><div class="kachel"><span class="zahl">1.226</span><span class="was">Verfahren mit Angabe, von 1.413</span></div><div class="kachel"><span class="zahl">410</span><span class="was">Median der Zielpopulation 2026</span></div><div class="kachel"><span class="zahl">63 %</span><span class="was">davon unter 1.000 Betroffene, 2026</span></div></div>
+<p>Der G-BA beziffert in jedem Beschluss, wie viele Menschen in Deutschland zu der bewerteten Patientengruppe gehören, meist als Spanne. Ein Beschluss kann mehrere Gruppen getrennt bewerten und dann auch mehrere Zahlen führen. Gezählt wird hier je Angabe, nicht je Beschluss.</p>
+<h2>Die Zielpopulationen je Beschlussjahr</h2>
+<p class="stand">Nur die Angaben des G-BA, weil allein sie an einem Beschluss mit Datum hängen. Das sind 1.620 der 2.162 Angaben.</p>
+<table id="zeitreihe"><tr>
+<th>Beschlussjahr</th>
+<th class=z>Angaben</th>
+<th class=z>Median der Untergrenze</th>
+<th class=z>Median der Spannenmitte</th>
+<th class=z>unter 1.000</th>
+<th class=z>ab 50.000</th>
+</tr>
+<tr>
+<td>2011</td>
+<td class=z>4</td>
+<td class=z>31.000</td>
+<td class=z>34.500</td>
+<td class=z>0 %</td>
+<td class=z>25 %</td>
+</tr>
+<tr>
+<td>2012</td>
+<td class=z>26</td>
+<td class=z>8.250</td>
+<td class=z>8.625</td>
+<td class=z>15 %</td>
+<td class=z>23 %</td>
+</tr>
+<tr>
+<td>2013</td>
+<td class=z>62</td>
+<td class=z>62.400</td>
+<td class=z>62.400</td>
+<td class=z>19 %</td>
+<td class=z>56 %</td>
+</tr>
+<tr>
+<td>2014</td>
+<td class=z>65</td>
+<td class=z>12.600</td>
+<td class=z>12.600</td>
+<td class=z>25 %</td>
+<td class=z>29 %</td>
+</tr>
+<tr>
+<td>2015</td>
+<td class=z>83</td>
+<td class=z>14.700</td>
+<td class=z>14.700</td>
+<td class=z>23 %</td>
+<td class=z>31 %</td>
+</tr>
+<tr>
+<td>2016</td>
+<td class=z>91</td>
+<td class=z>2.900</td>
+<td class=z>3.810</td>
+<td class=z>27 %</td>
+<td class=z>33 %</td>
+</tr>
+<tr>
+<td>2017</td>
+<td class=z>64</td>
+<td class=z>1.200</td>
+<td class=z>1.900</td>
+<td class=z>47 %</td>
+<td class=z>6 %</td>
+</tr>
+<tr>
+<td>2018</td>
+<td class=z>86</td>
+<td class=z>1.900</td>
+<td class=z>2.275</td>
+<td class=z>40 %</td>
+<td class=z>12 %</td>
+</tr>
+<tr>
+<td>2019</td>
+<td class=z>129</td>
+<td class=z>1.280</td>
+<td class=z>1.775</td>
+<td class=z>47 %</td>
+<td class=z>16 %</td>
+</tr>
+<tr>
+<td>2020</td>
+<td class=z>115</td>
+<td class=z>810</td>
+<td class=z>1.350</td>
+<td class=z>52 %</td>
+<td class=z>9 %</td>
+</tr>
+<tr>
+<td>2021</td>
+<td class=z>167</td>
+<td class=z>810</td>
+<td class=z>1.340</td>
+<td class=z>53 %</td>
+<td class=z>14 %</td>
+</tr>
+<tr>
+<td>2022</td>
+<td class=z>148</td>
+<td class=z>485</td>
+<td class=z>742</td>
+<td class=z>60 %</td>
+<td class=z>12 %</td>
+</tr>
+<tr>
+<td>2023</td>
+<td class=z>151</td>
+<td class=z>1.060</td>
+<td class=z>1.260</td>
+<td class=z>49 %</td>
+<td class=z>7 %</td>
+</tr>
+<tr>
+<td>2024</td>
+<td class=z>133</td>
+<td class=z>590</td>
+<td class=z>1.005</td>
+<td class=z>56 %</td>
+<td class=z>8 %</td>
+</tr>
+<tr>
+<td>2025</td>
+<td class=z>160</td>
+<td class=z>580</td>
+<td class=z>958</td>
+<td class=z>61 %</td>
+<td class=z>7 %</td>
+</tr>
+<tr>
+<td>2026</td>
+<td class=z>136</td>
+<td class=z>410</td>
+<td class=z>706</td>
+<td class=z>63 %</td>
+<td class=z>7 %</td>
+</tr>
+</table>
+<p><button class="knopf" data-tab="zeitreihe">Diese Tabelle als CSV</button></p>
+<h2>Matrix: Patientengruppen nach Größenklasse und Beschlussjahr</h2>
+<p class="stand">Jede Zelle zählt die Patientengruppen, deren Untergrenze in diese Klasse fällt. Die Grenzen sind Zehnerpotenzen, damit keine Einteilung nach Augenmaß entsteht. Der Farbton einer Zelle ist ihr Anteil an allen Angaben desselben Jahres, je Spalte gerechnet, weil die Jahre sehr verschieden viele Angaben tragen.</p>
+<div class="scroll">
+<table class="matrix" id="matrix-groesse"><tr>
+<th>Größe der Patientengruppe</th>
+<th class=z>2011</th>
+<th class=z>2012</th>
+<th class=z>2013</th>
+<th class=z>2014</th>
+<th class=z>2015</th>
+<th class=z>2016</th>
+<th class=z>2017</th>
+<th class=z>2018</th>
+<th class=z>2019</th>
+<th class=z>2020</th>
+<th class=z>2021</th>
+<th class=z>2022</th>
+<th class=z>2023</th>
+<th class=z>2024</th>
+<th class=z>2025</th>
+<th class=z>2026</th>
+<th class=z>zusammen</th>
+</tr>
+<tr>
+<td>unter 100</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.15);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">5</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.21);display:block;padding:.1rem .3rem;color:inherit">12</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.35);display:block;padding:.1rem .3rem;color:inherit">14</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.20);display:block;padding:.1rem .3rem;color:inherit">11</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.22);display:block;padding:.1rem .3rem;color:inherit">18</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.29);display:block;padding:.1rem .3rem;color:inherit">21</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.28);display:block;padding:.1rem .3rem;color:inherit">29</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.40);display:block;padding:.1rem .3rem;color:inherit">37</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.30);display:block;padding:.1rem .3rem;color:inherit">28</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.37);display:block;padding:.1rem .3rem;color:inherit">31</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.41);display:block;padding:.1rem .3rem;color:inherit">41</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.36);display:block;padding:.1rem .3rem;color:inherit">31</span></td>
+<td class=z><b>288</b></td>
+</tr>
+<tr>
+<td>100 bis 999</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.25);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.21);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.25);display:block;padding:.1rem .3rem;color:inherit">10</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.27);display:block;padding:.1rem .3rem;color:inherit">14</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.23);display:block;padding:.1rem .3rem;color:inherit">13</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.40);display:block;padding:.1rem .3rem;color:inherit">16</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.43);display:block;padding:.1rem .3rem;color:inherit">23</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.52);display:block;padding:.1rem .3rem;color:inherit">42</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.54);display:block;padding:.1rem .3rem;color:inherit">39</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.57);display:block;padding:.1rem .3rem;color:inherit">60</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.56);display:block;padding:.1rem .3rem;color:inherit">52</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.49);display:block;padding:.1rem .3rem;color:inherit">46</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.53);display:block;padding:.1rem .3rem;color:inherit">44</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.57);display:block;padding:.1rem .3rem;color:inherit">57</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.65);display:block;padding:.1rem .3rem;color:inherit">55</span></td>
+<td class=z><b>483</b></td>
+</tr>
+<tr>
+<td>1.000 bis 9.999</td>
+<td class=z><span style="background:rgba(0,81,161,0.40);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.55);display:block;padding:.1rem .3rem;color:inherit">9</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.39);display:block;padding:.1rem .3rem;color:inherit">16</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.37);display:block;padding:.1rem .3rem;color:inherit">19</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.49);display:block;padding:.1rem .3rem;color:inherit">28</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.55);display:block;padding:.1rem .3rem;color:inherit">22</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.52);display:block;padding:.1rem .3rem;color:inherit">28</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.45);display:block;padding:.1rem .3rem;color:inherit">36</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.57);display:block;padding:.1rem .3rem;color:inherit">41</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.37);display:block;padding:.1rem .3rem;color:inherit">39</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.37);display:block;padding:.1rem .3rem;color:inherit">34</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.56);display:block;padding:.1rem .3rem;color:inherit">53</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.51);display:block;padding:.1rem .3rem;color:inherit">42</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.44);display:block;padding:.1rem .3rem;color:inherit">44</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.35);display:block;padding:.1rem .3rem;color:inherit">30</span></td>
+<td class=z><b>446</b></td>
+</tr>
+<tr>
+<td>10.000 bis 99.999</td>
+<td class=z><span style="background:rgba(0,81,161,0.80);display:block;padding:.1rem .3rem;color:#fff">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.55);display:block;padding:.1rem .3rem;color:inherit">9</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.52);display:block;padding:.1rem .3rem;color:inherit">20</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.49);display:block;padding:.1rem .3rem;color:inherit">20</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.48);display:block;padding:.1rem .3rem;color:inherit">25</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.33);display:block;padding:.1rem .3rem;color:inherit">19</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.30);display:block;padding:.1rem .3rem;color:inherit">12</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.35);display:block;padding:.1rem .3rem;color:inherit">19</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.16);display:block;padding:.1rem .3rem;color:inherit">13</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.21);display:block;padding:.1rem .3rem;color:inherit">22</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.12);display:block;padding:.1rem .3rem;color:inherit">11</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.17);display:block;padding:.1rem .3rem;color:inherit">16</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.12);display:block;padding:.1rem .3rem;color:inherit">10</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">10</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.14);display:block;padding:.1rem .3rem;color:inherit">12</span></td>
+<td class=z><b>227</b></td>
+</tr>
+<tr>
+<td>100.000 und mehr</td>
+<td class=z><span style="background:rgba(0,81,161,0.40);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.25);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.67);display:block;padding:.1rem .3rem;color:inherit">26</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.32);display:block;padding:.1rem .3rem;color:inherit">13</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.39);display:block;padding:.1rem .3rem;color:inherit">20</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.33);display:block;padding:.1rem .3rem;color:inherit">19</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.09);display:block;padding:.1rem .3rem;color:inherit">5</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.25);display:block;padding:.1rem .3rem;color:inherit">20</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.16);display:block;padding:.1rem .3rem;color:inherit">17</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.15);display:block;padding:.1rem .3rem;color:inherit">14</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.07);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.09);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><b>176</b></td>
+</tr>
+<tr>
+<td><b>zusammen</b></td>
+<td class=z><b>4</b></td>
+<td class=z><b>26</b></td>
+<td class=z><b>62</b></td>
+<td class=z><b>65</b></td>
+<td class=z><b>83</b></td>
+<td class=z><b>91</b></td>
+<td class=z><b>64</b></td>
+<td class=z><b>86</b></td>
+<td class=z><b>129</b></td>
+<td class=z><b>115</b></td>
+<td class=z><b>167</b></td>
+<td class=z><b>148</b></td>
+<td class=z><b>151</b></td>
+<td class=z><b>133</b></td>
+<td class=z><b>160</b></td>
+<td class=z><b>136</b></td>
+<td class=z><b>1.620</b></td>
+</tr>
+</table>
+<p><button class="knopf" data-tab="matrix-groesse">Diese Tabelle als CSV</button></p>
+</div>
+<h2>Matrix: Patientengruppen nach therapeutischem Gebiet und Beschlussjahr</h2>
+<p class="stand">Die Gebietsgruppe stammt aus der Verfahrensübersicht des G-BA und ist bei jedem Verfahren belegt, anders als der ICD-Code, der nur bei 20 der 2.162 Angaben dabeisteht.</p>
+<div class="scroll">
+<table class="matrix" id="matrix-gebiet"><tr>
+<th>Therapeutisches Gebiet</th>
+<th class=z>2011</th>
+<th class=z>2012</th>
+<th class=z>2013</th>
+<th class=z>2014</th>
+<th class=z>2015</th>
+<th class=z>2016</th>
+<th class=z>2017</th>
+<th class=z>2018</th>
+<th class=z>2019</th>
+<th class=z>2020</th>
+<th class=z>2021</th>
+<th class=z>2022</th>
+<th class=z>2023</th>
+<th class=z>2024</th>
+<th class=z>2025</th>
+<th class=z>2026</th>
+<th class=z>zusammen</th>
+</tr>
+<tr>
+<td>onkologische Erkrankungen</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.49);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.36);display:block;padding:.1rem .3rem;color:inherit">14</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.39);display:block;padding:.1rem .3rem;color:inherit">16</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.25);display:block;padding:.1rem .3rem;color:inherit">13</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.55);display:block;padding:.1rem .3rem;color:inherit">31</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.80);display:block;padding:.1rem .3rem;color:#fff">32</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.56);display:block;padding:.1rem .3rem;color:inherit">30</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.71);display:block;padding:.1rem .3rem;color:#fff">57</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.79);display:block;padding:.1rem .3rem;color:#fff">57</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.68);display:block;padding:.1rem .3rem;color:#fff">71</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.68);display:block;padding:.1rem .3rem;color:#fff">63</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.78);display:block;padding:.1rem .3rem;color:#fff">74</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.63);display:block;padding:.1rem .3rem;color:inherit">52</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.83);display:block;padding:.1rem .3rem;color:#fff">83</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.82);display:block;padding:.1rem .3rem;color:#fff">70</span></td>
+<td class=z><b>671</b></td>
+</tr>
+<tr>
+<td>Stoffwechselkrankheiten</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.25);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.93);display:block;padding:.1rem .3rem;color:#fff">36</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.39);display:block;padding:.1rem .3rem;color:inherit">16</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.50);display:block;padding:.1rem .3rem;color:inherit">26</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.65);display:block;padding:.1rem .3rem;color:inherit">37</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.05);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.20);display:block;padding:.1rem .3rem;color:inherit">11</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.29);display:block;padding:.1rem .3rem;color:inherit">23</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.35);display:block;padding:.1rem .3rem;color:inherit">25</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.33);display:block;padding:.1rem .3rem;color:inherit">34</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.23);display:block;padding:.1rem .3rem;color:inherit">21</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.26);display:block;padding:.1rem .3rem;color:inherit">22</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.11);display:block;padding:.1rem .3rem;color:inherit">11</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><b>281</b></td>
+</tr>
+<tr>
+<td>Infektionskrankheiten</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.37);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.34);display:block;padding:.1rem .3rem;color:inherit">14</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.42);display:block;padding:.1rem .3rem;color:inherit">22</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.09);display:block;padding:.1rem .3rem;color:inherit">5</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.38);display:block;padding:.1rem .3rem;color:inherit">15</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.43);display:block;padding:.1rem .3rem;color:inherit">23</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.14);display:block;padding:.1rem .3rem;color:inherit">11</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.11);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.16);display:block;padding:.1rem .3rem;color:inherit">17</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.15);display:block;padding:.1rem .3rem;color:inherit">14</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.15);display:block;padding:.1rem .3rem;color:inherit">14</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.14);display:block;padding:.1rem .3rem;color:inherit">14</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><b>182</b></td>
+</tr>
+<tr>
+<td>Krankheiten des Nervensystems</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.12);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.15);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.15);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.15);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.20);display:block;padding:.1rem .3rem;color:inherit">16</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.14);display:block;padding:.1rem .3rem;color:inherit">15</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.05);display:block;padding:.1rem .3rem;color:inherit">5</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.11);display:block;padding:.1rem .3rem;color:inherit">10</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.16);display:block;padding:.1rem .3rem;color:inherit">13</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.07);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.12);display:block;padding:.1rem .3rem;color:inherit">10</span></td>
+<td class=z><b>110</b></td>
+</tr>
+<tr>
+<td>Hauterkrankungen</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.09);display:block;padding:.1rem .3rem;color:inherit">5</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.09);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.09);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.12);display:block;padding:.1rem .3rem;color:inherit">11</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.11);display:block;padding:.1rem .3rem;color:inherit">9</span></td>
+<td class=z><b>66</b></td>
+</tr>
+<tr>
+<td>Krankheiten des Blutes und der blutbildenden Organe</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.07);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.07);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.07);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><b>63</b></td>
+</tr>
+<tr>
+<td>Krankheiten des Muskel-Skelett-Systems</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.05);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.05);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.07);display:block;padding:.1rem .3rem;color:inherit">5</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.05);display:block;padding:.1rem .3rem;color:inherit">5</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.11);display:block;padding:.1rem .3rem;color:inherit">10</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.07);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">5</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><b>49</b></td>
+</tr>
+<tr>
+<td>Sonstiges</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.07);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.05);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">7</span></td>
+<td class=z><b>44</b></td>
+</tr>
+<tr>
+<td>Krankheiten des Verdauungssystems</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">6</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">8</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.05);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.12);display:block;padding:.1rem .3rem;color:inherit">12</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><b>40</b></td>
+</tr>
+<tr>
+<td>Krankheiten des Atmungssystems</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.10);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.05);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">5</span></td>
+<td class=z><b>31</b></td>
+</tr>
+<tr>
+<td>Herz-Kreislauf-Erkrankungen</td>
+<td class=z><span style="background:rgba(0,81,161,1.60);display:block;padding:.1rem .3rem;color:#fff">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.07);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.05);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><b>29</b></td>
+</tr>
+<tr>
+<td>Augenerkrankungen</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.08);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.03);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><b>28</b></td>
+</tr>
+<tr>
+<td>Krankheiten des Urogenitalsystems</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.12);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">4</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.04);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><b>19</b></td>
+</tr>
+<tr>
+<td>Psychische Erkrankungen</td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.06);display:block;padding:.1rem .3rem;color:inherit">3</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.02);display:block;padding:.1rem .3rem;color:inherit">2</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span style="background:rgba(0,81,161,0.01);display:block;padding:.1rem .3rem;color:inherit">1</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><span class="null">0</span></td>
+<td class=z><b>7</b></td>
+</tr>
+<tr>
+<td><b>zusammen</b></td>
+<td class=z><b>4</b></td>
+<td class=z><b>26</b></td>
+<td class=z><b>62</b></td>
+<td class=z><b>65</b></td>
+<td class=z><b>83</b></td>
+<td class=z><b>91</b></td>
+<td class=z><b>64</b></td>
+<td class=z><b>86</b></td>
+<td class=z><b>129</b></td>
+<td class=z><b>115</b></td>
+<td class=z><b>167</b></td>
+<td class=z><b>148</b></td>
+<td class=z><b>151</b></td>
+<td class=z><b>133</b></td>
+<td class=z><b>160</b></td>
+<td class=z><b>136</b></td>
+<td class=z><b>1.620</b></td>
+</tr>
+</table>
+<p><button class="knopf" data-tab="matrix-gebiet">Diese Tabelle als CSV</button></p>
+</div>
+<h2>Die Gebiete im Vergleich</h2>
+<table id="gebiete"><tr>
+<th>Therapeutisches Gebiet</th>
+<th class=z>Angaben</th>
+<th class=z>Verfahren</th>
+<th class=z>Median</th>
+<th class=z>kleinste</th>
+<th class=z>größte</th>
+</tr>
+<tr>
+<td>onkologische Erkrankungen</td>
+<td class=z>671</td>
+<td class=z>522</td>
+<td class=z>600</td>
+<td class=z>1</td>
+<td class=z>20.600</td>
+</tr>
+<tr>
+<td>Stoffwechselkrankheiten</td>
+<td class=z>281</td>
+<td class=z>182</td>
+<td class=z>7.080</td>
+<td class=z>1</td>
+<td class=z>844.000</td>
+</tr>
+<tr>
+<td>Infektionskrankheiten</td>
+<td class=z>182</td>
+<td class=z>101</td>
+<td class=z>1.000</td>
+<td class=z>1</td>
+<td class=z>1.113.000</td>
+</tr>
+<tr>
+<td>Krankheiten des Nervensystems</td>
+<td class=z>110</td>
+<td class=z>80</td>
+<td class=z>6.650</td>
+<td class=z>2</td>
+<td class=z>2.825.000</td>
+</tr>
+<tr>
+<td>Hauterkrankungen</td>
+<td class=z>66</td>
+<td class=z>53</td>
+<td class=z>10.300</td>
+<td class=z>120</td>
+<td class=z>1.112.000</td>
+</tr>
+<tr>
+<td>Krankheiten des Blutes und der blutbildenden Organe</td>
+<td class=z>63</td>
+<td class=z>59</td>
+<td class=z>390</td>
+<td class=z>1</td>
+<td class=z>926.000</td>
+</tr>
+<tr>
+<td>Krankheiten des Muskel-Skelett-Systems</td>
+<td class=z>49</td>
+<td class=z>35</td>
+<td class=z>6.100</td>
+<td class=z>30</td>
+<td class=z>484.000</td>
+</tr>
+<tr>
+<td>Sonstiges</td>
+<td class=z>44</td>
+<td class=z>36</td>
+<td class=z>6.380</td>
+<td class=z>1</td>
+<td class=z>2.900.000</td>
+</tr>
+<tr>
+<td>Krankheiten des Verdauungssystems</td>
+<td class=z>40</td>
+<td class=z>27</td>
+<td class=z>5.200</td>
+<td class=z>20</td>
+<td class=z>394.000</td>
+</tr>
+<tr>
+<td>Krankheiten des Atmungssystems</td>
+<td class=z>31</td>
+<td class=z>23</td>
+<td class=z>16.000</td>
+<td class=z>1</td>
+<td class=z>3.807.000</td>
+</tr>
+<tr>
+<td>Herz-Kreislauf-Erkrankungen</td>
+<td class=z>29</td>
+<td class=z>24</td>
+<td class=z>5.000</td>
+<td class=z>5</td>
+<td class=z>2.061.700</td>
+</tr>
+<tr>
+<td>Augenerkrankungen</td>
+<td class=z>28</td>
+<td class=z>24</td>
+<td class=z>21.350</td>
+<td class=z>60</td>
+<td class=z>850.000</td>
+</tr>
+<tr>
+<td>Krankheiten des Urogenitalsystems</td>
+<td class=z>19</td>
+<td class=z>18</td>
+<td class=z>8.200</td>
+<td class=z>3</td>
+<td class=z>7.422.000</td>
+</tr>
+<tr>
+<td>Psychische Erkrankungen</td>
+<td class=z>7</td>
+<td class=z>6</td>
+<td class=z>317.000</td>
+<td class=z>49.100</td>
+<td class=z>1.655.000</td>
+</tr>
+</table>
+<p><button class="knopf" data-tab="gebiete">Diese Tabelle als CSV</button></p>
+<h2>Wie viele Patientengruppen ein Verfahren getrennt bewertet</h2>
+<table id="gruppen-je-verfahren"><tr>
+<th>Patientengruppen im Verfahren</th>
+<th class=z>Verfahren</th>
+</tr>
+<tr>
+<td>1</td>
+<td class=z>898</td>
+</tr>
+<tr>
+<td>2</td>
+<td class=z>215</td>
+</tr>
+<tr>
+<td>3</td>
+<td class=z>39</td>
+</tr>
+<tr>
+<td>4</td>
+<td class=z>25</td>
+</tr>
+<tr>
+<td>5</td>
+<td class=z>8</td>
+</tr>
+<tr>
+<td>6</td>
+<td class=z>2</td>
+</tr>
+<tr>
+<td>7</td>
+<td class=z>1</td>
+</tr>
+<tr>
+<td>8</td>
+<td class=z>2</td>
+</tr>
+</table>
+<p><button class="knopf" data-tab="gruppen-je-verfahren">Diese Tabelle als CSV</button></p>
+<h2>Woher die Zahlen kommen</h2>
+<table id="quellen"><tr>
+<th>Quelle der Zahl</th>
+<th class=z>Angaben</th>
+</tr>
+<tr>
+<td>G-BA</td>
+<td class=z>1.620</td>
+</tr>
+<tr>
+<td>IQWiG</td>
+<td class=z>542</td>
+</tr>
+<tr>
+<td><b>zusammen</b></td>
+<td class=z><b>2.162</b></td>
+</tr>
+</table>
+<p><button class="knopf" data-tab="quellen">Diese Tabelle als CSV</button></p>
+<h3>Was die Zahlen nicht sagen</h3><ul><li>Gerechnet wird mit der Untergrenze der Spanne, weil sie bei allen 2.162 Angaben belegt ist. 1.727 Angaben nennen zusätzlich eine Obergrenze, deren Mitte in der Zeitreihe daneben steht.</li><li>Die Angaben des IQWiG tragen kein Beschlussdatum und stehen deshalb in keiner Zeitreihe und in keiner Matrix.</li><li>Nur 20 Angaben führen einen ICD-Code. Eine Auswertung nach ICD wäre eine Aussage über ein Prozent des Bestandes.</li><li>Eine Zielpopulation ist die Zahl, die der G-BA seinem Beschluss zugrunde legt, nicht die Zahl der Behandelten.</li></ul>
+<p>Die vollständige Aufstellung, eine Zeile je Angabe mit Wirkstoff, Patientengruppe, Spanne, Fundstelle und bewertetem Zusatznutzen, steht über die Knöpfe an jeder Tabelle als CSV bereit.</p>
+
+<script>
+document.querySelectorAll('button[data-tab]').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var tab = document.getElementById(b.dataset.tab);
+    if (!tab) { return; }
+    var zeilen = [];
+    tab.querySelectorAll('tr').forEach(function (tr) {
+      var feld = [];
+      tr.querySelectorAll('th,td').forEach(function (c) {
+        feld.push('"' + c.innerText.replace(/;/g, ',')
+                        .replace(/"/g, '""').trim() + '"');
+      });
+      zeilen.push(feld.join(';'));
+    });
+    var blob = new Blob(['\ufeff' + zeilen.join('\r\n')],
+                        {type: 'text/csv;charset=utf-8'});
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'amnog-' + b.dataset.tab + '.csv';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 400);
+  });
+});
+</script>
+
+<p class="quelle">Quelle der Verfahrensdaten: Gemeinsamer Bundesausschuss,
+<a href="https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/" target="_blank" rel="noopener">Nutzenbewertung nach Paragraf 35a SGB V</a>.
+Quelle der Erstattungsbeträge: GKV-Spitzenverband,
+<a href="https://www.gkv-spitzenverband.de/krankenversicherung/ebv-nach-130b-36898.html" target="_blank" rel="noopener">Erstattungsbeträge nach Paragraf 130b SGB V</a>.
+Alle Angaben im Wortlaut der Quelle, Stand 27.12.2026. Monitor Versorgungsforschung,
+eRelation AG, Bonn.</p>
+</main></body></html>
